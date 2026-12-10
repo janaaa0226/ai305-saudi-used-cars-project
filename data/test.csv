@@ -1,0 +1,1637 @@
+Make,Type,Year,Origin,Color,Options,Engine_Size,Fuel_Type,Gear_Type,Mileage,Region,Price,Negotiable
+Ford,Explorer,2014,Saudi,Silver,Semi Full,,Gas,Automatic,168322,Al-Medina,60000.0,False
+Lexus,LX,2021,Saudi,White,Full,5.7,Gas,Automatic,4500,Al-Medina,460500.0,False
+GMC,Yukon,2014,Saudi,Brown,Semi Full,5.3,Gas,Automatic,49000,Taef,,True
+Hyundai,Sonata,2017,Saudi,Grey,Standard,2.4,Gas,Automatic,173000,Jeddah,44000.0,False
+Toyota,Innova,2013,Saudi,White,Full,2.7,Gas,Automatic,201000,Riyadh,36000.0,False
+Toyota,Yaris,2008,Saudi,Silver,Standard,1.7,Gas,Automatic,345500,Riyadh,,True
+Land Rover,Range Rover,2008,Saudi,Black,Full,,Gas,Automatic,300000,Dammam,27000.0,False
+GMC,Yukon,2013,Saudi,Red,Semi Full,,Gas,Automatic,77000,Riyadh,80000.0,False
+Ford,Victoria,2002,Saudi,White,Full,,Gas,Automatic,300000,Arar,,True
+Nissan,Sunny,2018,Saudi,Grey,Standard,1.5,Gas,Automatic,88000,Jeddah,24000.0,False
+Mazda,6,2016,Other,Red,Semi Full,2.5,Gas,Automatic,198,Dammam,,True
+Toyota,Land Cruiser,2011,Saudi,White,Standard,4.7,Gas,Automatic,333900,Yanbu,,True
+Toyota,Hilux,2020,Saudi,White,Semi Full,2.7,Gas,Manual,17800,Jubail,,True
+Mazda,CX9,2016,Gulf Arabic,White,Full,3.7,Gas,Automatic,193000,Dammam,68000.0,False
+Ford,Taurus,2018,Other,White,Semi Full,,Gas,Automatic,75000,Dammam,96000.0,False
+Chevrolet,Silverado,2010,Other,White,,,Gas,,73000,Al-Ahsa,37000.0,False
+Toyota,Camry,2018,Saudi,Silver,Standard,2.5,Gas,Automatic,109000,Qassim,80000.0,False
+Ford,Explorer,2010,Saudi,White,Standard,6.0,Gas,Automatic,244,Al-Medina,17500.0,False
+Nissan,KICKS,2017,Saudi,White,Semi Full,1.6,Gas,Automatic,68000,Riyadh,54000.0,False
+Jeep,Wrangler,2019,Saudi,Another Color,Semi Full,,Gas,Automatic,26000,Riyadh,148000.0,False
+GMC,Yukon,2013,Saudi,Brown,Standard,5.3,Gas,Automatic,107000,Dammam,75000.0,False
+Chevrolet,Caprice,2013,Saudi,Silver,Standard,6.0,Gas,Automatic,111000,Dammam,79000.0,False
+Lexus,LS,2014,Saudi,White,Full,4.6,Gas,Automatic,202000,Riyadh,133000.0,False
+Toyota,Prado,2015,Saudi,White,Semi Full,,Gas,Automatic,160000,Aseer,105000.0,False
+Nissan,Datsun,2015,Saudi,White,Standard,1.5,Gas,Manual,137000,Riyadh,,True
+Toyota,Hiace,2000,Saudi,White,Standard,,Gas,Manual,2000,Jeddah,12000.0,False
+Nissan,Armada,2010,Saudi,Silver,Full,,Gas,Automatic,133809,Dammam,60000.0,False
+Audi,A3,2016,Saudi,Navy,Full,,Gas,Automatic,59000,Jeddah,70000.0,False
+Hyundai,Elantra,2020,Saudi,White,Semi Full,,Gas,Automatic,60000,Aseer,,True
+Mazda,6,2017,Saudi,Another Color,Semi Full,2.5,Gas,Automatic,106000,Jeddah,56000.0,False
+Hyundai,Elantra,2016,Saudi,Brown,Standard,2.0,Gas,Automatic,230000,Taef,,True
+Dodge,Durango,2013,Saudi,White,Semi Full,8.7,Gas,Automatic,280,Al-Medina,,True
+Porsche,Cayman,2008,Saudi,Blue,Full,2.0,Gas,Automatic,66000,Dammam,70000.0,False
+Toyota,Land Cruiser,2013,Saudi,White,Standard,,Gas,Manual,422000,Dammam,,True
+Toyota,Land Cruiser Pickup,2016,Other,Brown,Standard,,Gas,Manual,280000,Riyadh,,True
+Toyota,Hilux,2020,Saudi,White,Full,2.7,Gas,Manual,62000,Riyadh,,True
+Toyota,Hiace,2010,Saudi,White,Standard,,Gas,Manual,300,Al-Ahsa,,True
+Toyota,Land Cruiser,2020,Saudi,Black,Full,5.7,Gas,Automatic,22000,Riyadh,,True
+Ford,Victoria,2011,Saudi,Navy,Semi Full,,Gas,Automatic,312338,Riyadh,25000.0,False
+Ford,Flex,2015,Saudi,Black,Full,1.0,Gas,Automatic,81000,Riyadh,66000.0,False
+Toyota,Rav4,2017,Saudi,White,Semi Full,2.5,Gas,Automatic,143000,Aseer,,True
+BMW,X,2020,Other,Black,Standard,,Gas,Automatic,15900,Riyadh,270000.0,False
+Toyota,Furniture,2014,Saudi,White,Standard,2.7,Gas,Automatic,160000,Dammam,,True
+Toyota,Land Cruiser,2018,Gulf Arabic,Black,Full,5.7,Gas,Automatic,42000,Riyadh,241000.0,False
+Toyota,Camry,1995,Saudi,White,Full,,Gas,Manual,300,Al-Ahsa,12000.0,False
+Nissan,Altima,2016,Saudi,White,Standard,2.5,Gas,Automatic,111000,Riyadh,48000.0,False
+Hyundai,H1,2018,Saudi,Silver,Standard,2.4,Gas,Automatic,88826,Riyadh,60500.0,False
+Toyota,Furniture,2019,Saudi,Grey,Full,3.0,Gas,Automatic,18448,Riyadh,130000.0,False
+Toyota,Furniture,2008,Saudi,White,Full,4.0,Gas,Automatic,288000,Al-Medina,36000.0,False
+GMC,Yukon,2016,Other,Black,Standard,5.3,Gas,Automatic,32000,Riyadh,,True
+Hyundai,Sonata,2015,Saudi,White,Standard,2.0,Gas,Automatic,25700,Riyadh,,True
+Toyota,Hilux,2012,Saudi,White,Full,2.5,Gas,Manual,335200,Sakaka,50000.0,False
+Hyundai,Elantra,2019,,Silver,,2.0,Gas,,72000,Taef,,True
+Hyundai,H1,2018,Saudi,Grey,Semi Full,2.4,Gas,Automatic,160,Dammam,,True
+Hyundai,Elantra,2015,Other,Blue,Standard,,Gas,Automatic,300,Riyadh,25000.0,False
+Hyundai,Tucson,2020,Saudi,Brown,Semi Full,2.0,Gas,Automatic,44000,Riyadh,64000.0,False
+Chevrolet,Lumina,2003,Saudi,Another Color,Full,3.8,Gas,Automatic,200000,Riyadh,,True
+Porsche,Cayenne,2012,Saudi,Brown,Full,3.5,Gas,Automatic,13900,Jeddah,95000.0,False
+Suzuki,Vitara,2020,Saudi,Another Color,Full,1.6,Gas,Automatic,5900,Jeddah,77500.0,False
+Toyota,FJ,2020,Saudi,Grey,Standard,4.0,Gas,Automatic,46000,Riyadh,135000.0,False
+Jeep,Liberty,2012,Saudi,Silver,Semi Full,3.7,Gas,Automatic,247000,Al-Medina,25000.0,False
+Lexus,ES,2016,Other,Bronze,Full,3.5,Gas,Automatic,48000,Jeddah,,True
+GMC,Yukon,2014,Saudi,Black,Full,5.3,Gas,Automatic,242000,Dammam,73000.0,False
+Hyundai,Accent,2020,Saudi,Silver,Standard,1.4,Gas,Automatic,26500,Riyadh,,True
+Hyundai,Sonata,2016,Other,Black,Full,2.0,Diesel,Automatic,86234,Qassim,60000.0,False
+Nissan,Navara,2016,Saudi,White,Standard,2.5,Gas,Manual,141000,Dammam,,True
+Toyota,Toyota 86,1985,Other,Grey,Full,,Gas,Manual,10000,Riyadh,,True
+BMW,The 5,1997,Gulf Arabic,Green,Full,,Gas,Automatic,300000,Khobar,10000.0,False
+Hyundai,Accent,2017,Saudi,White,Semi Full,1.6,Gas,Automatic,109746,Riyadh,34000.0,False
+Chevrolet,Silverado,2018,Saudi,Silver,Standard,4.3,Gas,Automatic,70000,Abha,77000.0,False
+MG,350,2018,Other,Grey,Full,,Gas,Automatic,23000,Taef,,True
+Chevrolet,Tahoe,2020,Saudi,Black,Semi Full,5.3,Gas,Automatic,67000,Riyadh,176000.0,False
+Ford,Expedition,2008,Saudi,Red,Semi Full,5.4,Gas,Automatic,171000,Riyadh,,True
+Toyota,Yaris,2018,Saudi,White,Standard,1.5,Gas,Automatic,79000,Jeddah,36000.0,False
+Toyota,Avalon,2020,Saudi,Black,Full,,Gas,Automatic,48000,Al-Medina,2465.0,False
+Suzuki,D'max,2001,Other,White,Full,1.0,Diesel,Manual,1000,Jeddah,7000.0,False
+Renault,Duster,2017,Saudi,Silver,Standard,2.0,Gas,Automatic,124000,Riyadh,26000.0,False
+Toyota,Land Cruiser,2000,Saudi,White,Full,4.8,Gas,Automatic,396000,Al-Medina,30000.0,False
+Hyundai,Accent,2016,Other,White,Standard,,Gas,Automatic,151000,Jeddah,25000.0,False
+INFINITI,FX,2012,Gulf Arabic,Black,Full,5.3,Gas,Automatic,235000,Jeddah,59500.0,False
+Mitsubishi,Attrage,2018,Saudi,Silver,Standard,1.2,Gas,Automatic,80000,Jeddah,,True
+GMC,Sierra,2015,Other,Brown,Standard,5.3,Gas,Automatic,145000,Riyadh,87500.0,False
+Toyota,Prado,2018,Saudi,White,Standard,4.1,Gas,Automatic,97000,Riyadh,127000.0,False
+Dodge,Durango,2014,Saudi,Grey,Standard,3.6,Gas,Automatic,238,Jubail,,True
+Kia,Optima,2018,Saudi,Red,Standard,2.0,Gas,Automatic,101381,Riyadh,48500.0,False
+GMC,Sierra,2016,Saudi,Brown,Full,5.3,Gas,Automatic,161,Jeddah,80000.0,False
+Ford,Marquis,2009,Other,White,Full,4.6,Gas,Automatic,338000,Jeddah,18000.0,False
+Toyota,Tundra,2007,Other,Silver,Full,,Gas,Automatic,500000,Dammam,,True
+Toyota,Avanza,2016,Gulf Arabic,White,Standard,,Gas,Automatic,168000,Dammam,,True
+Kia,Optima,2017,Saudi,White,Full,2.4,Gas,Automatic,130,Riyadh,48000.0,False
+Toyota,Coaster,2015,Saudi,White,Full,,Gas,Manual,313000,Riyadh,,True
+Hyundai,H1,2013,Saudi,White,Standard,2.5,Gas,Automatic,100000,Sakaka,,True
+Hyundai,Sonata,2017,Saudi,Another Color,Semi Full,2.4,Gas,Automatic,224000,Riyadh,,True
+Kia,Carnival,2016,Saudi,Golden,Semi Full,2.0,Gas,Automatic,168000,Riyadh,,True
+Ford,Expedition,2017,Gulf Arabic,White,Standard,3.5,Gas,Automatic,90000,Riyadh,97000.0,False
+Toyota,Land Cruiser,2021,Saudi,Silver,Full,,Gas,,2600,Riyadh,,True
+Toyota,Land Cruiser,2014,Saudi,White,Full,4.6,Gas,Automatic,169500,Qassim,,True
+HAVAL,H2,2021,Other,Red,Semi Full,1.4,Gas,Automatic,6000,Al-Medina,,True
+MINI,Copper,2016,Saudi,Navy,Full,5.7,Gas,Automatic,105000,Jeddah,65500.0,False
+Kia,Sorento,2017,Saudi,Another Color,Semi Full,3.5,Gas,Automatic,79260,Dammam,70000.0,False
+Hyundai,Accent,2018,Saudi,Grey,Standard,1.6,Gas,Automatic,114000,Qassim,37000.0,False
+Nissan,Sunny,2018,Saudi,White,Standard,1.5,Gas,Automatic,43000,Riyadh,30000.0,False
+Toyota,Hilux,2014,Gulf Arabic,White,Semi Full,2.7,Gas,Automatic,21000,Riyadh,75000.0,False
+Ford,Other,2016,Saudi,Another Color,Full,3.2,Gas,Automatic,15500,Riyadh,90000.0,False
+Hyundai,Sonata,2018,Other,Grey,Semi Full,2.4,Gas,Automatic,138000,Tabouk,,True
+Geely,Emgrand,2019,Saudi,Golden,,,Gas,Automatic,66000,Jeddah,40000.0,False
+Porsche,911,2005,Saudi,Another Color,Full,3.5,Gas,Automatic,37000,Dammam,350000.0,False
+BYD,F3,2020,Saudi,White,Standard,1.5,Gas,Automatic,60000,Al-Medina,28000.0,False
+Honda,Accord,2018,Saudi,Navy,Full,1.5,Gas,Automatic,39000,Riyadh,72000.0,False
+Nissan,Navara,2016,Saudi,White,Standard,2.5,Gas,Manual,273000,Dammam,,True
+Toyota,Hilux,1995,Saudi,White,Full,2.4,Gas,Manual,300,Aseer,15000.0,False
+Lexus,LX,2015,Saudi,Golden,Full,5.7,Gas,Automatic,123998,Qassim,,True
+Dodge,Charger,2012,Saudi,Yellow,Full,6.4,Gas,Automatic,167000,Al-Medina,85000.0,False
+Nissan,Sentra,2016,Saudi,Bronze,Standard,1.6,Gas,Automatic,115480,Riyadh,32500.0,False
+Toyota,Land Cruiser,2015,Gulf Arabic,White,Full,4.6,Gas,Automatic,280000,Dammam,140000.0,False
+GMC,Yukon,2012,Saudi,Another Color,Standard,,Gas,Automatic,65000,Makkah,80000.0,False
+Hyundai,Sonata,2018,Saudi,White,Semi Full,2.4,Gas,Automatic,78000,Riyadh,63000.0,False
+Hyundai,Elantra,2021,Saudi,Grey,Semi Full,2.0,Gas,Automatic,9974,Riyadh,78500.0,False
+Ford,Taurus,2017,Other,Grey,Semi Full,3.5,Gas,Automatic,131000,Dammam,67000.0,False
+Peugeot,Boxer,2016,Saudi,White,Standard,2.8,Diesel,Manual,195000,Riyadh,52000.0,False
+Toyota,Cressida,1991,Saudi,White,Semi Full,,Gas,Manual,3000000,Jeddah,,True
+Hyundai,Elantra,2015,Saudi,White,Full,2.0,Gas,Automatic,250000,Al-Ahsa,32000.0,False
+Toyota,Hilux,2018,Saudi,White,Full,,Gas,Automatic,218000,Jubail,78000.0,False
+Audi,Q5,2018,Saudi,Grey,Full,2.0,Gas,Automatic,60000,Dammam,155000.0,False
+Toyota,Land Cruiser,2015,Saudi,White,Full,4.6,Gas,Automatic,87300,Dammam,175000.0,False
+Chevrolet,Malibu,2015,Saudi,Black,Full,,Gas,Automatic,162000,Riyadh,,True
+Porsche,Panamera,2018,Saudi,Red,Standard,3.5,Gas,Automatic,26000,Dammam,330000.0,False
+Mercedes,CLS,2019,Saudi,Grey,Semi Full,,Gas,Automatic,76000,Dammam,,True
+Dodge,Charger,2019,Saudi,Green,Full,,Gas,Automatic,48000,Dammam,85000.0,False
+Toyota,Land Cruiser,2016,Saudi,White,Semi Full,5.7,Gas,Automatic,260,Al-Medina,,True
+Kia,Cerato,2018,Gulf Arabic,White,Standard,1.6,Gas,Automatic,215000,Al-Medina,30000.0,False
+Cadillac,Escalade,2015,Saudi,Brown,Full,8.3,Gas,Automatic,241000,Al-Medina,140000.0,False
+Honda,Civic,2005,Saudi,White,Standard,1.7,Gas,Manual,400,Dammam,7000.0,False
+Hyundai,Accent,2017,Saudi,Silver,Standard,1.4,Gas,Automatic,166000,Riyadh,29500.0,False
+Honda,Accord,2012,Saudi,Red,Full,3.5,Gas,Automatic,300,Tabouk,36000.0,False
+GMC,Yukon,2010,Saudi,Another Color,Full,6.2,Gas,Automatic,556000,Hail,,True
+Fiat,500,2020,Gulf Arabic,Black,Full,1.4,Gas,Automatic,7000,Riyadh,115000.0,False
+Hyundai,Senta fe,2015,Saudi,White,Full,3.3,Gas,Automatic,337946,Hafar Al-Batin,45000.0,False
+Toyota,Corolla,2011,Saudi,Grey,Semi Full,,Gas,Manual,490,Al-Medina,18000.0,False
+GMC,Sierra,2017,Saudi,Navy,Full,5.3,Gas,Automatic,94000,Dammam,117000.0,False
+Ford,Victoria,2011,Other,Blue,Semi Full,4.6,Gas,Automatic,230,Al-Ahsa,28000.0,False
+Toyota,Prado,2015,Saudi,White,Semi Full,2.7,Gas,Automatic,97000,Jeddah,,True
+Toyota,Hilux,2016,Gulf Arabic,White,Full,1.6,Gas,Manual,120,Qurayyat,60000.0,False
+Chevrolet,Tahoe,2008,Other,Another Color,Standard,,Gas,Automatic,30000,Riyadh,,True
+Kia,Opirus,2008,Saudi,Brown,Semi Full,3.8,Gas,Automatic,271540,Dammam,,True
+Toyota,Camry,2014,Saudi,Black,Standard,,Gas,Automatic,295,Jeddah,,True
+Toyota,Hilux,2015,Saudi,White,Full,1.7,Gas,Manual,57000,Makkah,,True
+Jeep,Grand Cherokee,2014,Saudi,White,Standard,,Gas,Automatic,233000,Abha,50000.0,False
+Mercedes,C,2019,Other,White,Full,2.0,Gas,Automatic,15000,Dammam,175000.0,False
+Ford,Explorer,2016,Gulf Arabic,Silver,Semi Full,,Gas,Automatic,112000,Riyadh,83000.0,False
+Toyota,Innova,2006,Saudi,Black,Standard,2.5,Gas,Manual,498000,Riyadh,18000.0,False
+Toyota,Hilux,2016,Saudi,White,Full,2.7,Gas,Manual,28000,Dammam,94000.0,False
+Lexus,LX,2015,Other,White,Full,5.7,Gas,Automatic,103000,Dammam,,True
+Hyundai,Elantra,2015,Saudi,White,Full,2.0,Gas,Automatic,245000,Aseer,30000.0,False
+Ford,Victoria,2011,Saudi,Another Color,Standard,4.6,Gas,Automatic,270,Dammam,35000.0,False
+Jaguar,XJR,2013,Saudi,Black,Full,,Gas,Automatic,130000,Al-Medina,85000.0,False
+Hyundai,Accent,2017,Saudi,White,Standard,1.4,Gas,Automatic,204000,Riyadh,23000.0,False
+Chevrolet,Impala,2015,Saudi,Red,Full,3.6,Gas,Automatic,170,Jeddah,,True
+Toyota,Land Cruiser,2021,Gulf Arabic,White,Full,4.6,Gas,Automatic,13000,Arar,,True
+Chevrolet,Malibu,2017,Gulf Arabic,White,Standard,2.4,Gas,Automatic,146000,Riyadh,40500.0,False
+Toyota,Furniture,2010,,White,Full,,Gas,Automatic,346000,Qassim,,True
+Toyota,Land Cruiser,2018,Saudi,White,Full,4.8,Gas,Automatic,58000,Aseer,,True
+Toyota,Camry,2018,Saudi,Bronze,Standard,2.5,Gas,Automatic,179000,Dammam,76000.0,False
+Toyota,Camry,2017,Saudi,Silver,Semi Full,2.0,Gas,Automatic,135000,Qassim,47000.0,False
+Toyota,Camry,2017,Saudi,White,Full,,Gas,Automatic,265,Riyadh,65000.0,False
+Toyota,Hilux,2016,Saudi,White,Full,,Gas,Manual,274634,Riyadh,,True
+Chevrolet,Aveo,2016,Saudi,White,Standard,,Gas,Automatic,56000,Riyadh,22000.0,False
+GMC,Yukon,2016,Gulf Arabic,White,Semi Full,,Gas,Automatic,103,Riyadh,,True
+Renault,Dokker,2019,Saudi,White,Standard,1.6,Gas,Manual,78000,Riyadh,28000.0,False
+Lexus,ES,2016,Gulf Arabic,White,Full,3.5,Gas,Automatic,86000,Jeddah,125000.0,False
+Mitsubishi,Pajero,2014,Saudi,White,Full,,Gas,Automatic,168,Besha,49000.0,False
+Nissan,Sunny,2018,Saudi,Grey,Standard,,Gas,Automatic,105499,Riyadh,25000.0,False
+Kia,Carnival,2013,Saudi,White,Semi Full,3.5,Gas,Automatic,256000,Al-Ahsa,28000.0,False
+Ford,Explorer,2016,Gulf Arabic,Grey,Full,3.5,Gas,Automatic,76677,Riyadh,111500.0,False
+Hyundai,Bus County,2016,Saudi,Another Color,Standard,3.9,Diesel,Manual,132852,Riyadh,85000.0,False
+Kia,Carnival,2016,Saudi,White,Semi Full,,Gas,Automatic,161000,Dammam,,True
+Mitsubishi,Pajero,2017,Gulf Arabic,White,Semi Full,3.2,Diesel,Automatic,122000,Qassim,,True
+Hyundai,Sonata,2019,Saudi,Brown,Full,2.4,Gas,Automatic,90000,Jeddah,61000.0,False
+Chevrolet,Caprice,2015,Saudi,Black,Standard,6.0,Gas,Automatic,264000,Riyadh,69000.0,False
+Hyundai,Accent,2019,Saudi,White,Standard,1.4,Gas,Automatic,65000,Riyadh,,True
+Toyota,Hilux,2016,Saudi,White,Semi Full,1.0,Gas,Manual,121,Al-Medina,60500.0,False
+Mercedes,S,2008,Saudi,White,Full,,Gas,Automatic,340000,Dammam,,True
+Chevrolet,Impala,2019,Gulf Arabic,White,Standard,3.5,Gas,Automatic,16000,Riyadh,95000.0,False
+Chevrolet,Tahoe,2011,Saudi,Black,Standard,,Gas,Automatic,250000,Al-Ahsa,40000.0,False
+Chrysler,C200,2016,Saudi,Another Color,Full,2.4,Gas,Automatic,163000,Riyadh,42000.0,False
+Kia,Sportage,2016,Other,Silver,Semi Full,5.7,Diesel,Automatic,77000,Hafar Al-Batin,,True
+Toyota,Prado,2006,Saudi,Silver,Semi Full,,Gas,Manual,2800000,Makkah,35000.0,False
+Hyundai,Sonata,2017,Saudi,White,Semi Full,4.0,Gas,Automatic,193000,Riyadh,,True
+Lexus,LX,2015,Saudi,Golden,Full,5.7,Gas,Automatic,157000,Al-Medina,,True
+Toyota,Furniture,2019,Saudi,White,Semi Full,4.0,Gas,Automatic,82496,Riyadh,119500.0,False
+Cadillac,Fleetwood,1990,Other,White,Full,5.0,Gas,Automatic,109000,Al-Ahsa,48000.0,False
+Nissan,VTC,2009,Saudi,White,Semi Full,4.8,Gas,Manual,251000,Riyadh,60000.0,False
+Chevrolet,Camaro,2017,Other,Red,Full,6.2,Gas,Automatic,116000,Dammam,129000.0,False
+Toyota,Land Cruiser,2018,Saudi,White,Full,5.7,Gas,Automatic,125000,Jeddah,245000.0,False
+Toyota,Previa,2012,Gulf Arabic,Blue,Semi Full,2.4,Gas,Automatic,190000,Makkah,,True
+Chevrolet,Tahoe,2013,Saudi,Silver,Full,,Gas,Automatic,206344,Riyadh,,True
+Toyota,Innova,2020,Saudi,Silver,Standard,,Gas,Automatic,750,Al-Medina,83000.0,False
+Audi,A8,2012,Other,Silver,Full,3.0,Gas,Automatic,68000,Riyadh,,True
+INFINITI,QX,2014,Saudi,Blue,Full,,Gas,Automatic,186000,Riyadh,,True
+Mercedes,G,2014,Saudi,White,Full,5.5,Gas,Automatic,125000,Riyadh,245000.0,False
+Nissan,Land Cruiser Pickup,2016,,White,,,Gas,,42000,Qassim,,True
+Toyota,Furniture,2017,Saudi,Silver,Semi Full,4.0,Gas,Automatic,83000,Al-Medina,110000.0,False
+Toyota,Furniture,2019,Saudi,White,Full,3.5,Gas,Automatic,40000,Riyadh,120000.0,False
+Audi,Q5,2012,Saudi,Grey,Full,,Gas,Automatic,339,Jeddah,31000.0,False
+Mercedes,S,2020,Saudi,Black,Full,3.5,Gas,Automatic,19700,Dammam,395000.0,False
+Bentley,Bentayga,2019,Saudi,Another Color,Full,6.0,Gas,Automatic,13000,Dammam,850000.0,False
+Toyota,FJ,2021,Saudi,White,Standard,4.0,Gas,Automatic,4893,Riyadh,136500.0,False
+Mazda,CX9,2020,Saudi,Brown,Full,3.5,Gas,Automatic,25182,Riyadh,120000.0,False
+Hyundai,Azera,2018,Saudi,Red,Semi Full,3.5,Gas,Automatic,74000,Riyadh,77000.0,False
+Chevrolet,Optra,2006,Saudi,Red,Standard,1.6,Gas,Automatic,241000,Al-Medina,12000.0,False
+Toyota,Land Cruiser,2020,Saudi,White,Standard,4.0,Gas,Automatic,560,Riyadh,190000.0,False
+Land Rover,Range Rover,2014,Saudi,White,Full,,Gas,Automatic,131000,Riyadh,230000.0,False
+Toyota,Camry,2002,Saudi,White,Semi Full,1.5,Gas,Manual,560,Riyadh,,True
+Nissan,Altima,2006,Saudi,Black,Semi Full,2.5,Gas,Automatic,247000,Riyadh,15000.0,False
+Hyundai,Veloster,2013,Saudi,White,Full,,Gas,Automatic,149675,Jeddah,25000.0,False
+Toyota,Camry,2019,Saudi,White,Standard,,Gas,Automatic,39180,Hafar Al-Batin,,True
+Geely,EC7,2014,Saudi,Golden,Full,,Gas,Manual,161300,Riyadh,12000.0,False
+Lexus,LS,2015,Saudi,White,Full,4.6,Gas,Automatic,132000,Dammam,165000.0,False
+Mazda,6,2018,Saudi,White,Standard,2.5,Gas,Automatic,42885,Dammam,65000.0,False
+Nissan,Sunny,2006,Saudi,Golden,Standard,1.4,Gas,Manual,256000,Al-Medina,,True
+Nissan,Altima,2018,Gulf Arabic,White,Semi Full,,Gas,Automatic,48000,Riyadh,68000.0,False
+MINI,Countryman,2017,Other,Grey,Full,1.4,Gas,Manual,100000,Jeddah,69000.0,False
+Suzuki,Celerio,2011,Other,Another Color,Semi Full,,Gas,Manual,59000,Taef,15000.0,False
+Mazda,CX9,2016,Saudi,Another Color,Semi Full,3.0,Gas,Automatic,230000,Riyadh,50000.0,False
+Hyundai,Elantra,2018,Gulf Arabic,White,Semi Full,2.0,Gas,Automatic,83000,Al-Jouf,1324.0,False
+Hyundai,Elantra,2016,,White,,,Gas,,120000,Al-Jouf,,True
+Chevrolet,Suburban,2015,Saudi,Another Color,Standard,4.0,Gas,Automatic,75000,Al-Medina,,True
+Changan,CS35,2021,Saudi,Blue,Full,1.6,Gas,Automatic,2400,Dammam,51000.0,False
+GMC,Yukon,2012,Saudi,Another Color,Standard,,Gas,Automatic,187800,Arar,,True
+GMC,Yukon,2008,Saudi,Golden,Full,5.3,Gas,Automatic,286000,Riyadh,48000.0,False
+GMC,Sierra,2011,Saudi,White,Full,6.2,Gas,Automatic,165000,Dammam,65000.0,False
+Toyota,Previa,2009,Saudi,White,Semi Full,,Gas,Automatic,222000,Jubail,,True
+Ford,Taurus,2019,Other,Grey,Full,3.5,Gas,Automatic,32714,Riyadh,109000.0,False
+Ford,Expedition,2003,Saudi,Black,Full,5.4,Gas,Automatic,400000,Al-Jouf,4000.0,False
+Chevrolet,Tahoe,2003,Gulf Arabic,Black,Full,,Gas,Automatic,45000,Riyadh,18000.0,False
+Toyota,Coaster,2016,Saudi,White,Full,,Diesel,Manual,47500,Al-Medina,140000.0,False
+Lexus,ES,2013,Other,Silver,Full,,Gas,Automatic,180,Besha,,True
+Toyota,Hilux,2016,Gulf Arabic,White,Standard,2.7,Gas,Manual,157051,Dammam,63000.0,False
+Cadillac,Escalade,2011,Saudi,White,Full,,Gas,Automatic,270373,Riyadh,,True
+GMC,Yukon,2007,Saudi,Grey,Semi Full,1.0,Gas,Automatic,350,Taef,,True
+Geely,GS,2020,Saudi,Golden,Semi Full,1.8,Gas,Automatic,8400,Riyadh,58500.0,False
+Ford,Taurus,2015,Other,White,Full,3.0,Gas,Automatic,217000,Riyadh,49000.0,False
+Ford,Edge,2013,Saudi,White,Full,3.5,Gas,Automatic,317125,Makkah,32000.0,False
+Ford,Taurus,2019,Saudi,White,Standard,3.5,Gas,Automatic,62556,Riyadh,85000.0,False
+Mazda,CX9,2019,Saudi,Red,Full,2.5,Gas,Automatic,52000,Jeddah,,True
+Toyota,Land Cruiser,2016,Gulf Arabic,White,Full,4.0,Gas,Manual,220000,Dammam,130000.0,False
+Nissan,Sunny,2018,Saudi,Silver,Standard,1.5,Gas,Automatic,124758,Riyadh,24000.0,False
+Toyota,Hilux,1993,Gulf Arabic,White,Full,2.4,Gas,Manual,25000,Jazan,,True
+Ford,Mustang,2019,Other,White,Full,2.3,Gas,Automatic,52538,Riyadh,138000.0,False
+Lexus,LX,2013,Saudi,Silver,Standard,5.7,Gas,Automatic,240000,Riyadh,145000.0,False
+Toyota,Corolla,2017,Saudi,Silver,Standard,1.6,Gas,Automatic,98696,Dammam,45000.0,False
+Cadillac,XT5,2017,Saudi,White,Standard,3.6,Gas,Automatic,24000,Riyadh,130000.0,False
+Nissan,Patrol,1978,Saudi,White,Standard,,Gas,Manual,30000,Abha,28000.0,False
+Dodge,Charger,2017,Saudi,Red,Full,5.7,Gas,Automatic,64000,Jeddah,145000.0,False
+Other,Other,2021,Other,Yellow,Semi Full,1.2,Gas,Manual,3000,Jeddah,5500.0,False
+Toyota,Hiace,2017,Saudi,Red,Standard,2.7,Gas,Manual,61000,Dammam,63000.0,False
+Hyundai,Elantra,2019,Saudi,White,Standard,1.6,Gas,Automatic,35093,Riyadh,50000.0,False
+Toyota,Furniture,2020,Saudi,White,Standard,4.0,Gas,Automatic,20880,Riyadh,132500.0,False
+Hyundai,Azera,2008,Saudi,Black,Semi Full,2.7,Gas,Automatic,407767,Dammam,17000.0,False
+Toyota,Ciocca,2013,Saudi,White,Semi Full,,Gas,Automatic,210000,Dammam,,True
+Kia,Sportage,2014,Saudi,Brown,Semi Full,2.4,Gas,Automatic,250846,Dammam,,True
+Toyota,Avanza,2016,Saudi,Blue,Standard,1.6,Gas,Automatic,217,Jeddah,37500.0,False
+Ford,Taurus,2011,Saudi,Black,Standard,1.6,Gas,Automatic,268000,Riyadh,28000.0,False
+Chevrolet,Optra,2009,Saudi,Silver,Semi Full,2.0,Gas,Manual,290000,Dammam,7500.0,False
+Mercedes,E,2021,Other,White,Standard,,Gas,Automatic,4000,Riyadh,259000.0,False
+Hyundai,Sonata,2016,Other,Black,Semi Full,2.4,Diesel,Automatic,152000,Qassim,52000.0,False
+GMC,Yukon,2007,Other,Red,Standard,,Gas,Manual,329131,Dammam,,True
+Chevrolet,Tahoe,2007,Other,Another Color,Full,5.3,Gas,Automatic,128,Jeddah,35000.0,False
+Hyundai,H1,2016,Saudi,Blue,Semi Full,2.4,Gas,Automatic,175250,Riyadh,,True
+BMW,The 7,2021,Gulf Arabic,Another Color,Full,2.0,Gas,Automatic,1500,Al-Ahsa,384900.0,False
+Chevrolet,Tahoe,2018,Saudi,Black,Standard,5.3,Gas,Automatic,39000,Aseer,147000.0,False
+Toyota,Furniture,2017,,White,Semi Full,,Gas,,70000,Al-Ahsa,75000.0,False
+Honda,Accord,2014,Saudi,White,Full,2.5,Gas,Automatic,215,Riyadh,45000.0,False
+Hyundai,Tucson,2018,Saudi,Bronze,Semi Full,1.6,Gas,Automatic,27900,Riyadh,72000.0,False
+Chrysler,300,2007,Saudi,Bronze,Full,3.5,Gas,Automatic,30000,Riyadh,,True
+Hyundai,Accent,2017,Saudi,White,Standard,1.4,Gas,Automatic,156000,Riyadh,24000.0,False
+Chevrolet,Tahoe,2008,Saudi,Blue,,,Gas,Automatic,174000,Dammam,,True
+Toyota,Hiace,2016,Saudi,White,Standard,2.7,Gas,Manual,331000,Riyadh,62000.0,False
+Kia,Cerato,2016,Other,Navy,Semi Full,,Gas,Automatic,146268,Dammam,,True
+Lexus,ES,2016,Other,Bronze,Semi Full,3.5,Gas,Automatic,88000,Dammam,115000.0,False
+Toyota,Land Cruiser,2002,Saudi,White,Full,6.0,Gas,Manual,445,Aseer,,True
+Ford,Taurus,2018,Saudi,Blue,Standard,3.5,Gas,Automatic,81165,Riyadh,74000.0,False
+Ford,Expedition,2011,Saudi,Grey,Standard,,Gas,Automatic,212000,Riyadh,,True
+Volkswagen,Passat,2015,Other,Silver,Full,2.5,Diesel,Automatic,70000,Jeddah,73000.0,False
+Hyundai,Elantra,2012,Saudi,Silver,Standard,1.8,Gas,Automatic,222000,Makkah,17500.0,False
+Toyota,Hilux,2017,Saudi,Silver,Full,2.7,Gas,Manual,193,Jeddah,,True
+Mercedes,ML,2013,Saudi,Brown,Full,3.5,Gas,Automatic,97000,Al-Medina,99000.0,False
+Mercedes,Atego,2004,Saudi,White,Standard,,Diesel,Manual,624000,Qassim,,True
+Nissan,Patrol,2019,Saudi,White,Full,,Gas,Automatic,42000,Jeddah,185000.0,False
+Hyundai,Accent,2019,Saudi,White,Standard,1.4,Gas,Automatic,44500,Riyadh,,True
+Toyota,Hilux,2020,Saudi,White,Full,2.4,Diesel,Manual,24000,Riyadh,120000.0,False
+Hyundai,Elantra,2014,Saudi,Grey,Full,2.0,Gas,Automatic,119000,Riyadh,33000.0,False
+Nissan,Datsun,2013,Gulf Arabic,White,Semi Full,,Gas,Manual,300,Makkah,23000.0,False
+Chevrolet,Lumina,2004,Other,White,Semi Full,3.8,Gas,Automatic,280,Riyadh,12500.0,False
+Toyota,Hilux,2016,Gulf Arabic,White,Semi Full,2.7,Gas,Manual,60000,Jeddah,75000.0,False
+Nissan,Patrol,2013,Gulf Arabic,Another Color,Standard,,Gas,Manual,200,Tabouk,80000.0,False
+Lexus,LX,2010,Saudi,White,Semi Full,5.7,Gas,Automatic,301000,Dammam,,True
+Mazda,CX9,2015,Saudi,White,Full,2.5,Gas,Automatic,314000,Riyadh,59000.0,False
+Suzuki,Grand Vitara,2002,Saudi,White,Standard,2.5,Gas,Manual,371000,Makkah,,True
+GMC,Yukon,2018,Saudi,Grey,Standard,5.3,Gas,Automatic,68878,Riyadh,146500.0,False
+Kia,Optima,2015,Saudi,Red,Standard,2.4,Gas,Automatic,100000,Riyadh,37000.0,False
+Toyota,Hilux,2016,Saudi,White,Full,,Gas,Manual,280,Riyadh,,True
+Toyota,Camry,2012,Saudi,Bronze,Full,2.5,Gas,Automatic,265000,Qassim,32000.0,False
+Hyundai,Tucson,2018,Other,Silver,Semi Full,2.0,Gas,Automatic,100000,Jeddah,60000.0,False
+GMC,Envoy,2009,Other,Another Color,Standard,,Gas,Automatic,4300,Hafar Al-Batin,,True
+Hyundai,Sonata,2017,Saudi,Brown,Full,2.4,Gas,Automatic,267,Jazan,,True
+Lincoln,Town Car,1989,Other,Bronze,Full,5.0,Gas,Automatic,45000,Jeddah,,True
+Lexus,RX,2016,Gulf Arabic,Bronze,Full,2.5,Hybrid,Automatic,81000,Dammam,154000.0,False
+Hyundai,Elantra,2016,Other,White,Full,1.6,Diesel,Automatic,74000,Jeddah,50000.0,False
+Lexus,LX,2007,Gulf Arabic,White,Full,4.7,Gas,Automatic,269000,Riyadh,,True
+Chevrolet,Suburban,1999,Other,Golden,Full,,Gas,Automatic,70000,Al-Medina,20000.0,False
+Toyota,Land Cruiser,2021,Saudi,White,Full,4.6,Gas,Automatic,8000,Dammam,295000.0,False
+Toyota,Corolla,2017,Saudi,Silver,Standard,1.6,Gas,Automatic,110000,Dammam,45000.0,False
+Toyota,Corolla,2018,Saudi,Silver,Standard,1.6,Gas,Automatic,87000,Dammam,50000.0,False
+Lexus,IS,2016,Other,White,Full,,Gas,Automatic,96000,Dammam,108000.0,False
+Chrysler,C300,2019,Saudi,Black,Full,3.6,Gas,Automatic,80000,Jeddah,,True
+Chevrolet,Tahoe,2011,Saudi,Black,Semi Full,5.3,Gas,Automatic,200000,Riyadh,42000.0,False
+Mercedes,S,2007,Saudi,Black,Full,3.5,Gas,Automatic,243000,Riyadh,45000.0,False
+Ford,F150,2018,Saudi,Another Color,Semi Full,,Gas,Automatic,50000,Qassim,,True
+Toyota,Corolla,2012,Other,Blue,Standard,,Gas,Automatic,2755,Makkah,25000.0,False
+Toyota,Avalon,2019,Gulf Arabic,Grey,Standard,3.2,Gas,Automatic,44000,Riyadh,2093.0,False
+Land Rover,Range Rover,2016,Gulf Arabic,Grey,Full,,Gas,Automatic,58000,Riyadh,250000.0,False
+Hyundai,Accent,2019,Saudi,Red,Standard,,Gas,Automatic,8103,Dammam,,True
+Toyota,Camry,2001,Saudi,White,Full,1.4,Gas,Manual,399000,Jubail,10000.0,False
+Nissan,Pathfinder,2013,Saudi,Silver,Semi Full,3.5,Gas,Automatic,127000,Riyadh,38000.0,False
+Hyundai,Sonata,2020,Saudi,Golden,Semi Full,2.5,Gas,Automatic,12000,Riyadh,78000.0,False
+Toyota,Rav4,2001,Saudi,Grey,Standard,2.0,Gas,Automatic,480,Jeddah,14000.0,False
+Honda,Civic,2020,Saudi,Silver,Semi Full,1.6,Gas,Automatic,25000,Dammam,68000.0,False
+Ford,F150,2014,Saudi,Silver,Standard,8.0,Gas,Automatic,147000,Riyadh,80000.0,False
+Hyundai,Accent,2010,Saudi,Blue,Full,,Gas,Automatic,224,Aseer,,True
+Lexus,IS,2020,Gulf Arabic,Grey,Full,3.0,Gas,Automatic,10000,Dammam,197000.0,False
+Isuzu,D-MAX,2019,Saudi,Another Color,Semi Full,3.0,Diesel,Automatic,86000,Riyadh,,True
+Audi,A8,2014,Saudi,Black,Full,3.0,Gas,Automatic,175,Riyadh,,True
+Chevrolet,Tahoe,2016,Saudi,Brown,Semi Full,,Gas,Automatic,91000,Riyadh,95000.0,False
+Kia,Cadenza,2018,Saudi,Brown,Full,,Gas,Automatic,120,Hafar Al-Batin,,True
+Cadillac,Escalade,2007,Other,White,Semi Full,8.0,Gas,Automatic,166000,Riyadh,48000.0,False
+Kia,Cadenza,2018,Saudi,Black,Semi Full,1.6,Gas,Automatic,7500,Arar,,True
+Toyota,Land Cruiser,2012,Saudi,White,Full,5.7,Gas,Automatic,311000,Jeddah,115000.0,False
+Honda,Accord,2017,Saudi,Black,Semi Full,2.5,Gas,Automatic,63000,Riyadh,82000.0,False
+Hyundai,Sonata,2020,Saudi,Grey,Standard,2.0,Gas,Automatic,7000,Jeddah,1010.0,False
+Chevrolet,Trailblazer,2004,Other,Black,Full,5.3,Gas,Automatic,3500000,Jeddah,10000.0,False
+HAVAL,H6,2019,Other,White,Full,2.0,Gas,Automatic,62000,Riyadh,55000.0,False
+Kia,Optima,2015,Saudi,Navy,Semi Full,2.0,Gas,Automatic,191,Riyadh,38500.0,False
+Cadillac,XT5,2017,Saudi,Silver,Full,3.6,Gas,Automatic,183000,Riyadh,108000.0,False
+BMW,The 5,2011,Saudi,Silver,Semi Full,3.0,Gas,Automatic,276000,Riyadh,65000.0,False
+Toyota,Furniture,2018,Saudi,Silver,Full,1.0,Gas,Automatic,68000,Riyadh,125000.0,False
+Chevrolet,Suburban,2015,Saudi,Golden,Standard,5.3,Gas,Automatic,198506,Riyadh,111500.0,False
+Kia,Cadenza,2016,Gulf Arabic,Black,Full,,Diesel,Automatic,100,Tabouk,77000.0,False
+Nissan,X-Terra,2014,Saudi,Black,Full,4.0,Gas,Automatic,133000,Jeddah,80000.0,False
+Toyota,Camry,2003,Other,Black,Standard,,Gas,Manual,100000,Riyadh,,True
+Toyota,Previa,2002,Saudi,Oily,Standard,2.9,Gas,Automatic,30923,Riyadh,12000.0,False
+Nissan,Patrol,2020,Saudi,White,Semi Full,,Gas,Automatic,28000,Dammam,,True
+Hyundai,Elantra,2019,Saudi,Silver,Standard,2.0,Gas,Automatic,70568,Riyadh,51500.0,False
+Toyota,Camry,2016,Saudi,Another Color,Semi Full,2.4,Gas,Automatic,268000,Riyadh,58000.0,False
+Hyundai,Senta fe,2016,Other,Navy,Semi Full,,Diesel,Automatic,50100,Riyadh,69000.0,False
+Honda,Accord,2008,Saudi,Golden,Standard,2.4,Gas,Automatic,197000,Abha,20000.0,False
+Chevrolet,Malibu,2016,Other,Black,Full,2.5,Gas,Automatic,202000,Qassim,,True
+GMC,Yukon,2015,Saudi,White,Full,5.3,Gas,Automatic,200000,Dammam,150000.0,False
+BMW,The 7,2010,Saudi,Bronze,Full,,Gas,Automatic,205,Riyadh,45000.0,False
+Hyundai,Sonata,2017,Saudi,White,Standard,2.4,Gas,Automatic,139000,Jeddah,43000.0,False
+Toyota,Furniture,2012,Other,White,Semi Full,2.7,Gas,Automatic,225000,Riyadh,0.0,False
+Chevrolet,Tahoe,2012,Saudi,Silver,Semi Full,,Gas,Automatic,309,Riyadh,,True
+Toyota,Land Cruiser,2001,Saudi,White,Full,1.6,Gas,Automatic,470000,Riyadh,,True
+Nissan,VTC,2014,Gulf Arabic,White,Standard,4.8,Gas,Manual,244000,Qassim,50000.0,False
+Toyota,Land Cruiser,2015,Saudi,White,Full,,Gas,Automatic,1500000,Riyadh,150000.0,False
+Toyota,Camry,2017,Saudi,Silver,Standard,2.5,Gas,Automatic,303000,Dammam,46000.0,False
+Chevrolet,Caprice,2002,Saudi,Silver,Full,5.7,Gas,Automatic,270000,Riyadh,,True
+GAC,GS3,2021,Other,Red,Full,1.3,Gas,Automatic,22600,Riyadh,50000.0,False
+Nissan,Pathfinder,2014,Saudi,White,Semi Full,3.5,Gas,Automatic,198000,Dammam,50000.0,False
+Chevrolet,Caprice,2015,Saudi,Silver,Standard,6.0,Gas,Automatic,262,Jeddah,,True
+GMC,Yukon,2015,Saudi,Another Color,Semi Full,,Gas,Automatic,219000,Makkah,,True
+Ford,Explorer,2010,Saudi,White,Standard,6.0,Gas,Automatic,389160,Aseer,,True
+Ford,Fusion,2016,Saudi,Another Color,Standard,2.5,Gas,Automatic,107590,Riyadh,54500.0,False
+Mazda,2,2011,Saudi,Silver,Standard,1.5,Gas,Automatic,37000,Riyadh,14000.0,False
+Toyota,Yaris,2019,Saudi,White,Standard,1.5,Gas,Automatic,36000,Al-Ahsa,43000.0,False
+Nissan,Navara,2015,Saudi,White,Semi Full,2.5,Gas,Manual,119000,Al-Namas,45000.0,False
+Hyundai,Elantra,2018,Saudi,White,Semi Full,2.0,Gas,Automatic,70000,Aseer,57000.0,False
+Jeep,Cherokee,1999,Other,Black,Full,2.1,Gas,Automatic,250000,Jeddah,15000.0,False
+Nissan,Sylvian Bus,1998,Saudi,White,Standard,,Gas,Manual,200000,Dammam,14000.0,False
+Hyundai,Senta fe,2018,Saudi,White,Standard,3.3,Gas,Automatic,41542,Riyadh,69000.0,False
+Toyota,Innova,2010,Saudi,White,Standard,2.7,Gas,Manual,83000,Riyadh,,True
+Chevrolet,Tahoe,2007,Saudi,Red,Semi Full,4.7,Gas,Automatic,176000,Makkah,,True
+Jaguar,XJ,2014,Saudi,Another Color,Full,3.0,Gas,Automatic,112000,Dammam,95000.0,False
+Ford,Expedition,2003,Other,Brown,Semi Full,8.0,Gas,Automatic,246000,Al-Medina,15000.0,False
+Kia,Sportage,2016,Other,Brown,Semi Full,1.7,Diesel,Automatic,90000,Qassim,59000.0,False
+Jeep,Grand Cherokee,1998,Saudi,Another Color,Standard,,Gas,Automatic,100,Riyadh,,True
+Mazda,CX9,2015,Saudi,Grey,Full,2.5,Gas,Automatic,62000,Qassim,76000.0,False
+Jeep,Compass,2016,Saudi,Brown,Standard,2.4,Gas,Automatic,96213,Riyadh,38500.0,False
+Hyundai,Sonata,2012,Saudi,White,Full,,Gas,Automatic,330000,Makkah,,True
+Toyota,Land Cruiser Pickup,2012,Gulf Arabic,Brown,Semi Full,,Gas,Manual,485000,Qassim,,True
+Mazda,CX9,2019,Saudi,Another Color,Full,2.5,Gas,Automatic,33501,Jeddah,127000.0,False
+Mercedes,C,2020,Gulf Arabic,White,Full,2.0,Gas,Automatic,50000,Riyadh,150000.0,False
+Mercedes,E,2017,Other,Grey,Semi Full,9.0,Gas,Manual,134000,Jeddah,155000.0,False
+Chevrolet,Silverado,2018,Saudi,Silver,Semi Full,,Gas,Automatic,112000,Jubail,77000.0,False
+Chevrolet,Tahoe,2020,Saudi,Oily,Standard,5.3,Gas,Automatic,30800,Makkah,166000.0,False
+Hyundai,Elantra,2017,Saudi,Grey,Full,1.6,Gas,Automatic,132310,Riyadh,49500.0,False
+Bentley,Arnage,2020,Saudi,Black,Standard,1.0,Gas,Automatic,300,Jeddah,772500.0,False
+Nissan,Sunny,2017,Saudi,White,Standard,1.5,Gas,Automatic,58000,Al-Medina,24500.0,False
+Mercedes,E,2015,Other,Black,Full,2.2,Diesel,Automatic,127000,Jeddah,85000.0,False
+Hyundai,Accent,2017,Saudi,Another Color,Standard,1.4,Gas,Automatic,59933,Dammam,29500.0,False
+MG,5,2021,Saudi,Black,Semi Full,1.5,Gas,Automatic,3400,Al-Baha,42000.0,False
+Hyundai,Accent,2019,Saudi,White,Standard,1.4,Gas,Automatic,54000,Dammam,42000.0,False
+Ford,Taurus,2015,Other,Black,Full,,Gas,Automatic,117000,Dammam,69000.0,False
+Mitsubishi,Pajero,2018,Saudi,White,Full,3.8,Gas,Automatic,62000,Aseer,82000.0,False
+Toyota,Land Cruiser,2002,Saudi,Bronze,Standard,2.5,Gas,Automatic,330,Riyadh,,True
+Chevrolet,Tahoe,2015,Saudi,Black,Semi Full,5.3,Gas,Automatic,185000,Khobar,,True
+Mitsubishi,Pajero,2018,Gulf Arabic,Golden,Semi Full,3.5,Gas,Automatic,108000,Riyadh,77000.0,False
+Mitsubishi,L300,2014,Saudi,White,Standard,2.0,Gas,Manual,120000,Riyadh,23000.0,False
+Mercedes,POS24,1982,Other,Silver,Standard,2.4,Diesel,Manual,100000,Riyadh,,True
+Honda,Crosstour,2012,Saudi,White,Full,3.7,Gas,Automatic,240000,Jeddah,38000.0,False
+Hyundai,Elantra,2021,Saudi,Another Color,Full,2.0,Gas,Automatic,14000,Aseer,,True
+Toyota,Avalon,2020,Saudi,White,Full,3.5,Gas,Automatic,33000,Jeddah,164000.0,False
+Hyundai,Elantra,2020,Saudi,Silver,Standard,2.0,Gas,Automatic,50000,Riyadh,,True
+Mercedes,S,2010,Other,Navy,Semi Full,5.5,Gas,Automatic,228811,Al-Ahsa,70000.0,False
+Nissan,Sunny,2019,Saudi,Grey,Standard,1.5,Gas,Automatic,86871,Riyadh,30500.0,False
+Mazda,6,2018,Saudi,White,Standard,2.5,Gas,Automatic,79795,Dammam,63000.0,False
+Mercedes,A,2021,Saudi,Bronze,Semi Full,4.0,Gas,Automatic,250,Jeddah,179000.0,False
+Toyota,Avalon,2020,Saudi,Black,Full,3.6,Gas,Automatic,22000,Jeddah,,True
+Toyota,Corolla,2018,Saudi,Brown,Standard,1.6,Gas,Automatic,55398,Riyadh,49000.0,False
+Hyundai,H1,2012,Saudi,Grey,Full,,Gas,Automatic,240,Al-Jouf,25000.0,False
+Chevrolet,Impala,2015,Saudi,Another Color,Semi Full,3.6,Gas,Automatic,145462,Riyadh,55000.0,False
+GMC,Suburban,1994,Saudi,Brown,Semi Full,1.8,Gas,Automatic,285,Riyadh,,True
+Toyota,Land Cruiser,2015,Saudi,Grey,Full,5.7,Gas,Automatic,240000,Riyadh,158000.0,False
+Ford,Explorer,2009,Saudi,Black,Standard,,Gas,Automatic,215000,Riyadh,,True
+Toyota,Camry,2019,Saudi,Black,Standard,2.5,Gas,Automatic,48000,Riyadh,80000.0,False
+Hyundai,Elantra,2016,Saudi,Another Color,Standard,2.0,Gas,Automatic,194000,Riyadh,,True
+Nissan,Pathfinder,2005,Saudi,White,Semi Full,3.5,Gas,Automatic,308,Dammam,13000.0,False
+Kia,Rio,2016,Saudi,Grey,Semi Full,1.4,Gas,Automatic,138000,Jeddah,30000.0,False
+Toyota,Corolla,2010,Saudi,White,Semi Full,1.6,Gas,Manual,606645,Riyadh,,True
+BMW,The 3,2021,Saudi,Grey,Semi Full,2.0,Gas,Automatic,3500,Jeddah,180000.0,False
+Kia,Rio,2016,Saudi,Grey,Full,,Gas,Automatic,91000,Al-Ahsa,37000.0,False
+Chrysler,300,2014,Other,Black,Full,5.7,Gas,Automatic,188000,Al-Ahsa,57000.0,False
+Toyota,Hilux,2017,Saudi,White,Full,,Gas,Manual,136836,Tabouk,,True
+Toyota,Land Cruiser 70,2013,Gulf Arabic,Brown,Semi Full,1.0,Gas,Manual,150,Tabouk,,True
+SsangYong,Rexton,2011,,White,,,Gas,,246026,Riyadh,,True
+Nissan,Datsun,2016,Gulf Arabic,White,Full,2.4,Gas,Manual,188,Hail,33000.0,False
+GMC,Yukon,2015,Saudi,White,Standard,5.3,Gas,Automatic,82343,Riyadh,125000.0,False
+Chevrolet,Traverse,2016,Other,White,Full,3.5,Gas,Automatic,154000,Dammam,85000.0,False
+Toyota,Hilux,2006,Saudi,White,Full,2.7,Diesel,Manual,300000,Al-Medina,,True
+Hyundai,Elantra,2016,Other,White,Full,1.6,Diesel,Automatic,101715,Qassim,52000.0,False
+Lexus,LX,2015,Saudi,White,Full,,Gas,Automatic,248,Aseer,200000.0,False
+Hyundai,Elantra,2019,Saudi,White,Standard,1.6,Gas,Automatic,84000,Al-Medina,51000.0,False
+Chevrolet,Impala,2019,Gulf Arabic,White,Standard,3.5,Gas,Automatic,53000,Qassim,80000.0,False
+Hyundai,Accent,2018,Saudi,White,Standard,1.4,Gas,Automatic,104681,Riyadh,36500.0,False
+Genesis,G80,2016,Saudi,White,Semi Full,3.5,Gas,Automatic,168000,Riyadh,80000.0,False
+Toyota,Land Cruiser Pickup,2018,Saudi,Another Color,Full,,Gas,Manual,28000,Dammam,147000.0,False
+Mazda,6,2016,Other,Black,Semi Full,2.0,Gas,Manual,172000,Al-Ahsa,45000.0,False
+Hyundai,Azera,2019,Saudi,White,Semi Full,3.5,Gas,Automatic,44271,Dammam,95000.0,False
+Toyota,Land Cruiser,2019,Saudi,White,Full,4.6,Gas,Automatic,38000,Dammam,255000.0,False
+Porsche,Cayenne,2008,Saudi,Another Color,Standard,,Gas,Automatic,190000,Dammam,,True
+Chevrolet,Impala,2018,Saudi,Black,Semi Full,3.6,Gas,Automatic,35000,Taef,85000.0,False
+Toyota,Land Cruiser Pickup,2016,Gulf Arabic,Bronze,Full,,Gas,Manual,100000,Al-Jouf,,True
+Chevrolet,Suburban,2002,Other,Black,Full,5.3,Gas,Automatic,30000,Qassim,,True
+Nissan,Sunny,2019,Saudi,White,Standard,,Gas,Automatic,147008,Jeddah,28000.0,False
+Hyundai,Elantra,2021,Other,White,Full,2.0,Gas,Automatic,3000,Riyadh,90000.0,False
+Mercedes,Axor,2011,Other,White,Standard,,Diesel,Manual,100,Dammam,,True
+Toyota,Land Cruiser,2013,Saudi,White,Full,4.6,Gas,Automatic,281000,Dammam,135000.0,False
+Chevrolet,Tahoe,2016,Saudi,Golden,Standard,5.3,Gas,Automatic,114344,Riyadh,121500.0,False
+Mercedes,GLE,2020,Other,Black,Full,6.9,Gas,Automatic,24000,Riyadh,330000.0,False
+Nissan,Sunny,2018,Saudi,White,Standard,1.5,Gas,Automatic,94000,Dammam,28500.0,False
+Chevrolet,Malibu,2013,Gulf Arabic,Grey,Semi Full,6.0,Gas,Manual,200000,Jeddah,,True
+Mazda,3,2018,Saudi,Brown,Standard,2.0,Gas,Automatic,100000,Riyadh,53000.0,False
+Nissan,Navara,2015,Saudi,White,Standard,,Diesel,Manual,185000,Riyadh,,True
+GMC,Terrain,2013,Saudi,Black,Semi Full,2.4,Gas,Automatic,90000,Jeddah,35000.0,False
+Toyota,Furniture,2015,Saudi,White,Semi Full,2.7,Gas,Automatic,300,Al-Medina,52000.0,False
+Nissan,Altima,2018,Gulf Arabic,Silver,Semi Full,2.5,Gas,Automatic,32000,Riyadh,66000.0,False
+Nissan,Altima,2017,Saudi,White,Standard,2.5,Gas,Automatic,77000,Riyadh,,True
+Toyota,Hiace,2015,Gulf Arabic,White,Semi Full,,Gas,Manual,200000,Riyadh,47000.0,False
+Daihatsu,Delta,2014,Saudi,White,Standard,,Gas,Manual,51000,Jeddah,,True
+Toyota,Land Cruiser 70,2016,Saudi,White,Full,,Gas,Manual,15000,Riyadh,,True
+Toyota,Avalon,2015,Saudi,White,Standard,3.5,Gas,Automatic,249539,Riyadh,77500.0,False
+Toyota,Camry,2016,Saudi,White,Full,2.5,Gas,Automatic,155000,Qassim,52000.0,False
+Toyota,Land Cruiser,2019,Saudi,White,Semi Full,,Gas,Automatic,41000,Riyadh,190000.0,False
+Škoda,Fabia,2007,Saudi,Red,Standard,1.2,Gas,Manual,219000,Riyadh,6000.0,False
+Chrysler,C300,2018,Saudi,Black,Full,5.7,Gas,Automatic,34000,Riyadh,80000.0,False
+Jaguar,XF,2009,Saudi,Another Color,Semi Full,6.0,Gas,Automatic,50000,Riyadh,35000.0,False
+Toyota,Camry,2013,Saudi,White,Full,2.5,Gas,Automatic,185000,Riyadh,,True
+Toyota,Hilux,2009,Saudi,White,Standard,1.5,Gas,Manual,25788,Makkah,30000.0,False
+Chevrolet,Tahoe,2011,Saudi,Grey,Standard,5.3,Gas,Automatic,304000,Jubail,50000.0,False
+Mercedes,CLA,2017,Saudi,Red,Full,,Gas,Automatic,103000,Riyadh,110000.0,False
+Kia,Carnival,2017,Gulf Arabic,White,Semi Full,3.8,Gas,Automatic,77000,Riyadh,58000.0,False
+Chevrolet,Suburban,2016,Saudi,White,Semi Full,,Gas,Automatic,90000,Al-Medina,,True
+Ford,Explorer,2016,Other,Grey,Full,3.6,Gas,Automatic,131000,Dammam,113000.0,False
+Hyundai,Sonata,2015,Gulf Arabic,Red,Standard,2.4,Gas,Automatic,80000,Riyadh,45000.0,False
+Honda,Accord,2010,Saudi,White,Semi Full,2.4,Gas,Automatic,365000,Al-Medina,35000.0,False
+Ford,Expedition,2016,Saudi,Red,Standard,3.5,Gas,Automatic,70263,Riyadh,89000.0,False
+Toyota,FJ,2017,Saudi,White,Standard,4.0,Gas,Automatic,100329,Riyadh,121500.0,False
+Toyota,Hilux,2016,Other,White,Full,,Gas,Automatic,208,Hail,77000.0,False
+GMC,Suburban,2005,Saudi,Another Color,Semi Full,5.3,Gas,Automatic,420000,Dammam,25000.0,False
+Mitsubishi,Pajero,2015,Other,Brown,Semi Full,3.5,Gas,Automatic,153000,Al-Ahsa,,True
+Mazda,CX9,2020,Saudi,White,Full,2.5,Gas,Automatic,30877,Jeddah,135000.0,False
+Hyundai,Accent,2020,Saudi,Silver,Standard,1.4,Gas,Automatic,22550,Riyadh,41500.0,False
+Nissan,Navara,2014,Saudi,White,Semi Full,2.5,Gas,Automatic,178754,Riyadh,45000.0,False
+Hyundai,Elantra,2016,Saudi,Grey,Standard,2.0,Gas,Automatic,117000,Riyadh,39000.0,False
+HAVAL,H6,2020,Saudi,Silver,Standard,2.0,Gas,Automatic,20000,Dammam,57000.0,False
+GMC,Yukon,2011,Saudi,White,Full,5.3,Gas,Automatic,342000,Riyadh,55000.0,False
+Classic,Mini Cooper,1972,Other,Another Color,Full,1.3,Gas,Manual,1000,Dammam,42000.0,False
+Maserati,Quattroporte,2015,Saudi,Navy,Full,3.0,Gas,Automatic,125000,Dammam,125000.0,False
+Toyota,Hilux,2009,Saudi,White,Semi Full,,Gas,Manual,426000,Aseer,32000.0,False
+Mercedes,C,2017,Other,Grey,Full,2.0,Gas,Automatic,98000,Jeddah,148000.0,False
+Toyota,Camry,2016,Saudi,Golden,Standard,2.5,Gas,Automatic,377000,Dammam,,True
+Toyota,Corolla,2015,Saudi,Grey,Standard,1.6,Gas,Automatic,228000,Makkah,,True
+Toyota,Land Cruiser Pickup,1983,Saudi,Bronze,Standard,1.5,Gas,Manual,2580,Aseer,15000.0,False
+Toyota,Hilux,2016,Gulf Arabic,White,Full,2.4,Gas,Manual,164000,Al-Jouf,,True
+Ford,Taurus,2014,Saudi,Orange,Standard,2.0,Gas,Automatic,152000,Dammam,55000.0,False
+Ford,Fusion,2016,Gulf Arabic,White,Semi Full,1.2,Gas,Automatic,99200,Dammam,45000.0,False
+Toyota,Land Cruiser,2004,Saudi,White,Full,4.0,Gas,Manual,600000,Jeddah,34800.0,False
+Ford,Victoria,2003,Other,Another Color,Standard,,Gas,Automatic,280000,Najran,,True
+Daihatsu,Gran Max,2015,Saudi,White,Standard,1.5,Gas,Automatic,53000,Jeddah,30000.0,False
+Toyota,Corolla,2020,Saudi,White,Standard,1.6,Gas,Automatic,30500,Riyadh,62000.0,False
+Changan,Eado,2020,Saudi,Red,Semi Full,1.6,Gas,Automatic,91000,Dammam,43000.0,False
+Mercedes,C,2015,Gulf Arabic,Black,Semi Full,,Gas,Automatic,85000,Qassim,119000.0,False
+GMC,Sierra,2015,Saudi,Silver,Full,,Gas,Automatic,222000,Riyadh,,True
+Ford,Taurus,2015,Other,White,Full,3.5,Gas,Automatic,121000,Dammam,81000.0,False
+Mercury,Grand Marquis,2000,Other,Silver,Standard,,Gas,Automatic,470000,Riyadh,,True
+Jeep,Grand Cherokee,2012,Other,Navy,Full,8.0,Gas,Automatic,210000,Riyadh,47000.0,False
+Toyota,Innova,2017,Saudi,White,Full,2.7,Gas,Automatic,175559,Riyadh,76500.0,False
+Mercedes,SEL,1991,Saudi,Black,Full,,Gas,Automatic,277,Riyadh,28000.0,False
+Nissan,Patrol,1998,Gulf Arabic,White,Full,4.5,Gas,Automatic,595000,Taef,20000.0,False
+Ford,Ranger,2011,Saudi,White,Full,,Gas,Manual,168000,Riyadh,24000.0,False
+Chevrolet,Tahoe,2012,Saudi,White,Semi Full,,Gas,Automatic,231000,Riyadh,,True
+Kia,Cerato,2015,Saudi,Navy,Full,2.0,Gas,Automatic,104000,Al-Ahsa,28000.0,False
+Chevrolet,Spark,2019,Saudi,White,Standard,1.4,Gas,Automatic,90000,Riyadh,26000.0,False
+Nissan,Datsun,2013,Saudi,White,Full,2.4,Gas,Manual,200935,Dammam,,True
+Cadillac,DTS,2008,Saudi,Black,Full,5.7,Gas,Automatic,150000,Riyadh,,True
+Hyundai,Sonata,2016,Other,White,Full,1.6,Diesel,Automatic,78220,Qassim,62000.0,False
+Toyota,Land Cruiser,2019,Saudi,White,Full,,Gas,Automatic,35000,Hafar Al-Batin,,True
+Hyundai,Elantra,2014,Saudi,White,Full,1.6,Gas,Automatic,410000,Riyadh,25000.0,False
+Chevrolet,Optra,2009,Saudi,Golden,Semi Full,1.4,Gas,Manual,50000,Riyadh,,True
+Geely,Azkarra,2021,Saudi,White,Full,1.5,Gas,Automatic,783,Qassim,,True
+Hyundai,Accent,2019,Saudi,Silver,Standard,1.4,Gas,Automatic,58000,Riyadh,39000.0,False
+Mazda,CX5,2020,Saudi,Red,Standard,2.5,Gas,Automatic,25000,Jeddah,84000.0,False
+Mazda,CX9,2016,Gulf Arabic,Black,Full,,Gas,Automatic,130000,Qassim,,True
+Toyota,Land Cruiser,2019,Gulf Arabic,White,Full,4.0,Gas,Automatic,62000,Riyadh,195000.0,False
+Toyota,FJ,2013,Saudi,Bronze,Full,1.0,Gas,Automatic,296000,Riyadh,79000.0,False
+Lexus,ES,2012,Saudi,White,Full,3.5,Gas,Automatic,48000,Jeddah,,True
+Chevrolet,Avalanche,2007,Other,Grey,Semi Full,6.5,Gas,Automatic,383,Riyadh,,True
+Kia,Rio,2016,Gulf Arabic,White,Standard,1.4,Gas,Automatic,180000,Riyadh,28000.0,False
+Hyundai,Accent,2019,Saudi,Bronze,Semi Full,1.4,Gas,Automatic,25000,Al-Medina,39000.0,False
+Mercedes,S,2021,Other,Black,Full,3.5,Gas,Automatic,476,Riyadh,696000.0,False
+Ford,Echo Sport,2014,Saudi,Bronze,Standard,1.5,Gas,Automatic,107000,Dammam,,True
+Lexus,LS,2008,Saudi,Navy,Full,4.6,Gas,Automatic,299000,Dammam,38000.0,False
+Toyota,Furniture,2019,Saudi,White,Semi Full,4.0,Gas,Automatic,47000,Jeddah,120000.0,False
+Hyundai,Veracruz,2008,Saudi,Silver,Standard,1.0,Gas,Automatic,135000,Sabya,17000.0,False
+Hyundai,Tucson,2014,Gulf Arabic,Grey,Semi Full,,Gas,Automatic,126000,Riyadh,,True
+Nissan,Patrol,2018,Saudi,Black,Full,4.0,Gas,Automatic,223000,Riyadh,,True
+Ford,Echo Sport,2015,Saudi,White,Standard,1.5,Gas,Automatic,126700,Riyadh,,True
+Mercedes,S,2011,Saudi,Grey,Full,,Gas,Automatic,189,Al-Medina,100000.0,False
+Toyota,Aurion,2014,Saudi,Silver,Semi Full,,Gas,Automatic,227000,Arar,,True
+Toyota,Yaris,2019,Saudi,Brown,Semi Full,1.6,Gas,Automatic,50000,Dammam,40000.0,False
+Toyota,Hilux,2014,,White,,,Gas,Manual,270000,Riyadh,,True
+Toyota,Land Cruiser,2003,Saudi,Black,Semi Full,4.5,Gas,Automatic,335000,Dammam,51000.0,False
+Nissan,Datsun,2015,Saudi,White,Full,,Gas,Manual,200000,Taef,35000.0,False
+Hyundai,Creta,2017,Saudi,Silver,Semi Full,1.6,Gas,Automatic,125000,Al-Ahsa,57000.0,False
+Chrysler,C300,2016,Other,Silver,Standard,3.6,Gas,Automatic,190000,Taef,,True
+Hyundai,Senta fe,2016,Other,Silver,Semi Full,2.0,Diesel,Automatic,105000,Riyadh,76000.0,False
+Genesis,G80,2016,Saudi,Black,Semi Full,3.8,Gas,Automatic,165061,Riyadh,85500.0,False
+Hyundai,Accent,2018,Saudi,Silver,Standard,1.4,Gas,Automatic,64126,Dammam,32000.0,False
+Chevrolet,Tahoe,2009,Saudi,Bronze,Standard,5.7,Gas,Automatic,422000,Riyadh,,True
+Lexus,ES,2013,Saudi,White,Semi Full,,Gas,Automatic,200000,Riyadh,75000.0,False
+Mercedes,E,2016,Other,Black,Standard,,Gas,Automatic,110440,Riyadh,98000.0,False
+Mazda,CX9,2015,Saudi,White,Full,3.7,Gas,Automatic,217162,Riyadh,68500.0,False
+Toyota,Hilux,2020,Gulf Arabic,White,Full,2.7,Gas,Manual,53000,Riyadh,103000.0,False
+Toyota,Furniture,2019,Saudi,White,Standard,2.7,Gas,Automatic,100665,Riyadh,88500.0,False
+Nissan,Patrol,2017,Saudi,White,Full,4.6,Gas,Automatic,31538,Riyadh,161500.0,False
+Jeep,Grand Cherokee,2011,Other,Golden,Full,5.7,Gas,Automatic,266000,Al-Ahsa,36000.0,False
+Mercedes,E,2020,Saudi,Grey,Full,2.0,Gas,Automatic,10000,Makkah,285000.0,False
+Mercedes,S,2007,Saudi,Red,Full,,Gas,Automatic,200000,Al-Medina,,True
+Chevrolet,Tahoe,2008,Saudi,Black,Full,,Gas,Automatic,250000,Riyadh,32000.0,False
+BMW,The 7,2014,Gulf Arabic,White,Standard,,Gas,Automatic,182,Jeddah,,True
+Hyundai,Accent,2019,Saudi,White,Standard,1.4,Gas,Automatic,66000,Riyadh,,True
+Changan,Seven,2020,Saudi,Red,Standard,1.5,Gas,Automatic,47528,Riyadh,28500.0,False
+Hyundai,H1,2016,Saudi,White,Semi Full,2.4,Gas,Automatic,424000,Jeddah,,True
+Mazda,CX9,2020,Saudi,Grey,Full,4.0,Gas,Automatic,51000,Riyadh,130000.0,False
+GMC,Yukon,2009,Saudi,Bronze,Standard,4.8,Gas,Automatic,350000,Riyadh,38000.0,False
+Ford,Taurus,2015,Saudi,Grey,Full,,Gas,Automatic,180000,Riyadh,60000.0,False
+MG,6,2020,Saudi,White,Full,2.0,Gas,Automatic,29814,Riyadh,61500.0,False
+Mazda,CX9,2014,Saudi,Grey,Semi Full,2.5,Gas,Manual,289000,Riyadh,50000.0,False
+Mazda,6,2017,Gulf Arabic,Red,Semi Full,2.5,Gas,Automatic,90000,Jubail,52000.0,False
+Toyota,Camry,2016,Saudi,White,Semi Full,2.7,Gas,Automatic,194710,Abha,55000.0,False
+Ford,Mustang,2016,Other,Red,Semi Full,3.7,Gas,Automatic,79000,Riyadh,98000.0,False
+Honda,Pilot,2012,Saudi,White,,,Gas,Automatic,266700,Jeddah,30000.0,False
+Hyundai,H1,2020,Saudi,White,Standard,2.4,Gas,Automatic,32000,Riyadh,,True
+Dodge,Charger,2014,Other,Black,Standard,,Gas,Automatic,240000,Riyadh,,True
+Lexus,LX,2015,Saudi,White,Full,5.7,Gas,Automatic,299,Hafar Al-Batin,,True
+GMC,Envoy,2002,Other,Grey,Full,3.5,Gas,Automatic,123456,Dammam,,True
+Mercedes,E,2018,Gulf Arabic,Black,Semi Full,2.0,Gas,Automatic,250000,Jeddah,105000.0,False
+Ford,Taurus,2013,Saudi,White,Semi Full,3.5,Gas,Automatic,280000,Riyadh,46000.0,False
+Toyota,Hilux,1991,Gulf Arabic,White,Standard,2.4,Gas,Manual,9999,Riyadh,16000.0,False
+Toyota,Hilux,2015,Gulf Arabic,White,Semi Full,,Gas,Manual,310,Riyadh,40000.0,False
+Genesis,G80,2017,Saudi,Grey,Semi Full,3.8,Gas,Automatic,240000,Jeddah,80000.0,False
+Porsche,Cayenne S,2008,Gulf Arabic,Grey,Full,,Gas,Automatic,172000,Riyadh,,True
+Nissan,Pathfinder,2014,Gulf Arabic,White,Semi Full,4.0,Gas,Automatic,208000,Riyadh,,True
+Jeep,Wrangler,2014,Saudi,Grey,Standard,,Gas,Automatic,77000,Riyadh,,True
+Hyundai,Accent,2019,Saudi,Silver,Standard,1.4,Gas,Automatic,72000,Dammam,40000.0,False
+Toyota,Land Cruiser,2014,Gulf Arabic,White,Full,4.6,Gas,Automatic,213000,Dammam,142000.0,False
+Hyundai,Accent,2017,Saudi,White,Standard,1.6,Gas,Automatic,112000,Dammam,32000.0,False
+Toyota,Land Cruiser,2019,Gulf Arabic,White,Full,,Gas,Manual,74000,Dammam,180000.0,False
+Land Rover,Other,2013,Saudi,Golden,Full,,Gas,Automatic,130000,Dammam,,True
+Toyota,Hilux,2017,Saudi,White,Full,,Gas,Automatic,102000,Al-Ahsa,90000.0,False
+Hyundai,Elantra,2020,Saudi,White,Standard,2.0,Gas,Automatic,132000,Dammam,53000.0,False
+GMC,Yukon,2013,Saudi,White,Standard,,Gas,Automatic,327000,Dammam,45000.0,False
+GMC,Sierra,2021,Saudi,Grey,Full,5.3,Gas,Automatic,2000,Dammam,187000.0,False
+Ford,Taurus,2015,Saudi,Grey,Standard,3.6,Gas,Automatic,130243,Riyadh,58000.0,False
+BMW,The M,2007,Saudi,Black,Full,,Gas,Automatic,145000,Al-Ahsa,,True
+Lexus,LX,2005,Other,White,Full,4.8,Gas,Automatic,225000,Abha,45000.0,False
+Kia,Cerato,2016,Other,Grey,Standard,1.6,Gas,Automatic,18000,Al-Ahsa,31000.0,False
+Toyota,Avalon,2017,Saudi,Grey,Full,3.5,Gas,Automatic,104159,Riyadh,106500.0,False
+Changan,CS95,2021,Saudi,Black,Full,,Gas,Automatic,33000,Riyadh,,True
+Hyundai,Sonata,2017,Saudi,White,Semi Full,2.5,Gas,Automatic,174000,Hafar Al-Batin,,True
+Honda,Accord,2017,Other,Black,Standard,,Gas,Automatic,141000,Hail,55000.0,False
+Toyota,Land Cruiser,2007,Saudi,White,Full,4.5,Gas,Automatic,315000,Dammam,63000.0,False
+Toyota,Furniture,2015,Saudi,Grey,Standard,1.3,Gas,Automatic,243000,Riyadh,55000.0,False
+Lexus,IS,2008,Saudi,Bronze,Semi Full,2.0,Gas,Automatic,400000,Riyadh,22000.0,False
+Chevrolet,Cruze,2017,Saudi,Grey,Semi Full,1.8,Gas,Automatic,101000,Dammam,30000.0,False
+Hyundai,Senta fe,2016,Other,Another Color,Standard,2.0,Diesel,Automatic,193000,Dammam,61000.0,False
+Lexus,LX,2020,Gulf Arabic,White,Full,5.7,Gas,Automatic,105,Riyadh,425000.0,False
+Ford,Victoria,2008,Saudi,Blue,Semi Full,4.6,Gas,Automatic,3666,Al-Ahsa,16000.0,False
+Changan,CS95,2020,Saudi,Brown,Semi Full,,Gas,Automatic,22058,Dammam,,True
+Ford,F150,2013,Saudi,White,Standard,5.0,Gas,Automatic,222000,Dammam,38000.0,False
+Hyundai,Azera,2018,Saudi,Another Color,Standard,3.5,Gas,Automatic,147,Tabouk,2049.0,False
+Hyundai,Sonata,2013,Saudi,White,Full,2.5,Gas,Automatic,286000,Dammam,,True
+Chevrolet,Caprice,1995,Other,White,Full,5.5,Gas,Automatic,252,Riyadh,4500.0,False
+Chevrolet,Tahoe,2013,Saudi,Another Color,Semi Full,,Gas,Automatic,172000,Jeddah,60000.0,False
+Kia,Cadenza,2017,Saudi,Brown,Standard,3.3,Gas,Automatic,15000,Riyadh,60000.0,False
+Chevrolet,Tahoe,2018,Saudi,Brown,Semi Full,5.3,Gas,Automatic,26000,Dammam,,True
+Lexus,NX,2020,Other,Silver,Full,,Gas,Automatic,11000,Riyadh,,True
+Toyota,Ciocca,2016,Saudi,Silver,Semi Full,5.7,Gas,Automatic,235000,Dammam,86000.0,False
+GMC,Yukon,2016,Saudi,Another Color,Semi Full,5.3,Gas,Automatic,55106,Riyadh,150000.0,False
+Toyota,Furniture,2020,Saudi,White,Semi Full,2.7,Gas,Automatic,28000,Dammam,110000.0,False
+Nissan,Patrol,2014,Saudi,White,Full,5.6,Gas,Automatic,106000,Dammam,135000.0,False
+GMC,Yukon,2019,Saudi,Another Color,Standard,5.3,Gas,Automatic,83000,Jeddah,165000.0,False
+Mercedes,C,2018,Saudi,Silver,Full,2.1,Gas,Automatic,10000,Jeddah,200000.0,False
+Ford,Mustang,2016,Other,Red,Full,,Gas,Automatic,84000,Dammam,97000.0,False
+Ford,Victoria,2011,Saudi,Golden,Full,,Gas,Automatic,128,Najran,48000.0,False
+Toyota,Corolla,2018,Saudi,Silver,Standard,1.6,Gas,Automatic,90084,Riyadh,50000.0,False
+GMC,Savana,2007,Saudi,Silver,Full,,Gas,Automatic,166000,Riyadh,,True
+Lexus,LX,2015,Saudi,White,Full,5.7,Gas,Automatic,108020,Riyadh,,True
+Toyota,Hilux,2018,Saudi,White,Full,2.7,Gas,Manual,71000,Al-Medina,62000.0,False
+Toyota,Furniture,2012,Saudi,White,Full,,Gas,Automatic,213,Taef,58000.0,False
+Hyundai,Sonata,2012,Saudi,White,Semi Full,2.4,Gas,Automatic,487000,Tabouk,19000.0,False
+Toyota,Rav4,2016,Saudi,White,Standard,2.5,Gas,Automatic,152000,Jeddah,,True
+Mercedes,S,2015,Gulf Arabic,White,Full,3.0,Gas,Automatic,96500,Dammam,220000.0,False
+Toyota,Yaris,2018,Saudi,Red,Standard,1.5,Gas,Automatic,195000,Jeddah,31000.0,False
+Toyota,Innova,2006,Saudi,Black,Standard,2.7,Gas,Manual,498000,Riyadh,,True
+Hyundai,Azera,2021,Saudi,Bronze,Standard,3.5,Gas,Automatic,9000,Riyadh,122000.0,False
+Aston Martin,DB9,2010,Saudi,Bronze,Full,6.0,Gas,Automatic,71000,Dammam,180000.0,False
+Toyota,Furniture,2015,Saudi,Navy,Standard,2.7,Gas,Automatic,221000,Al-Medina,,True
+Isuzu,D-MAX,2018,Saudi,White,Standard,2.5,Diesel,Manual,203957,Riyadh,68500.0,False
+Mercedes,S,2014,Gulf Arabic,Blue,Full,5.0,Gas,Automatic,124000,Dammam,215000.0,False
+Ford,Focus,2012,Saudi,Black,Semi Full,,Gas,Automatic,160000,Riyadh,,True
+Ford,F150,2012,Saudi,Black,Standard,3.0,Gas,Automatic,352000,Riyadh,38000.0,False
+Mercedes,ML,2013,Gulf Arabic,Another Color,Full,5.5,Gas,Automatic,140000,Riyadh,120000.0,False
+Ford,Marquis,2008,Saudi,White,Semi Full,1.6,Gas,Automatic,4000000,Jeddah,,True
+Toyota,Hilux,2015,Saudi,White,Semi Full,2.7,Gas,Manual,328000,Qassim,65000.0,False
+Toyota,Land Cruiser 70,2020,Saudi,White,Full,,Gas,Manual,45000,Taef,2450.0,False
+Ford,Taurus,2019,Saudi,Silver,Standard,2.0,Gas,Automatic,54000,Riyadh,80000.0,False
+Chevrolet,Silverado,2016,Saudi,Silver,Semi Full,5.3,Gas,Automatic,179000,Hail,95000.0,False
+Mercedes,E,2019,Other,White,Standard,2.0,Diesel,Automatic,28000,Riyadh,185000.0,False
+Toyota,Prado,2019,Gulf Arabic,White,Full,4.0,Gas,Automatic,58000,Riyadh,151000.0,False
+Chevrolet,Tahoe,2013,Saudi,Black,Semi Full,5.3,Gas,Automatic,372,Yanbu,,True
+Nissan,Sunny,2018,Saudi,Silver,Standard,1.5,Gas,Automatic,97000,Dammam,28000.0,False
+Mazda,3,2007,Saudi,Navy,Standard,1.4,Gas,Automatic,235000,Riyadh,,True
+Toyota,Land Cruiser,2004,Saudi,White,Standard,,Gas,Manual,425000,Jazan,35000.0,False
+Hyundai,Accent,2017,Saudi,White,Standard,1.4,Gas,Automatic,135000,Jeddah,27500.0,False
+Kia,Rio,2012,Other,Grey,Full,,Gas,Automatic,179,Riyadh,18000.0,False
+Hyundai,Elantra,2020,Saudi,Silver,Semi Full,2.0,Gas,Automatic,47000,Riyadh,1221.0,False
+Dodge,Durango,2013,Saudi,Grey,Full,5.7,Gas,Automatic,213000,Riyadh,40000.0,False
+Ford,Marquis,2010,Other,Silver,Full,5.0,Gas,Automatic,270000,Riyadh,19000.0,False
+Nissan,Altima,2018,Saudi,White,Semi Full,2.5,Gas,Automatic,77000,Jeddah,65000.0,False
+Toyota,Innova,2014,Saudi,White,Standard,2.7,Gas,Manual,282000,Jubail,35000.0,False
+Ford,Expedition,2013,Saudi,White,Standard,5.4,Gas,Automatic,78000,Dammam,64000.0,False
+GMC,Yukon,2008,Saudi,Golden,Semi Full,,Gas,Automatic,280000,Taef,42000.0,False
+Ford,Taurus,2015,,Red,,,Gas,Automatic,175000,Riyadh,,True
+Nissan,Sunny,2019,Saudi,Silver,Standard,1.5,Gas,Automatic,73700,Dammam,,True
+Toyota,Rav4,2017,Saudi,Grey,Standard,2.5,Gas,Automatic,235614,Riyadh,67500.0,False
+Hyundai,Accent,2018,Saudi,White,Standard,1.4,Gas,Automatic,51000,Riyadh,34000.0,False
+Toyota,Corolla,2017,Saudi,White,Standard,1.6,Gas,Automatic,249410,Dammam,43000.0,False
+Lexus,LX,2013,Saudi,White,Full,5.7,Gas,Automatic,252000,Aseer,145000.0,False
+Mercedes,S,2011,Saudi,White,Full,3.8,Gas,Automatic,203000,Al-Medina,98000.0,False
+Ford,Taurus,2018,Saudi,White,Standard,2.0,Gas,Automatic,71000,Riyadh,65000.0,False
+Mazda,CX3,2019,Saudi,Black,Semi Full,,Gas,Automatic,49000,Riyadh,,True
+Hyundai,Sonata,2020,Saudi,White,Full,2.5,Gas,Automatic,11000,Makkah,110000.0,False
+Hyundai,Sonata,2015,Other,White,Full,2.4,Gas,Automatic,72000,Qurayyat,,True
+BMW,X,2011,Other,Black,Full,6.0,Gas,Automatic,160000,Riyadh,45000.0,False
+Toyota,Camry,2009,Saudi,White,Full,2.4,Gas,Automatic,385830,Riyadh,,True
+Chevrolet,Tahoe,2013,Saudi,Brown,Semi Full,,Gas,Automatic,250000,Riyadh,70000.0,False
+Nissan,Datsun,2015,Saudi,White,Full,1.7,Gas,Manual,130,Tabouk,,True
+Toyota,FJ,2012,Saudi,White,Full,,Gas,Automatic,348,Taef,65000.0,False
+Hyundai,Elantra,2020,Saudi,Silver,Semi Full,2.0,Gas,Automatic,27000,Abha,1010.0,False
+Ford,Victoria,2011,Other,Black,Full,,Gas,Automatic,150000,Jeddah,25000.0,False
+Nissan,Sunny,2019,Saudi,Silver,Standard,1.5,Gas,Automatic,105509,Riyadh,26000.0,False
+Ford,Explorer,2013,Other,White,Full,3.5,Gas,Automatic,111251,Riyadh,74000.0,False
+Ford,Expedition,2016,Saudi,White,Semi Full,,Gas,Automatic,98000,Riyadh,72000.0,False
+Toyota,Land Cruiser,2011,Saudi,White,Full,,Gas,Automatic,3226,Riyadh,,True
+Toyota,Corolla,2016,Other,White,Standard,5.8,Gas,Automatic,114,Tabouk,35000.0,False
+Toyota,Camry,2016,Saudi,Silver,Standard,2.5,Gas,Automatic,183541,Riyadh,53000.0,False
+Hyundai,H1,2018,Saudi,Blue,Semi Full,2.4,Gas,Automatic,49000,Aseer,70000.0,False
+Kia,Sportage,2015,,Red,,,Gas,Automatic,147000,Riyadh,38000.0,False
+Volkswagen,Passat,2014,Saudi,Navy,Semi Full,2.5,Gas,Automatic,262000,Jubail,,True
+Kia,Carnival,2016,Gulf Arabic,Bronze,Semi Full,2.5,Gas,Automatic,125000,Al-Ahsa,,True
+GMC,Sierra,2020,Saudi,Navy,Standard,5.3,Gas,Automatic,17000,Dammam,156000.0,False
+Aston Martin,Vantage,2012,Saudi,Blue,Full,6.0,Gas,Manual,880,Dammam,550000.0,False
+Toyota,Furniture,2016,Gulf Arabic,Grey,Semi Full,2.7,Gas,Automatic,211000,Riyadh,69000.0,False
+Chevrolet,Suburban,2008,Other,Black,Full,8.2,Gas,Automatic,323,Aseer,,True
+Hyundai,Accent,2017,Saudi,White,Semi Full,,Gas,Automatic,183000,Dammam,24500.0,False
+Hyundai,Accent,2017,Saudi,Grey,Full,1.6,Gas,Automatic,140000,Jeddah,30000.0,False
+Honda,CRV,2014,Saudi,White,Semi Full,2.4,Gas,Automatic,215000,Dammam,50000.0,False
+Nissan,VTC,2016,Gulf Arabic,White,Standard,,Gas,Manual,55000,Qurayyat,,True
+Nissan,Pathfinder,2013,Saudi,White,Standard,3.5,Gas,Automatic,96000,Dammam,,True
+Lexus,LX,2021,Saudi,White,Full,5.7,Gas,Automatic,457,Qassim,,True
+Nissan,Sunny,2016,Saudi,Another Color,Standard,1.5,Gas,Automatic,146000,Riyadh,20000.0,False
+Hyundai,Sonata,2019,Saudi,White,Standard,2.4,Gas,Automatic,106000,Jeddah,56000.0,False
+Mercedes,GT,2020,Other,Black,Standard,,Gas,Automatic,35211,Riyadh,463000.0,False
+Ford,Taurus,2016,Other,White,Full,3.5,Gas,Automatic,91815,Riyadh,86000.0,False
+Lexus,LS,2011,Other,White,Full,,Gas,Automatic,220,Jeddah,90000.0,False
+GMC,Sierra,2015,Saudi,Another Color,Full,6.2,Gas,Automatic,137000,Riyadh,,True
+Hyundai,Sonata,2018,Saudi,Brown,Semi Full,2.4,Gas,Automatic,90000,Riyadh,57000.0,False
+Toyota,Land Cruiser Pickup,2021,Saudi,White,Full,4.0,Gas,Manual,200,Riyadh,,True
+Audi,A8,2013,Saudi,Navy,Full,3.0,Gas,Automatic,130,Riyadh,91000.0,False
+Hyundai,Accent,2018,Saudi,Black,Standard,1.4,Gas,Automatic,105000,Riyadh,35000.0,False
+Toyota,Camry,2016,Saudi,White,Standard,2.5,Gas,Automatic,230000,Hail,,True
+Toyota,Camry,2016,Gulf Arabic,White,Semi Full,2.5,Gas,Automatic,111,Riyadh,49000.0,False
+Nissan,Patrol,2007,Saudi,White,Standard,4.5,Gas,Manual,450,Riyadh,,True
+Toyota,Corolla,2013,Saudi,White,Standard,2.0,Gas,Automatic,183000,Qassim,30000.0,False
+Lexus,GS,2016,Other,Silver,Semi Full,2.5,Gas,Automatic,58000,Dammam,137000.0,False
+Hyundai,Kona,2020,Saudi,White,Standard,2.0,Gas,Automatic,10239,Riyadh,66500.0,False
+Toyota,Rav4,2018,Saudi,Another Color,Full,2.5,Gas,Automatic,48000,Jeddah,,True
+Kia,Sorento,2013,Saudi,Silver,Full,3.3,Gas,Automatic,293000,Al-Jouf,35000.0,False
+Toyota,Hilux,2016,Saudi,White,Standard,2.7,Gas,Manual,220424,Dammam,62000.0,False
+Toyota,Corolla,2015,Other,Another Color,Semi Full,1.6,Gas,Automatic,309000,Khobar,32000.0,False
+GMC,Suburban,1997,Saudi,Silver,Standard,,Gas,Automatic,20000,Qassim,45000.0,False
+Chevrolet,Tahoe,2020,Saudi,Grey,Standard,,Gas,Automatic,30000,Dammam,155000.0,False
+Ford,Taurus,2017,Saudi,Another Color,Full,,Gas,Automatic,147000,Al-Medina,,True
+Toyota,Land Cruiser,2008,Saudi,White,Standard,,Gas,Manual,280,Aseer,,True
+Toyota,Camry,2010,Saudi,White,Semi Full,,Gas,Manual,311000,Riyadh,,True
+Mitsubishi,Pajero,2017,Saudi,White,Full,3.5,Gas,Automatic,136000,Dammam,67000.0,False
+Hyundai,Azera,2013,Saudi,White,Semi Full,1.6,Gas,Automatic,300,Al-Medina,,True
+Ford,Taurus,2015,Other,White,Full,3.1,Gas,Automatic,96000,Dammam,81000.0,False
+Chrysler,300,2016,Gulf Arabic,Black,Full,3.5,Gas,Automatic,18000,Riyadh,86000.0,False
+Toyota,Yaris,2016,Saudi,White,Standard,1.5,Gas,Automatic,126000,Dammam,28000.0,False
+Mitsubishi,Attrage,2021,Saudi,Grey,Standard,,Gas,Automatic,900,Riyadh,37000.0,False
+Toyota,Land Cruiser,2014,Saudi,White,Full,9.0,Gas,Automatic,360,Dammam,,True
+Maserati,Gamble,2015,Saudi,White,Full,,Gas,Automatic,85000,Riyadh,,True
+Chevrolet,Impala,2019,Saudi,Black,Standard,3.6,Gas,Automatic,22000,Riyadh,,True
+Toyota,Land Cruiser,2017,Gulf Arabic,White,Full,5.7,Gas,Automatic,120000,Jeddah,225000.0,False
+GMC,Acadia,2014,Saudi,White,Semi Full,3.6,Gas,Automatic,226000,Jeddah,,True
+Toyota,Camry,2016,Gulf Arabic,Black,Semi Full,,Gas,Automatic,83000,Riyadh,72000.0,False
+Mercedes,S,2006,Saudi,Oily,Full,5.0,Gas,Automatic,220,Aseer,49000.0,False
+Mercedes,S,2018,Saudi,Brown,Semi Full,5.0,Gas,Automatic,30000,Dammam,335000.0,False
+Toyota,Furniture,2015,Saudi,White,Semi Full,4.0,Gas,Automatic,103000,Dammam,86000.0,False
+Chevrolet,Impala,2015,Saudi,Blue,Full,3.6,Gas,Automatic,212000,Riyadh,64000.0,False
+Ford,Fusion,2015,Saudi,White,Semi Full,,Gas,Automatic,118000,Al-Ahsa,43000.0,False
+Changan,CS95,2020,Saudi,White,Full,,Gas,Automatic,70000,Makkah,,True
+Daihatsu,Delta,2014,Saudi,White,Full,3.7,Gas,Manual,100,Aseer,35000.0,False
+Hyundai,Elantra,2020,Saudi,White,Standard,2.0,Gas,Automatic,10000,Jeddah,63000.0,False
+Chevrolet,Cruze,2013,Saudi,White,Standard,,Gas,Automatic,175,Taef,15000.0,False
+Nissan,Patrol,2019,Gulf Arabic,White,Semi Full,,Gas,Automatic,72000,Najran,160000.0,False
+Dodge,Durango,2019,Saudi,Black,Full,3.6,Gas,Automatic,95000,Riyadh,2820.0,False
+Land Rover,Range Rover,2017,Saudi,White,Full,3.0,Gas,Automatic,72500,Al-Medina,295000.0,False
+Hyundai,Senta fe,2018,Saudi,Another Color,Semi Full,3.3,Gas,Automatic,31000,Riyadh,75000.0,False
+Hyundai,Sonata,2018,Saudi,Black,Semi Full,2.4,Gas,Automatic,84795,Riyadh,69500.0,False
+Toyota,Land Cruiser,1999,Gulf Arabic,White,Semi Full,4.5,Gas,Automatic,640000,Qassim,,True
+Dodge,Charger,2018,Other,Another Color,Full,5.7,Gas,Automatic,59000,Qassim,,True
+Toyota,Yaris,2007,Saudi,Blue,Standard,,Gas,Manual,170000,Riyadh,,True
+Nissan,Sunny,2018,Gulf Arabic,White,Standard,,Gas,Automatic,59700,Dammam,,True
+Cadillac,Escalade,2011,Saudi,Red,Full,6.2,Gas,Automatic,200000,Riyadh,,True
+Hyundai,Accent,2017,Saudi,White,Semi Full,1.4,Gas,Automatic,117000,Jeddah,23000.0,False
+Nissan,Sunny,2019,Gulf Arabic,Silver,Standard,1.5,Gas,Automatic,92300,Riyadh,29000.0,False
+BMW,The 5,2018,Gulf Arabic,Black,Standard,,Gas,Automatic,16000,Jubail,145000.0,False
+Toyota,Ciocca,2010,Saudi,Grey,Semi Full,5.7,Gas,Automatic,270000,Jubail,65000.0,False
+Nissan,Sunny,2009,Saudi,Golden,Standard,1.0,Gas,Automatic,377000,Riyadh,11000.0,False
+Toyota,FJ,2012,Other,White,Full,,Gas,Automatic,270,Tabouk,60000.0,False
+Mitsubishi,Attrage,2021,Saudi,White,Semi Full,,Gas,Automatic,3000,Jazan,35000.0,False
+Great Wall,Power,2021,Saudi,White,Full,2.0,Gas,Automatic,4000,Al-Medina,95000.0,False
+Mazda,6,2015,Gulf Arabic,Blue,Standard,,Gas,Automatic,82000,Riyadh,51000.0,False
+Lexus,LX,2014,Saudi,Golden,Full,,Gas,Automatic,73000,Riyadh,220000.0,False
+Isuzu,D-MAX,2008,Saudi,White,Standard,,Diesel,Manual,570713,Riyadh,,True
+Land Rover,Range Rover,2016,Gulf Arabic,White,Full,,Gas,Automatic,132000,Riyadh,235000.0,False
+Toyota,Land Cruiser,2011,Saudi,White,Semi Full,4.5,Gas,Automatic,183000,Riyadh,92000.0,False
+Hyundai,H1,2015,Saudi,White,Standard,4.0,Gas,Automatic,400000,Jeddah,43000.0,False
+Kia,Optima,2020,Saudi,White,Semi Full,2.4,Gas,Automatic,69000,Jubail,,True
+Mercedes,S,2013,Gulf Arabic,Black,Semi Full,3.0,Gas,Automatic,224000,Yanbu,,True
+Kia,Optima,2017,Saudi,White,Semi Full,2.5,Gas,Automatic,116000,Jeddah,42000.0,False
+Toyota,FJ,2016,Gulf Arabic,White,Semi Full,,Gas,Automatic,240000,Dammam,,True
+Toyota,Yaris,2018,Saudi,White,Full,1.5,Gas,Automatic,169000,Najran,1046.0,False
+Hyundai,Sonata,2016,Saudi,Grey,Semi Full,2.4,Gas,Automatic,96460,Riyadh,49000.0,False
+Hyundai,Sonata,2019,Saudi,Black,Standard,2.4,Gas,Automatic,127974,Riyadh,61500.0,False
+Kia,Rio,2017,Saudi,White,Standard,1.4,Gas,Automatic,144024,Riyadh,27500.0,False
+Toyota,Land Cruiser 70,2011,Saudi,Bronze,Semi Full,4.0,Gas,Manual,300,Tabouk,,True
+Nissan,Altima,2015,Gulf Arabic,Golden,Semi Full,2.5,Gas,Automatic,13000,Qassim,51000.0,False
+Kia,Optima,2018,,Black,,,Gas,,125000,Tabouk,55000.0,False
+BMW,The 5,2019,Saudi,White,Semi Full,2.0,Gas,Automatic,29900,Jeddah,150000.0,False
+Ford,F150,2017,Saudi,White,Full,2.8,Gas,Automatic,28000,Al-Medina,175000.0,False
+GAC,GS8,2020,Saudi,White,Full,2.0,Gas,Automatic,4900,Riyadh,87000.0,False
+Hyundai,Elantra,2019,Saudi,Another Color,Standard,2.0,Gas,Automatic,66000,Riyadh,58000.0,False
+Chevrolet,Avalanche,2007,Other,Grey,Full,,Gas,Automatic,353000,Aseer,,True
+Cadillac,Escalade,2016,Other,Grey,Full,,Gas,Automatic,114000,Dammam,179000.0,False
+Honda,Accord,2016,Gulf Arabic,Red,Semi Full,2.4,Gas,Automatic,80000,Riyadh,69000.0,False
+Land Rover,Range Rover,2016,Gulf Arabic,Red,Full,3.5,Gas,Automatic,122000,Jeddah,176000.0,False
+Nissan,Datsun,2015,Saudi,White,Standard,1.0,Gas,Manual,223000,Aseer,,True
+Hyundai,H1,2015,Saudi,White,Standard,,Gas,Automatic,144000,Riyadh,50000.0,False
+Kia,Optima,2015,Saudi,Navy,Semi Full,2.4,Gas,Automatic,359000,Riyadh,32000.0,False
+Mitsubishi,Pajero,2017,Saudi,Another Color,Full,3.8,Gas,Automatic,28000,Jeddah,88000.0,False
+GMC,Yukon,2008,Saudi,Another Color,Full,5.3,Gas,Automatic,382000,Riyadh,45000.0,False
+Chevrolet,Silverado,2012,Saudi,Red,Semi Full,,Gas,Automatic,180000,Riyadh,50000.0,False
+Toyota,Corolla,2018,Saudi,Golden,Standard,1.6,Gas,Automatic,85258,Dammam,50000.0,False
+Ford,Victoria,2011,Other,Silver,Full,,Gas,Automatic,250000,Riyadh,,True
+Hyundai,Sonata,2018,Saudi,Grey,Standard,2.4,Gas,Automatic,161796,Riyadh,54500.0,False
+Toyota,Land Cruiser Pickup,2020,Saudi,Another Color,Full,4.0,Gas,Manual,18000,Dammam,140000.0,False
+Ford,Taurus,2013,Other,Silver,Standard,,Gas,Automatic,293000,Riyadh,,True
+Kia,Cerato,2019,Gulf Arabic,Silver,Semi Full,1.6,Gas,Automatic,105280,Jubail,,True
+Chery,Tiggo,2021,Saudi,Grey,Standard,1.5,Gas,Automatic,4175,Riyadh,42500.0,False
+Lexus,LX,2013,Other,White,Full,5.7,Gas,Automatic,98000,Dammam,200000.0,False
+Chevrolet,Impala,2018,Gulf Arabic,Navy,Full,3.5,Gas,Automatic,113000,Riyadh,78000.0,False
+Kia,Carenz,2008,Saudi,Another Color,Standard,2.0,Gas,Manual,350,Jeddah,12000.0,False
+Toyota,Hilux,2018,Saudi,White,Full,,Gas,Manual,220000,Tabouk,,True
+Honda,Pilot,2016,Saudi,Silver,Semi Full,1.6,Gas,Automatic,103000,Jeddah,85000.0,False
+Lexus,ES,2007,Other,Black,Full,6.1,Gas,Automatic,240000,Khobar,24000.0,False
+Hyundai,Elantra,2020,Saudi,Silver,Standard,1.6,Gas,Automatic,37000,Riyadh,,True
+Lexus,LX,2021,Saudi,White,Full,5.7,Gas,Automatic,1600,Riyadh,,True
+Toyota,Hilux,2014,Other,White,Semi Full,2.7,Gas,Manual,240000,Al-Ahsa,,True
+Cadillac,CT-S,2010,Saudi,Another Color,Full,3.6,Gas,Automatic,240000,Riyadh,32000.0,False
+Hyundai,Accent,2019,Saudi,Red,Standard,1.4,Gas,Automatic,89685,Riyadh,34500.0,False
+Chevrolet,Tahoe,2013,Saudi,Golden,Semi Full,5.3,Gas,Automatic,363000,Riyadh,63000.0,False
+Mitsubishi,Outlander,2019,,White,,,Gas,Automatic,30000,Al-Ahsa,,True
+Lexus,RC,2015,Other,White,Full,3.3,Gas,Automatic,139000,Dammam,121000.0,False
+Toyota,FJ,2016,Gulf Arabic,White,Full,,Gas,Automatic,64866,Makkah,125000.0,False
+Toyota,Land Cruiser,2005,Saudi,White,Full,4.6,Gas,Automatic,283,Taef,,True
+Nissan,Land Cruiser Pickup,2016,Other,White,Full,,Gas,Automatic,72000,Riyadh,,True
+Hyundai,Accent,2011,Saudi,White,Standard,1.8,Gas,Automatic,285205,Al-Medina,14000.0,False
+Mazda,CX5,2019,Saudi,White,Standard,,Gas,Automatic,84000,Hail,75000.0,False
+Mazda,CX9,2015,Gulf Arabic,Grey,Full,2.4,Gas,Automatic,138020,Qassim,58000.0,False
+Hyundai,Accent,2019,Saudi,Brown,Standard,,Gas,Automatic,56400,Dammam,38000.0,False
+Toyota,Prado,2014,Gulf Arabic,Grey,Full,,Gas,Automatic,165000,Qassim,,True
+Suzuki,Jimny,2013,Saudi,White,Standard,1.3,Gas,Manual,35700,Riyadh,16000.0,False
+Chevrolet,Tahoe,2017,Saudi,Silver,Semi Full,5.3,Gas,Automatic,153000,Dammam,125000.0,False
+Mercedes,S,2012,Other,Grey,Full,4.7,Gas,Automatic,188000,Khobar,80000.0,False
+Toyota,Prado,2020,Saudi,White,Semi Full,2.7,Gas,Automatic,5000,Riyadh,153000.0,False
+Ford,Echo Sport,2021,Gulf Arabic,Silver,Semi Full,1.5,Gas,Automatic,1900,Riyadh,55000.0,False
+Lexus,LX,2021,Gulf Arabic,White,Full,5.7,Gas,Automatic,5000,Aseer,,True
+Hyundai,Sonata,2017,Other,Black,Semi Full,1.7,Diesel,Automatic,82190,Qassim,63000.0,False
+Chevrolet,Aveo,2011,Other,Blue,Standard,1.2,Gas,Manual,102000,Qassim,11000.0,False
+Hyundai,Coupe,2014,Saudi,Blue,Full,3.8,Gas,Automatic,127000,Riyadh,,True
+Mercedes,GLC,2019,Saudi,Grey,Full,2.0,Gas,Automatic,56000,Dammam,223000.0,False
+GMC,Yukon,2015,Saudi,White,Full,5.3,Gas,Automatic,133490,Riyadh,143000.0,False
+Hyundai,Elantra,2018,Saudi,White,Standard,1.6,Gas,Automatic,120377,Riyadh,42000.0,False
+Kia,Picanto,2017,Saudi,Red,Standard,1.0,Gas,Automatic,158000,Al-Medina,22500.0,False
+Hyundai,Senta fe,2014,Saudi,Black,Standard,3.3,Gas,Automatic,265,Dammam,,True
+Ford,Expedition,2010,Saudi,Silver,Semi Full,5.4,Gas,Automatic,274000,Riyadh,,True
+Toyota,Prado,2017,Saudi,White,Semi Full,4.0,Gas,Automatic,44000,Jeddah,,True
+Nissan,Sunny,2019,Saudi,Silver,Standard,1.5,Gas,Automatic,123291,Riyadh,29500.0,False
+Toyota,Land Cruiser Pickup,2004,Gulf Arabic,Another Color,Semi Full,4.5,Gas,Manual,557,Taef,,True
+GMC,Suburban,2008,Saudi,Brown,Full,,Gas,Automatic,154,Jazan,,True
+Kia,Carnival,2011,Saudi,Golden,Semi Full,,Gas,Automatic,232000,Riyadh,,True
+Land Rover,Range Rover,2013,Saudi,White,Full,5.6,Gas,Automatic,223000,Dammam,80000.0,False
+Toyota,Innova,2018,Saudi,White,Standard,2.7,Gas,Automatic,275916,Dammam,67000.0,False
+Ford,Explorer,2017,Gulf Arabic,White,Standard,3.5,Gas,Automatic,94000,Riyadh,82000.0,False
+Toyota,Hilux,2016,Saudi,White,Standard,2.7,Gas,Manual,213557,Dammam,63000.0,False
+Honda,Accord,2019,Gulf Arabic,White,Full,2.0,Gas,Automatic,45000,Riyadh,102000.0,False
+Hummer,H3,2007,Saudi,White,Full,,Gas,Automatic,411000,Riyadh,,True
+Chevrolet,Suburban,2001,Other,Golden,Semi Full,3.8,Gas,Automatic,290000,Jeddah,,True
+GMC,Yukon,2005,Saudi,Another Color,Semi Full,5.7,Gas,Automatic,160,Taef,45000.0,False
+Lexus,ES,2017,Gulf Arabic,White,Semi Full,3.0,Gas,Automatic,82000,Riyadh,110000.0,False
+Toyota,Land Cruiser,2014,Gulf Arabic,White,Full,,Gas,Automatic,200000,Riyadh,,True
+Toyota,Land Cruiser Pickup,2015,Saudi,Brown,Semi Full,,Gas,Manual,260000,Jubail,60000.0,False
+Mazda,6,2017,Gulf Arabic,White,Standard,2.5,Gas,Automatic,48004,Riyadh,55000.0,False
+BMW,The 7,2010,Saudi,Grey,Standard,,Gas,Automatic,290,Qassim,,True
+Mercedes,S,2013,Gulf Arabic,Brown,Semi Full,3.0,Gas,Automatic,130000,Riyadh,115000.0,False
+Mercedes,S,2009,Saudi,Brown,Full,3.5,Gas,Automatic,174000,Riyadh,72000.0,False
+Toyota,Rav4,2018,Saudi,White,Standard,2.5,Gas,Automatic,173000,Riyadh,69500.0,False
+Ford,F150,2019,Saudi,Brown,Semi Full,5.7,Gas,Automatic,59000,Aseer,2665.0,False
+Genesis,G80,2013,Saudi,Black,Full,,Gas,Automatic,124,Jeddah,55000.0,False
+GMC,Suburban,2001,Saudi,Silver,Semi Full,,Gas,Automatic,331000,Jeddah,,True
+Hyundai,Elantra,2020,Saudi,White,Standard,2.0,Gas,Automatic,9000,Riyadh,,True
+Geely,EC8,2016,Saudi,Silver,Full,,Gas,Automatic,80000,Aseer,22000.0,False
+Nissan,Sunny,2013,Other,White,Standard,,Gas,Automatic,175097,Riyadh,,True
+Porsche,Cayenne S,2014,Saudi,Brown,Full,3.0,Gas,Automatic,118000,Dammam,145000.0,False
+Lexus,LS,2016,Saudi,White,Full,4.6,Gas,Automatic,90000,Jeddah,200000.0,False
+Toyota,Prado,2018,Gulf Arabic,White,Semi Full,4.0,Gas,Automatic,92000,Dammam,130000.0,False
+GMC,Yukon,2012,Saudi,Silver,Standard,5.3,Gas,Automatic,235000,Tabouk,67000.0,False
+Toyota,Camry,2016,Saudi,Another Color,Standard,,Gas,Automatic,86000,Riyadh,60000.0,False
+Toyota,Land Cruiser,1998,Saudi,White,Full,4.3,Gas,Manual,800,Abha,,True
+Chevrolet,Tahoe,2016,Saudi,Another Color,Semi Full,5.3,Gas,Automatic,123496,Riyadh,130000.0,False
+Land Rover,Range Rover,2013,Saudi,White,Semi Full,8.7,Gas,Automatic,177,Jeddah,88000.0,False
+Toyota,Rav4,2018,Saudi,Grey,Standard,,Gas,Automatic,124000,Riyadh,,True
+Hyundai,Tucson,2016,Saudi,Grey,Standard,2.0,Gas,Automatic,155000,Dammam,45000.0,False
+GMC,Yukon,2016,Other,White,Full,6.2,Gas,Automatic,126000,Riyadh,176000.0,False
+Toyota,Hilux,2009,Saudi,White,Semi Full,,Gas,Manual,35000,Qassim,,True
+Toyota,Hilux,2015,Saudi,White,Semi Full,4.0,Gas,Manual,170000,Hail,,True
+Ford,Expedition,2007,Other,Black,Semi Full,,Gas,Automatic,250000,Riyadh,25000.0,False
+Hyundai,Azera,2012,Saudi,White,Semi Full,6.0,Gas,Automatic,330,Jubail,,True
+BMW,The 4,2016,Saudi,Grey,Full,2.0,Gas,Automatic,110000,Jeddah,120000.0,False
+Mercedes,S,2014,Saudi,Oily,Semi Full,4.0,Gas,Automatic,138000,Dammam,260000.0,False
+Kia,Cerato,2016,Saudi,White,Standard,1.6,Gas,Automatic,91000,Riyadh,,True
+Lexus,ES,2008,Saudi,White,Full,3.5,Gas,Automatic,390000,Dammam,36000.0,False
+Lexus,ES,2014,Saudi,Another Color,Semi Full,3.5,Gas,Automatic,121000,Dammam,90000.0,False
+Tata,Nexon,2016,Saudi,White,Standard,2.2,Gas,Manual,256000,Jeddah,,True
+Toyota,Echo,2004,Other,Another Color,Standard,,Gas,Manual,488000,Jeddah,,True
+BMW,The 7,2012,Gulf Arabic,White,Full,,Gas,Automatic,164,Jeddah,,True
+Toyota,Land Cruiser,2017,Gulf Arabic,White,Full,4.6,Gas,Automatic,200000,Dammam,180000.0,False
+Dodge,Charger,2018,Saudi,Silver,Full,5.7,Gas,Automatic,130000,Dammam,2300.0,False
+Chevrolet,Suburban,1999,Saudi,Golden,Semi Full,8.0,Gas,Automatic,400000,Al-Ahsa,,True
+Lexus,ES,2018,Gulf Arabic,Bronze,Standard,3.5,Gas,Automatic,65000,Riyadh,122000.0,False
+Mercedes,GL,2014,Saudi,Black,Full,,Gas,Manual,130000,Riyadh,,True
+Toyota,Hiace,2016,Saudi,White,Standard,2.7,Gas,Manual,184000,Riyadh,70000.0,False
+Chevrolet,Suburban,1997,Other,Green,Semi Full,5.6,Gas,Automatic,364627,Hail,,True
+Toyota,Prado,2016,Saudi,White,Semi Full,4.0,Gas,Automatic,192901,Riyadh,114500.0,False
+GMC,Sierra,2021,Saudi,Black,Full,,Gas,Automatic,2000,Khobar,190000.0,False
+Renault,Fluence,2015,Saudi,Grey,Semi Full,1.6,Gas,Automatic,116633,Riyadh,25500.0,False
+Toyota,Prado,2018,Gulf Arabic,White,Semi Full,4.0,Gas,Automatic,86000,Riyadh,127000.0,False
+Toyota,Innova,2014,Saudi,White,Semi Full,,Gas,Automatic,214000,Riyadh,,True
+Toyota,Camry,2015,Saudi,White,Semi Full,,Gas,Automatic,215000,Sakaka,,True
+Chevrolet,Spark,2017,Saudi,White,Standard,1.4,Gas,Automatic,101000,Riyadh,21000.0,False
+Toyota,Camry,2011,Saudi,Silver,Semi Full,2.4,Gas,Manual,85000,Aseer,52000.0,False
+Hyundai,Accent,2019,Saudi,White,Standard,1.4,Gas,Automatic,57000,Dammam,35000.0,False
+Toyota,Camry,2001,Saudi,Navy,Semi Full,1.4,Gas,Manual,500,Qassim,,True
+Changan,CS85,2021,Saudi,Red,Full,2.0,Gas,Automatic,2500,Jeddah,98000.0,False
+Porsche,Cayenne,2006,Saudi,Grey,Full,,Gas,Automatic,195,Jeddah,18000.0,False
+Kia,Sportage,2017,Saudi,White,Semi Full,1.6,Gas,Automatic,190000,Riyadh,53000.0,False
+Hyundai,Senta fe,2016,Saudi,White,Semi Full,3.0,Gas,Automatic,131,Riyadh,65000.0,False
+Daihatsu,Terios,2014,Saudi,Silver,Full,1.5,Gas,Automatic,118000,Jeddah,37000.0,False
+Nissan,Sunny,2019,Saudi,Brown,Standard,1.5,Gas,Automatic,60700,Dammam,33000.0,False
+Hyundai,Sonata,2020,,White,Semi Full,,Gas,,2396,Al-Medina,,True
+Mercedes,C,2016,Other,Navy,Full,2.2,Gas,Automatic,95000,Jeddah,127000.0,False
+Toyota,Land Cruiser,2003,Saudi,White,,,Gas,Automatic,360000,Dammam,,True
+Maserati,Gamble,2016,Gulf Arabic,Blue,Full,3.0,Gas,Automatic,102133,Jeddah,146500.0,False
+Hyundai,Elantra,2016,Saudi,Brown,Full,2.0,Gas,Automatic,112,Jeddah,,True
+Kia,Cerato,2016,Saudi,White,Semi Full,1.6,Gas,Automatic,159,Jeddah,33000.0,False
+Kia,Sportage,2016,Saudi,Brown,Full,2.4,Gas,Automatic,193000,Makkah,,True
+BMW,The 5,2017,Saudi,Black,Full,2.0,Gas,Automatic,165,Riyadh,,True
+Mercedes,C,2019,Saudi,Grey,Full,2.0,Gas,Automatic,40000,Dammam,210000.0,False
+Jeep,Wrangler,2018,Saudi,Grey,Full,,Gas,Automatic,61300,Dammam,165000.0,False
+Dodge,Durango,2013,Saudi,Navy,Standard,3.6,Gas,Automatic,115458,Jeddah,50000.0,False
+Dodge,Nitro,2011,Saudi,White,Semi Full,3.7,Gas,Automatic,346410,Riyadh,15000.0,False
+Kia,Seltos,2020,Saudi,Blue,Semi Full,1.6,Gas,Automatic,4800,Riyadh,73000.0,False
+Mercedes,GL,2012,Saudi,Black,Full,4.8,Gas,Automatic,106000,Riyadh,71000.0,False
+Toyota,Rav4,2019,Saudi,Another Color,,,Gas,Automatic,35000,Qassim,,True
+Ford,Taurus,2018,Other,Bronze,Full,3.5,Gas,Automatic,59000,Dammam,91000.0,False
+Toyota,Ciocca,2009,Saudi,Grey,Semi Full,5.7,Gas,Automatic,349900,Makkah,25000.0,False
+Hyundai,Sonata,2020,Saudi,Silver,Standard,2.5,Gas,Automatic,100,Jeddah,72910.0,False
+Chevrolet,Caprice,1995,Saudi,Another Color,Full,,Gas,Automatic,600000,Khobar,,True
+Mitsubishi,Pajero,2016,Gulf Arabic,Another Color,Full,3.8,Gas,Automatic,132000,Aseer,63000.0,False
+Volvo,XC90,2018,Saudi,Black,Full,,Hybrid,Automatic,26000,Dammam,210000.0,False
+Chevrolet,Impala,2018,Saudi,Black,Standard,3.6,Gas,Automatic,52000,Riyadh,75000.0,False
+Chevrolet,Tahoe,2018,Other,Black,Semi Full,3.0,Gas,Automatic,127000,Dammam,159000.0,False
+Chevrolet,Tahoe,2017,Saudi,White,Standard,,Gas,Automatic,147000,Riyadh,,True
+Kia,Cerato,2017,Gulf Arabic,Red,Semi Full,1.6,Gas,Automatic,78000,Al-Ahsa,37500.0,False
+GMC,Yukon,2009,Saudi,Another Color,Full,6.0,Gas,Automatic,182,Dammam,42000.0,False
+Ford,Taurus,2010,Saudi,Grey,Semi Full,4.4,Gas,Automatic,10000,Al-Namas,25000.0,False
+Hyundai,Accent,2018,Saudi,White,Standard,1.4,Gas,Automatic,120000,Jeddah,32000.0,False
+Chevrolet,Suburban,2009,Other,Black,Full,,Gas,Automatic,190000,Riyadh,,True
+Hyundai,Sonata,2019,Gulf Arabic,White,Semi Full,,Gas,Automatic,28000,Riyadh,68000.0,False
+Renault,Dokker,2016,Saudi,White,Standard,1.5,Gas,Manual,122000,Riyadh,21500.0,False
+BMW,The 5,2019,Saudi,Grey,Full,,Gas,Automatic,40000,Jeddah,220000.0,False
+Nissan,Patrol,2020,Saudi,Golden,Standard,4.0,Gas,Automatic,25000,Riyadh,,True
+Lexus,IS,2020,Gulf Arabic,Grey,Full,2.0,Gas,Automatic,5900,Arar,,True
+Toyota,Land Cruiser,2021,Gulf Arabic,White,Full,,Gas,Automatic,10000,Riyadh,,True
+Isuzu,D-MAX,2019,Saudi,White,Full,7.5,Diesel,Manual,40000,Abha,125000.0,False
+Toyota,Land Cruiser,2017,Saudi,White,Full,5.7,Gas,Automatic,50000,Dammam,245000.0,False
+Hyundai,H1,2012,Saudi,Black,Semi Full,,Gas,Automatic,10700,Riyadh,,True
+Toyota,Camry,2016,Saudi,White,Standard,,Gas,Automatic,17000,Riyadh,35000.0,False
+Mercedes,CL,2011,Saudi,Navy,Full,4.0,Gas,Automatic,60000,Dammam,170000.0,False
+Volkswagen,Touareg,2006,Other,Another Color,Semi Full,,Gas,Automatic,290000,Jeddah,12000.0,False
+Ford,Flex,2013,Saudi,Black,Full,3.5,Gas,Automatic,71927,Riyadh,64000.0,False
+Isuzu,D-MAX,2012,Saudi,White,Standard,,Diesel,Manual,215000,Jeddah,,True
+Dodge,Charger,2018,Saudi,Grey,Standard,3.6,Gas,Automatic,99288,Riyadh,84500.0,False
+Dodge,Dakota,2003,Other,White,Semi Full,1.0,Gas,Manual,98000,Riyadh,,True
+Hyundai,Accent,2017,Saudi,White,Standard,1.6,Gas,Automatic,74000,Jeddah,,True
+Mazda,6,2014,Saudi,Silver,Semi Full,2.0,Gas,Automatic,250000,Riyadh,31000.0,False
+Toyota,Land Cruiser,2014,Gulf Arabic,White,Semi Full,,Gas,Automatic,270000,Riyadh,86000.0,False
+Hyundai,Azera,2018,Saudi,Brown,Semi Full,3.5,Gas,Automatic,79000,Riyadh,75000.0,False
+Chevrolet,Tahoe,2014,Saudi,Silver,Semi Full,3.5,Gas,Automatic,95560,Dammam,80000.0,False
+Mercedes,CLA,2015,Gulf Arabic,White,Full,2.0,Gas,Automatic,123000,Riyadh,78000.0,False
+GMC,Yukon,2008,Gulf Arabic,White,Semi Full,,Gas,Automatic,320000,Tabouk,,True
+Nissan,Navara,2012,Saudi,White,Standard,,Gas,Automatic,193,Riyadh,,True
+Lincoln,MKX,2011,Other,White,Full,3.7,Gas,Automatic,321,Yanbu,,True
+Toyota,Camry,2017,Other,Silver,Full,2.5,Gas,Automatic,88348,Qassim,70000.0,False
+Toyota,Yaris,2019,Saudi,White,Standard,1.5,Gas,Automatic,112000,Dammam,39500.0,False
+Toyota,Land Cruiser,2006,Saudi,White,Full,,Gas,Automatic,360000,Riyadh,,True
+Kia,Rio,2016,Saudi,White,Standard,1.4,Gas,Automatic,109000,Riyadh,,True
+Hyundai,Sonata,2018,Saudi,Grey,Standard,2.4,Gas,Automatic,55000,Riyadh,60000.0,False
+Ford,Taurus,2017,Saudi,Black,Standard,2.3,Gas,Automatic,45000,Al-Medina,,True
+Chevrolet,Tahoe,2010,Saudi,Grey,Semi Full,8.0,Gas,Automatic,434758,Riyadh,40000.0,False
+Cadillac,Escalade,2007,Other,Golden,Full,6.2,Gas,Automatic,273000,Khobar,39000.0,False
+GMC,Acadia,2008,Other,Black,Semi Full,1.6,Gas,Automatic,27000,Makkah,,True
+Ford,Marquis,2010,Other,Silver,Semi Full,,Gas,Automatic,285000,Riyadh,,True
+Toyota,Hilux,2016,Saudi,White,Semi Full,2.7,Gas,Manual,135637,Qassim,,True
+Nissan,Sentra,2015,Saudi,Grey,Standard,1.6,Gas,Automatic,180000,Sakaka,,True
+GMC,Sierra,2013,Saudi,Silver,Standard,5.3,Gas,Automatic,292000,Dammam,45000.0,False
+Toyota,Furniture,2015,Saudi,Grey,Semi Full,4.0,Gas,Manual,70346,Riyadh,80500.0,False
+Daihatsu,Delta,1997,Saudi,Black,Standard,1.0,Gas,Manual,200,Taef,,True
+Chrysler,SRT,2012,Other,White,Full,1.9,Gas,Automatic,237,Riyadh,,True
+Chevrolet,Suburban,1999,Saudi,Green,Standard,,Gas,Automatic,2500,Hail,6500.0,False
+Nissan,Patrol,2014,Saudi,White,Full,,Gas,Automatic,25000,Riyadh,115000.0,False
+Toyota,Land Cruiser,2020,Saudi,White,Standard,4.0,Gas,Automatic,29277,Riyadh,180000.0,False
+Toyota,Camry,2019,Saudi,Black,Standard,2.5,Hybrid,Automatic,55000,Makkah,80000.0,False
+Changan,CS35 Plus,2020,Saudi,Silver,Full,1.4,Gas,Automatic,67095,Riyadh,60000.0,False
+Kia,Optima,2018,Saudi,Black,Standard,2.0,Gas,Automatic,135000,Dammam,1345.0,False
+Ford,Taurus,2015,Saudi,Black,Semi Full,,Gas,Automatic,143,Riyadh,,True
+Hyundai,Elantra,2019,Saudi,White,Standard,1.6,Gas,Automatic,102000,Dammam,48000.0,False
+GMC,Yukon,2008,Saudi,Black,Semi Full,1.6,Gas,Automatic,250000,Riyadh,22000.0,False
+Toyota,FJ,2016,Saudi,Black,Semi Full,,Gas,Automatic,381000,Riyadh,88000.0,False
+Chevrolet,Silverado,2012,Saudi,White,Standard,,Gas,Automatic,98000,Riyadh,,True
+Chevrolet,Tahoe,2016,Saudi,White,Standard,,Gas,Automatic,140641,Jeddah,2333.0,False
+Toyota,Camry,2002,Gulf Arabic,White,Standard,,Gas,Manual,290000,Al-Ahsa,,True
+Toyota,Land Cruiser,2002,Saudi,White,Semi Full,,Gas,Manual,214000,Abha,,True
+Mercedes,C,2016,Saudi,Another Color,Standard,,Gas,Automatic,82000,Jeddah,,True
+Chevrolet,Tahoe,2016,Saudi,Golden,Semi Full,5.3,Gas,Automatic,53000,Hail,,True
+GMC,Sierra,2016,Saudi,Black,Semi Full,5.2,Gas,Automatic,180000,Jeddah,72000.0,False
+BMW,X,2020,Gulf Arabic,Oily,Full,3.0,Gas,Automatic,2300,Dammam,465000.0,False
+Chevrolet,Tahoe,2017,Saudi,Black,Full,,Gas,Automatic,83000,Al-Baha,135000.0,False
+Toyota,FJ,2015,Saudi,Yellow,Semi Full,4.0,Gas,Automatic,225000,Dammam,,True
+Toyota,Hilux,2016,Gulf Arabic,White,Full,2.7,Gas,Manual,388000,Riyadh,55000.0,False
+Hyundai,Sonata,2014,Saudi,White,Semi Full,,Gas,Automatic,300,Aseer,,True
+Nissan,Patrol,2020,Saudi,Grey,Full,,Gas,Automatic,89000,Riyadh,210000.0,False
+Nissan,Sentra,2017,Saudi,Silver,Standard,1.6,Gas,Automatic,105272,Riyadh,38500.0,False
+Ford,Expedition,2004,Other,Oily,Semi Full,,Gas,Automatic,291000,Riyadh,,True
+Toyota,Avanza,2018,Saudi,White,Semi Full,,Gas,Automatic,41000,Riyadh,45000.0,False
+Ford,Expedition,2021,Saudi,Another Color,Semi Full,1.6,Gas,Automatic,2500,Aseer,207000.0,False
+Hyundai,Sonata,2017,Saudi,White,Semi Full,2.4,Gas,Automatic,194814,Riyadh,55000.0,False
+Toyota,Camry,2014,Gulf Arabic,White,Standard,2.2,Gas,Automatic,80250,Al-Baha,55000.0,False
+Toyota,Hilux,2012,Gulf Arabic,White,Semi Full,2.7,Gas,Manual,366000,Aseer,53000.0,False
+Kia,Carenz,2007,Other,Silver,Semi Full,2.0,Gas,Automatic,350,Riyadh,10000.0,False
+Chevrolet,Silverado,2014,Gulf Arabic,White,Semi Full,,Gas,Automatic,233,Dammam,75000.0,False
+Nissan,Sunny,2016,Gulf Arabic,White,Standard,1.5,Gas,Automatic,156103,Qassim,23000.0,False
+Isuzu,D-MAX,2016,Saudi,White,Standard,2.5,Diesel,Manual,147,Aseer,55000.0,False
+Toyota,Hilux,2013,Saudi,White,Semi Full,2.7,Gas,Manual,290,Tabouk,55000.0,False
+Renault,Symbol,2016,Saudi,Navy,Standard,1.6,Gas,Automatic,173000,Riyadh,16000.0,False
+Chevrolet,Spark,2012,Other,White,Semi Full,4.2,Gas,Manual,217912,Dammam,9500.0,False
+Jeep,Grand Cherokee,2015,Saudi,Another Color,Full,6.4,Gas,Automatic,119000,Makkah,,True
+Mercedes,C,2015,Other,White,Full,,Gas,Automatic,90000,Dammam,107000.0,False
+Peugeot,Partner,2016,Saudi,White,Standard,1.6,Gas,Manual,114000,Dammam,22000.0,False
+Hyundai,Accent,2018,Saudi,White,Standard,1.4,Gas,Automatic,108000,Dammam,34000.0,False
+Toyota,Camry,2017,Saudi,Grey,Standard,2.5,Gas,Automatic,180000,Dammam,58000.0,False
+Hyundai,Senta fe,2020,Saudi,White,Semi Full,2.4,Gas,Automatic,52000,Jeddah,,True
+Toyota,Camry,2012,Other,White,Standard,,Gas,Automatic,20455,Riyadh,,True
+BMW,The 7,2004,Saudi,Silver,Full,,Gas,Automatic,240,Jeddah,,True
+Toyota,Hilux,2015,Gulf Arabic,Silver,Full,,Gas,Manual,100000,Dammam,,True
+Nissan,Sentra,2018,Saudi,Silver,Semi Full,1.6,Gas,Automatic,78000,Riyadh,38000.0,False
+Chevrolet,Tahoe,2012,Saudi,Bronze,Semi Full,4.8,Gas,Automatic,100000,Hail,75000.0,False
+Mercedes,SLK,2013,Gulf Arabic,Black,Full,3.0,Gas,Automatic,100000,Riyadh,,True
+Ford,Vego,2019,Saudi,White,Standard,1.5,Gas,Automatic,51419,Jeddah,27500.0,False
+Hyundai,Sonata,2018,Saudi,Brown,Standard,1.0,Gas,Automatic,130000,Riyadh,50000.0,False
+Lexus,RC,2015,Saudi,Another Color,Full,6.0,Gas,Automatic,186000,Jeddah,123000.0,False
+Ford,Marquis,2010,Saudi,Golden,Semi Full,,Gas,Automatic,286,Qassim,,True
+Hyundai,Tucson,2020,Saudi,Grey,Semi Full,2.0,Gas,Automatic,93000,Jazan,,True
+Toyota,Avalon,2013,Saudi,White,Semi Full,,Gas,Automatic,243000,Riyadh,,True
+Mazda,CX5,2020,Gulf Arabic,Red,Standard,2.5,Gas,Automatic,4000,Riyadh,83500.0,False
+Geely,EC7,2014,Saudi,Black,Full,1.6,Gas,Automatic,229000,Jeddah,18000.0,False
+Honda,Accord,2014,Saudi,Red,Semi Full,2.4,Gas,Automatic,59200,Riyadh,76500.0,False
+Mercedes,A,2020,Other,White,Standard,,Gas,Automatic,10100,Riyadh,182000.0,False
+Chevrolet,Camaro,2018,Other,Blue,Full,3.6,Gas,Automatic,79000,Dammam,113000.0,False
+BMW,X,2019,Gulf Arabic,Black,Full,,Gas,Automatic,14000,Riyadh,220000.0,False
+Nissan,Armada,2008,Saudi,White,Semi Full,4.0,Gas,Automatic,240000,Al-Ahsa,,True
+Ford,Taurus,2013,Other,Black,Full,3.5,Gas,Automatic,296000,Riyadh,,True
+Chevrolet,Caprice,2013,Saudi,White,Standard,,Gas,Automatic,247,Riyadh,,True
+Ford,Taurus,2013,Saudi,Silver,Standard,,Gas,Automatic,45000,Riyadh,,True
+GMC,Yukon,2013,Saudi,Silver,Standard,5.3,Gas,Automatic,292000,Dammam,74000.0,False
+Toyota,Land Cruiser Pickup,2016,Gulf Arabic,White,Full,,Gas,Manual,315000,Dammam,,True
+GMC,Yukon,2015,Saudi,White,Full,4.8,Gas,Automatic,320000,Aseer,120000.0,False
+Chevrolet,Blazer,2008,Saudi,Another Color,Full,,Gas,Automatic,220000,Jeddah,18000.0,False
+Kia,Carnival,2015,Saudi,Silver,Standard,,Gas,Automatic,90000,Riyadh,,True
+Toyota,Camry,2020,Saudi,Silver,Standard,2.5,Gas,Automatic,25000,Jeddah,95000.0,False
+Hyundai,Elantra,2019,Saudi,Grey,Standard,2.0,Gas,Automatic,95000,Riyadh,52000.0,False
+Land Rover,Range Rover,2009,Saudi,White,Full,,Gas,Automatic,195000,Riyadh,,True
+Lexus,LX,2015,Gulf Arabic,White,Full,1.7,Gas,Automatic,105,Riyadh,,True
+Mercury,Grand Marquis,2005,Saudi,Silver,Semi Full,,Gas,Automatic,360,Qurayyat,,True
+Toyota,Furniture,2009,Saudi,Brown,Standard,,Gas,Automatic,250,Taef,40000.0,False
+Nissan,Z370,2020,Saudi,Grey,Full,3.7,Gas,Manual,3000,Dammam,129000.0,False
+BMW,The 7,1989,Other,Navy,Full,5.0,Gas,Automatic,67000,Dammam,48000.0,False
+Mercury,Grand Marquis,2007,,Silver,Full,,Gas,,179000,Al-Medina,24000.0,False
+BMW,The 5,2016,Gulf Arabic,White,Full,,Gas,Automatic,105000,Riyadh,85000.0,False
+Jeep,Wrangler,2014,Saudi,Grey,Full,3.6,Gas,Automatic,88000,Makkah,89000.0,False
+Toyota,Hilux,2014,Saudi,White,Full,,Gas,Manual,299,Najran,,True
+Nissan,X-Trail,2017,Saudi,White,Semi Full,2.5,Gas,Automatic,99000,Dammam,62000.0,False
+Ford,Mustang,2015,Saudi,Grey,Semi Full,2.3,Gas,Automatic,157000,Riyadh,80000.0,False
+Nissan,Altima,2017,Saudi,White,Standard,2.5,Gas,Automatic,90000,Riyadh,39000.0,False
+BMW,The 7,2017,Gulf Arabic,White,Full,,Gas,Automatic,51000,Dammam,,True
+Mitsubishi,Attrage,2018,Saudi,White,Standard,1.2,Gas,Automatic,102000,Dammam,24500.0,False
+Nissan,Patrol,2016,Saudi,White,Semi Full,5.6,Gas,Automatic,144000,Riyadh,,True
+Land Rover,Range Rover,2017,Gulf Arabic,Black,Full,,Gas,Automatic,90000,Riyadh,250000.0,False
+Chevrolet,Kaptiva,2008,Gulf Arabic,Another Color,Standard,2.0,Gas,Automatic,300000,Jeddah,,True
+Toyota,Aurion,2015,Saudi,Red,Full,,Gas,Automatic,240000,Jeddah,55000.0,False
+Ford,Expedition,2013,Saudi,Black,Semi Full,5.4,Gas,Automatic,316,Jeddah,,True
+Mazda,6,2014,Gulf Arabic,White,Semi Full,,Gas,Automatic,149000,Jeddah,45000.0,False
+Toyota,Hilux,2018,Saudi,White,Semi Full,2.7,Gas,Manual,31000,Dammam,72000.0,False
+Kia,Cerato,2016,Other,Grey,Semi Full,1.6,Diesel,Automatic,88000,Qassim,44000.0,False
+Toyota,Land Cruiser,2020,Saudi,White,Full,,Gas,Automatic,46800,Dammam,257000.0,False
+Ford,Explorer,2004,Saudi,Red,Semi Full,4.0,Gas,Automatic,400000,Riyadh,9000.0,False
+Kia,Cerato,2014,Saudi,Silver,Semi Full,1.6,Gas,Automatic,175000,Dammam,25000.0,False
+GMC,Sierra,1979,Saudi,Red,Standard,,Gas,Manual,100,Riyadh,,True
+Ford,Victoria,2011,Other,White,Semi Full,,Gas,Automatic,190000,Taef,,True
+Toyota,Hilux,2012,Saudi,White,Full,,Gas,Manual,337681,Al-Ahsa,,True
+Toyota,Land Cruiser,2011,Gulf Arabic,Golden,Full,4.5,Gas,Automatic,193000,Jeddah,110000.0,False
+Toyota,Avalon,2007,Gulf Arabic,Silver,Full,1.4,Gas,Automatic,2164,Jeddah,,True
+Toyota,Prado,2016,Saudi,White,Full,4.0,Gas,Automatic,69900,Dammam,128000.0,False
+Hummer,H3,2006,Other,Blue,Full,3.5,Gas,Automatic,236000,Riyadh,22000.0,False
+Kia,Sportage,2019,Saudi,Blue,Standard,1.6,Gas,Automatic,73406,Riyadh,60500.0,False
+Toyota,Land Cruiser,2020,Gulf Arabic,White,Semi Full,5.7,Gas,Automatic,14598,Riyadh,289500.0,False
+Toyota,Land Cruiser Pickup,2013,Saudi,Another Color,Standard,4.0,Gas,Manual,287808,Riyadh,,True
+Mercedes,G,2016,Saudi,Black,Full,,Gas,Automatic,150000,Qassim,,True
+Genesis,Prestige,2014,Saudi,Black,Full,3.8,Gas,Automatic,141000,Riyadh,,True
+Lexus,LX,2015,Other,White,Full,,Gas,Automatic,300000,Riyadh,,True
+Toyota,Land Cruiser,2004,Gulf Arabic,White,Full,5.7,Gas,Manual,385000,Riyadh,,True
+Ford,Explorer,2010,Saudi,Black,Semi Full,,Gas,Automatic,280611,Riyadh,,True
+Ford,Explorer,2018,Saudi,White,Semi Full,3.5,Gas,Automatic,15000,Riyadh,,True
+Nissan,Land Cruiser Pickup,2016,Saudi,White,Full,,Gas,Automatic,44000,Riyadh,95000.0,False
+Hyundai,Accent,2012,Saudi,White,Semi Full,1.6,Gas,Manual,228000,Jeddah,15000.0,False
+Hyundai,Elantra,2018,Saudi,White,Semi Full,2.0,Gas,Automatic,88000,Riyadh,44000.0,False
+MG,ZS,2021,Saudi,Blue,Standard,1.5,Gas,Automatic,600,Dammam,51000.0,False
+Nissan,Patrol,2017,Saudi,White,Standard,4.0,Gas,Automatic,198000,Dammam,114000.0,False
+GMC,Yukon,2015,Saudi,White,Full,6.2,Gas,Automatic,48000,Riyadh,,True
+Hyundai,Elantra,2020,Saudi,White,Standard,1.6,Gas,Automatic,16925,Riyadh,57500.0,False
+Toyota,Land Cruiser,2006,Gulf Arabic,Blue,Full,,Gas,Automatic,285,Al-Baha,65000.0,False
+Kia,Rio,2016,Saudi,White,Standard,1.4,Gas,Automatic,130000,Riyadh,,True
+Toyota,Land Cruiser,2003,Saudi,Silver,Semi Full,4.5,Gas,Automatic,397000,Khobar,34000.0,False
+GMC,Sierra,2012,Saudi,Another Color,Standard,5.3,Gas,Automatic,329000,Dammam,40000.0,False
+Toyota,Camry,2016,Gulf Arabic,White,Full,2.4,Gas,Automatic,62000,Riyadh,75000.0,False
+Toyota,Rav4,2018,Saudi,White,Semi Full,2.5,Gas,Automatic,74000,Dammam,79000.0,False
+Mercedes,S,2019,Gulf Arabic,Black,Semi Full,3.5,Gas,Automatic,80000,Riyadh,355000.0,False
+Toyota,Cressida,1996,Gulf Arabic,White,Semi Full,,Gas,Manual,60000,Al-Medina,,True
+Toyota,Hilux,2011,Saudi,White,Standard,1.4,Gas,Manual,300000,Tabouk,20000.0,False
+Toyota,Furniture,2011,Saudi,Silver,Full,4.0,Gas,Automatic,285,Riyadh,,True
+Toyota,Camry,2020,Saudi,Silver,Full,2.5,Gas,Automatic,22000,Riyadh,77000.0,False
+Chrysler,C300,2005,Saudi,Black,Full,5.7,Gas,Automatic,300000,Jeddah,20000.0,False
+Land Rover,Range Rover,2009,Saudi,Blue,Full,,Gas,Automatic,214000,Al-Medina,85000.0,False
+Nissan,Land Cruiser Pickup,2012,Saudi,Golden,Full,4.8,Gas,Manual,339822,Riyadh,40000.0,False
+Chevrolet,Tahoe,2008,Other,Golden,Semi Full,,Gas,Automatic,450000,Riyadh,,True
+Ford,Victoria,2011,Other,Bronze,Full,5.0,Gas,Automatic,300000,Riyadh,,True
+Toyota,Land Cruiser,2019,Gulf Arabic,White,Full,4.0,Gas,Automatic,106665,Jeddah,205000.0,False
+Toyota,Camry,2015,Gulf Arabic,Silver,Semi Full,,Gas,Automatic,227000,Al-Ahsa,,True
+Dodge,Durango,2014,Saudi,Grey,Semi Full,3.6,Gas,Automatic,244000,Al-Namas,52000.0,False
+Kia,Cadenza,2019,Gulf Arabic,White,Standard,3.3,Gas,Automatic,46000,Hafar Al-Batin,,True
+Hyundai,Elantra,2019,Saudi,White,Standard,1.6,Gas,Automatic,76014,Jeddah,48000.0,False
+Changan,Eado,2020,Saudi,Brown,Semi Full,1.6,Gas,Automatic,89770,Riyadh,42000.0,False
+Hyundai,Tucson,2016,Saudi,White,Full,2.4,Gas,Automatic,97000,Al-Medina,63000.0,False
+BMW,The 7,2009,Saudi,Black,Full,1.0,Gas,Automatic,327000,Jeddah,48000.0,False
+BMW,The 7,2019,Saudi,White,Semi Full,2.0,Gas,Automatic,49000,Jeddah,194000.0,False
+GMC,Yukon,2008,Saudi,Black,Standard,,Gas,Automatic,235000,Aseer,40000.0,False
+Toyota,Aurion,2013,Saudi,Silver,Semi Full,3.5,Gas,Automatic,200,Riyadh,,True
+Lexus,ES,2016,Saudi,White,Full,3.5,Gas,Automatic,188000,Riyadh,110000.0,False
+Kia,Cadenza,2020,Saudi,Brown,Semi Full,3.3,Gas,Automatic,17000,Yanbu,95000.0,False
+Hyundai,Accent,2016,Saudi,White,Semi Full,1.3,Gas,Automatic,400,Riyadh,,True
+Isuzu,Dyna,2003,Saudi,White,Standard,8.5,Diesel,Manual,330,Riyadh,40000.0,False
+Toyota,Land Cruiser,2019,Saudi,White,Full,4.6,Gas,Automatic,71000,Riyadh,200000.0,False
+Ford,Marquis,1999,Other,Blue,Standard,,Gas,Automatic,300000,Al-Ahsa,,True
+Toyota,Prado,2015,Gulf Arabic,White,Semi Full,,Gas,Automatic,160000,Dammam,98000.0,False
+Hyundai,Accent,2015,Gulf Arabic,White,Semi Full,1.6,Gas,Automatic,230000,Riyadh,28000.0,False
+Lexus,LS,2015,Saudi,Grey,Full,,Gas,Automatic,110000,Tabouk,,True
+Hyundai,Senta fe,2015,Saudi,White,Full,,Gas,Automatic,246000,Khobar,60000.0,False
+Toyota,Camry,2016,Saudi,White,Full,2.5,Gas,Automatic,300000,Al-Ahsa,50000.0,False
+Toyota,Land Cruiser Pickup,2016,Saudi,Bronze,Semi Full,4.8,Gas,Manual,198000,Al-Medina,,True
+Dodge,Nitro,2011,Saudi,Silver,Full,3.7,Gas,Automatic,230000,Riyadh,17000.0,False
+Honda,Accord,2007,Saudi,White,Semi Full,2.4,Gas,Automatic,45000,Makkah,,True
+Toyota,Camry,2017,Saudi,Grey,Standard,2.5,Gas,Automatic,102637,Dammam,62500.0,False
+Hyundai,Kona,2020,Saudi,White,Semi Full,2.0,Gas,Automatic,21000,Riyadh,67000.0,False
+Dodge,Charger,2013,Saudi,Navy,Full,5.7,Gas,Automatic,145000,Yanbu,35000.0,False
+Chevrolet,Tahoe,2016,Saudi,White,Semi Full,8.0,Gas,Automatic,163,Riyadh,,True
+Hyundai,Accent,2017,Saudi,White,Standard,,Gas,Automatic,53000,Dammam,35000.0,False
+Kia,Optima,2017,Saudi,Black,Semi Full,2.4,Gas,Automatic,245000,Riyadh,45000.0,False
+BMW,The M,2015,Saudi,Black,Full,3.0,Gas,Automatic,20000,Jeddah,220000.0,False
+Mercedes,S,2008,Saudi,Golden,Full,,Gas,Automatic,174000,Riyadh,65000.0,False
+Lexus,ES,2016,Other,Bronze,Semi Full,3.5,Gas,Automatic,104000,Al-Ahsa,98000.0,False
+MG,RX8,2021,Saudi,White,Full,2.0,Gas,Automatic,4000,Aseer,105000.0,False
+GMC,Yukon,2007,Other,Grey,Standard,1.0,Gas,Automatic,300,Riyadh,,True
+Nissan,VTC,1998,Saudi,Another Color,Standard,4.0,Gas,Manual,415000,Dammam,21000.0,False
+Hyundai,Sonata,2015,Saudi,Silver,Full,2.0,Gas,Automatic,300000,Riyadh,,True
+Toyota,Land Cruiser,2013,Gulf Arabic,White,Full,,Gas,Automatic,250,Hail,,True
+Toyota,Ciocca,2009,Saudi,Red,Full,,Gas,Automatic,210000,Riyadh,,True
+Chevrolet,Silverado,2017,Gulf Arabic,Silver,Full,5.3,Gas,Automatic,110000,Riyadh,107000.0,False
+Toyota,Prado,2016,Saudi,Grey,Semi Full,,Gas,Automatic,67000,Riyadh,90000.0,False
+Lexus,ES,2021,Saudi,Silver,Standard,2.5,Gas,Automatic,13500,Jazan,172500.0,False
+Hyundai,Elantra,2018,Saudi,Grey,Semi Full,1.7,Gas,Automatic,680,Riyadh,40000.0,False
+Mazda,BT-50,2010,Saudi,White,Standard,,Gas,Manual,277000,Jubail,19000.0,False
+Honda,Odyssey,2016,Saudi,Grey,Full,3.6,Gas,Automatic,72000,Makkah,,True
+Lexus,LS,2011,Saudi,White,Full,4.3,Gas,Automatic,195000,Dammam,,True
+Mercedes,S,2021,Saudi,Grey,Full,4.0,Gas,Automatic,49000,Jeddah,375000.0,False
+Toyota,Hiace,2017,Saudi,White,Standard,2.7,Gas,Manual,133148,Riyadh,70000.0,False
+Toyota,Innova,2018,Saudi,Grey,Standard,2.7,Gas,Automatic,91440,Jeddah,68000.0,False
+Land Rover,Range Rover,2016,Gulf Arabic,Black,Full,5.0,Gas,Automatic,102522,Riyadh,267000.0,False
+Hyundai,Elantra,2018,Saudi,White,Full,2.0,Gas,Automatic,142,Jeddah,52000.0,False
+Dodge,Charger,2012,Saudi,Grey,Standard,3.6,Gas,Automatic,243000,Dammam,30000.0,False
+Chevrolet,Camaro,2010,Saudi,Silver,Full,,Gas,Automatic,150000,Riyadh,53000.0,False
+Honda,Accord,2016,Gulf Arabic,Golden,Semi Full,,Gas,Automatic,75000,Riyadh,66000.0,False
+Lexus,LX,2007,Saudi,Another Color,Full,8.0,Gas,Automatic,590,Taef,50000.0,False
+Toyota,Land Cruiser,2012,Saudi,White,Full,4.5,Gas,Automatic,327000,Riyadh,,True
+Toyota,Yaris,2018,Saudi,Silver,Standard,1.5,Gas,Automatic,76000,Hafar Al-Batin,37500.0,False
+Kia,Sportage,2017,Saudi,Silver,Full,2.4,Gas,Automatic,125000,Riyadh,65000.0,False
+Nissan,Patrol,2020,Saudi,White,Standard,4.7,Gas,Automatic,25000,Riyadh,,True
+Hyundai,Tucson,2017,Saudi,Grey,Standard,2.0,Gas,Automatic,120000,Jeddah,65000.0,False
+Hyundai,H1,2017,Saudi,White,Standard,2.4,Gas,Manual,100000,Dammam,,True
+Mitsubishi,Pajero,2007,Saudi,White,Semi Full,3.8,Gas,Manual,300,Qassim,,True
+Mercedes,GLB,2020,Other,Grey,Full,,Gas,Automatic,7900,Riyadh,250000.0,False
+Chrysler,C300,2013,Saudi,Silver,Full,5.7,Gas,Automatic,241000,Riyadh,41000.0,False
+Ford,Expedition,2014,Saudi,Black,Semi Full,,Gas,Automatic,184000,Jubail,52000.0,False
+Geely,X7,2017,Saudi,Black,Full,2.4,Gas,Automatic,65000,Riyadh,45000.0,False
+Hyundai,Elantra,2017,Saudi,Another Color,Standard,1.6,Gas,Automatic,91000,Dammam,43500.0,False
+Toyota,Land Cruiser Pickup,2012,Saudi,White,Semi Full,4.7,Gas,Manual,239000,Al-Medina,,True
+Lexus,ES,2017,Gulf Arabic,Black,Full,3.5,Gas,Automatic,99000,Al-Ahsa,129000.0,False
+Ford,Expedition,2013,Saudi,White,Standard,,Gas,Automatic,93000,Riyadh,,True
+Hyundai,Senta fe,2016,Saudi,White,Semi Full,3.3,Gas,Automatic,62000,Riyadh,55000.0,False
+Toyota,Camry,1998,Other,Grey,Full,,Gas,Automatic,4500000,Yanbu,15000.0,False
+Ford,Expedition,2016,Saudi,White,Standard,3.5,Gas,Automatic,103000,Riyadh,83000.0,False
+Kia,Optima,2016,Saudi,Red,Semi Full,2.4,Gas,Automatic,190000,Riyadh,42000.0,False
+BMW,X,2002,Gulf Arabic,Another Color,Full,,Gas,Automatic,500,Riyadh,,True
+Hyundai,Tucson,2018,Saudi,Blue,Standard,2.0,Gas,Automatic,143479,Riyadh,61500.0,False
+Toyota,Prado,2014,Saudi,Silver,Full,4.0,Gas,Automatic,121000,Jeddah,109000.0,False
+Toyota,Land Cruiser Pickup,2016,Gulf Arabic,Another Color,Semi Full,4.6,Gas,Manual,169000,Jubail,,True
+Nissan,VTC,2006,Saudi,Brown,Standard,4.0,Gas,Automatic,317109,Riyadh,35000.0,False
+Nissan,Patrol,2020,Saudi,Silver,Full,4.0,Gas,Automatic,56000,Dammam,225000.0,False
+Toyota,Land Cruiser,2013,Gulf Arabic,White,Full,4.6,Gas,Automatic,300000,Dammam,115000.0,False
+Toyota,Land Cruiser,1995,,Silver,,,Gas,Manual,300000,Tabouk,20000.0,False
+Chevrolet,Blazer,2005,Gulf Arabic,Grey,Full,,Gas,Automatic,150000,Dammam,14000.0,False
+Nissan,VTC,2007,Saudi,Another Color,Standard,4.8,Gas,Automatic,430550,Al-Ahsa,,True
+Dodge,Charger,2013,Saudi,Red,Full,5.7,Gas,Automatic,144000,Yanbu,59000.0,False
+Nissan,Maxima,2002,Other,Another Color,Full,3.0,Gas,Automatic,340000,Jeddah,12000.0,False
+Hyundai,Sonata,2018,Saudi,Brown,Standard,,Gas,Automatic,152000,Al-Medina,1312.0,False
+Toyota,Hilux,2010,Saudi,White,Standard,2.7,Gas,Manual,200000,Jeddah,,True
+Toyota,Hilux,2016,Saudi,White,Full,2.7,Gas,Manual,190000,Al-Baha,65000.0,False
+Kia,Optima,2014,Gulf Arabic,White,Full,2.4,Gas,Automatic,215000,Jeddah,40000.0,False
+HAVAL,H9,2021,Saudi,White,Full,2.0,Gas,Automatic,508,Qassim,,True
+Toyota,Innova,2016,Saudi,White,Semi Full,,Gas,Automatic,330,Hafar Al-Batin,46000.0,False
+Ford,Expedition,2014,Saudi,White,Full,1.0,Gas,Automatic,118,Riyadh,,True
+Chevrolet,Tahoe,2019,Gulf Arabic,White,Semi Full,,Gas,Automatic,32300,Aseer,168000.0,False
+Toyota,Avalon,2014,Saudi,White,Semi Full,,Gas,Automatic,340000,Tabouk,43000.0,False
+Nissan,Armada,2014,Saudi,Red,Full,,Gas,Automatic,284686,Riyadh,,True
+Lexus,LX,2020,Saudi,Black,Full,5.7,Gas,Automatic,35000,Jeddah,395000.0,False
+Honda,Accord,2015,Gulf Arabic,Another Color,Semi Full,,Gas,Automatic,124040,Al-Medina,75000.0,False
+Land Rover,Range Rover,2020,Gulf Arabic,Golden,Full,,Diesel,Automatic,36000,Riyadh,540000.0,False
+GMC,Yukon,2012,Saudi,Black,Full,,Gas,Automatic,270,Qassim,39000.0,False
+Changan,CS95,2019,Saudi,Black,Full,2.0,Gas,Automatic,106000,Jeddah,70000.0,False
+GAC,GS8,2020,Saudi,Blue,Full,2.0,Gas,Automatic,29200,Jeddah,80000.0,False
+GMC,Yukon,2013,Saudi,White,Full,2.7,Gas,Automatic,300,Jeddah,55000.0,False
+Mercedes,ML,1995,Saudi,White,Full,9.0,Gas,Automatic,300000,Arar,,True
+Toyota,Hilux,2015,Saudi,White,Full,,Gas,Manual,161000,Dammam,,True
+GMC,Sierra,2017,Gulf Arabic,Black,Full,5.3,Gas,Automatic,108000,Riyadh,95000.0,False
+Toyota,Land Cruiser,2007,Gulf Arabic,White,Semi Full,,Gas,Manual,10000,Riyadh,,True
+Kia,Carnival,2013,Saudi,White,Standard,,Gas,Automatic,75000,Jeddah,,True
+Lexus,LX,2016,Saudi,Grey,Full,,Gas,Automatic,217,Riyadh,,True
+GMC,Suburban,1993,Other,Grey,Standard,5.9,Gas,Automatic,442050,Abha,,True
+Kia,Rio,2017,Saudi,White,Standard,1.4,Gas,Automatic,131000,Riyadh,25500.0,False
+Hyundai,Sonata,2013,Saudi,White,Semi Full,,Gas,Automatic,344506,Jeddah,30000.0,False
+Chevrolet,Suburban,2015,Saudi,Another Color,Full,,Gas,Automatic,70000,Al-Baha,160000.0,False
+GAC,GS3,2021,Gulf Arabic,Red,Full,,Gas,Automatic,30000,Makkah,,True
+Ford,Taurus,2016,Saudi,Black,Standard,,Gas,Automatic,170000,Tabouk,,True
+Toyota,Furniture,2019,Saudi,White,Standard,2.7,Gas,Automatic,113000,Riyadh,105000.0,False
+Chevrolet,Tahoe,2013,Saudi,Black,Standard,1.8,Gas,Automatic,350000,Dammam,50000.0,False
+Toyota,Land Cruiser,2013,Saudi,White,Full,5.7,Gas,Automatic,257000,Riyadh,150000.0,False
+Lexus,ES,2016,Gulf Arabic,White,Semi Full,3.0,Gas,Automatic,78000,Riyadh,115000.0,False
+Rolls-Royce,Ghost,2013,Gulf Arabic,White,Full,,Gas,Automatic,24000,Riyadh,700000.0,False
+Geely,X7,2019,Saudi,Another Color,Full,2.4,Gas,Automatic,32000,Riyadh,59500.0,False
+Nissan,Sentra,2018,Saudi,Silver,Semi Full,1.6,Gas,Automatic,62000,Al-Ahsa,41000.0,False
+GMC,Yukon,2009,Saudi,Another Color,Semi Full,,Gas,Automatic,250,Aseer,,True
+Hyundai,Sonata,2016,Gulf Arabic,Grey,Semi Full,2.4,Gas,Automatic,76000,Qassim,,True
+Ford,Bronco,1979,Other,Black,Full,4.9,Gas,Automatic,26000,Jeddah,,True
+Dodge,Charger,2014,Saudi,Red,Full,5.7,Gas,Automatic,178,Jeddah,50000.0,False
+Mercury,Montero2,2006,Saudi,Bronze,Semi Full,6.0,Gas,Automatic,394360,Jeddah,15000.0,False
+Chevrolet,Spark,2017,Other,White,Standard,,Gas,Automatic,88739,Riyadh,,True
+Hyundai,Azera,2018,Saudi,Brown,Full,3.5,Gas,Automatic,44000,Riyadh,96000.0,False
+Nissan,Sunny,2017,Saudi,Silver,Standard,1.5,Gas,Automatic,76672,Dammam,28000.0,False
+Nissan,Maxima,2017,Saudi,White,Semi Full,3.5,Gas,Automatic,56000,Jeddah,78000.0,False
+Hyundai,Elantra,2017,Saudi,Silver,Standard,2.0,Gas,Automatic,126009,Riyadh,40500.0,False
+Ford,Other,2013,Gulf Arabic,Blue,Semi Full,3.0,Gas,Automatic,318000,Riyadh,40000.0,False
+Toyota,Hilux,2014,Saudi,White,Standard,2.5,Gas,Manual,125000,Riyadh,40000.0,False
+Mazda,6,2019,Saudi,Grey,Standard,2.5,Gas,Automatic,64970,Riyadh,69500.0,False
+Renault,Fluence,2015,Saudi,White,Semi Full,1.6,Gas,Automatic,91000,Dammam,20000.0,False
+Honda,Odyssey,2010,Saudi,Bronze,Full,,Gas,Automatic,260000,Riyadh,33000.0,False
+Lexus,IS,2018,Saudi,Another Color,Full,3.5,Gas,Automatic,54000,Jeddah,275000.0,False
+GMC,Acadia,2016,Saudi,White,Semi Full,,Gas,Automatic,106000,Riyadh,75000.0,False
+Hyundai,Sonata,2017,Saudi,Silver,Standard,2.4,Gas,Automatic,127000,Riyadh,43000.0,False
+Ford,Marquis,2005,Other,Another Color,Full,5.1,Gas,Automatic,450000,Riyadh,,True
+Toyota,Hilux,2016,Saudi,White,Semi Full,,Gas,Manual,155000,Abha,,True
+Chevrolet,Caprice,2013,Saudi,White,Standard,,Gas,Automatic,266000,Riyadh,37000.0,False
+Lexus,ES,2014,Saudi,Brown,Full,2.5,Gas,Automatic,27000,Jeddah,,True
+Toyota,Furniture,2021,Saudi,White,Standard,2.7,Gas,Automatic,11000,Aseer,100000.0,False
+Toyota,Yaris,2019,Saudi,White,Standard,1.5,Gas,Automatic,30000,Dammam,46000.0,False
+Geely,Emgrand,2019,Saudi,Blue,Semi Full,1.8,Gas,Automatic,70000,Riyadh,35000.0,False
+Volkswagen,Tiguan,2012,,Navy,,,Gas,,170000,Jeddah,21000.0,False
+GMC,Yukon,2021,Saudi,Another Color,Standard,5.3,Gas,Automatic,6000,Riyadh,,True
+Toyota,Hilux,2016,Saudi,White,Full,2.8,Gas,Automatic,97000,Jeddah,91000.0,False
+Other,Other,2009,Other,Orange,Standard,,Diesel,Manual,1300,Al-Medina,26000.0,False
+GMC,Yukon,2015,Saudi,Silver,Standard,5.3,Gas,Automatic,170000,Arar,102000.0,False
+Toyota,Rav4,2018,Saudi,White,Standard,2.5,Gas,Automatic,82000,Riyadh,71000.0,False
+Toyota,Land Cruiser,2010,Saudi,White,Full,4.6,Gas,Automatic,344000,Riyadh,88000.0,False
+Toyota,Avalon,2015,Gulf Arabic,White,Full,3.5,Gas,Automatic,100000,Riyadh,87000.0,False
+Hyundai,Accent,2015,Saudi,Silver,Standard,1.4,Gas,Automatic,181802,Dammam,25500.0,False
+Ford,Taurus,2015,Other,Grey,Full,3.5,Gas,Automatic,92000,Dammam,72000.0,False
+Toyota,Echo,2004,Saudi,Grey,Standard,5.4,Gas,Manual,550,Riyadh,,True
+Ford,Taurus,2018,Saudi,White,Standard,3.5,Gas,Automatic,73000,Dammam,77000.0,False
+Toyota,Land Cruiser,2018,Saudi,White,Full,4.0,Gas,Automatic,95000,Hail,,True
+Toyota,Land Cruiser,2017,Saudi,White,Full,1.8,Gas,Automatic,188000,Riyadh,,True
+Chrysler,300,2016,Gulf Arabic,White,Full,3.5,Gas,Automatic,16000,Riyadh,90000.0,False
+Ford,Victoria,2002,Saudi,Oily,Standard,4.6,Gas,Automatic,368000,Aseer,10000.0,False
+Mercedes,E,2019,Saudi,White,Full,2.0,Gas,Automatic,109007,Jeddah,160000.0,False
+Toyota,Prado,2017,Saudi,Another Color,Semi Full,2.7,Gas,Automatic,175000,Riyadh,108000.0,False
+Toyota,Land Cruiser 70,2012,Gulf Arabic,Brown,Semi Full,4.0,Gas,Manual,286000,Tabouk,66000.0,False
+Ford,Taurus,2018,Saudi,White,Standard,2.0,Gas,Automatic,82000,Riyadh,77000.0,False
+Chevrolet,Tahoe,2016,Saudi,White,Semi Full,,Gas,Automatic,197000,Riyadh,92000.0,False
+Lexus,ES,2016,Other,White,Semi Full,3.5,Gas,Automatic,95000,Al-Ahsa,103000.0,False
+Chevrolet,Tahoe,2007,Other,Navy,Full,8.0,Gas,Automatic,300000,Taef,,True
+Volkswagen,CC,2012,Saudi,Black,Full,2.0,Gas,Automatic,210000,Al-Ahsa,27000.0,False
+Chevrolet,Tahoe,2016,Other,White,Full,5.3,Gas,Automatic,110000,Dammam,144000.0,False
+Kia,Sorento,2012,Saudi,White,Semi Full,6.0,Gas,Automatic,350000,Dammam,,True
+Toyota,Corolla,2020,Saudi,Grey,Full,1.6,Gas,Automatic,58000,Riyadh,65000.0,False
+Toyota,Land Cruiser,2011,Saudi,White,Full,4.0,Gas,Automatic,233000,Riyadh,,True
+Ford,Ranger,2010,Saudi,White,Standard,2.6,Gas,Manual,300000,Al-Medina,,True
+Nissan,Sentra,2018,Saudi,Grey,Standard,1.6,Gas,Automatic,144039,Riyadh,39500.0,False
+Ford,Mustang,2015,Other,White,Full,5.0,Gas,Manual,111000,Makkah,92999.0,False
+Toyota,Prado,2018,Saudi,White,Semi Full,2.7,Gas,Automatic,243300,Dammam,,True
+Toyota,Rav4,2017,Other,White,Standard,,Gas,Automatic,91000,Al-Ahsa,,True
+BMW,The 7,2004,Saudi,Black,Full,6.6,Gas,Automatic,70000,Riyadh,49000.0,False
+Dodge,Charger,2015,Other,Blue,Full,5.7,Gas,Automatic,119000,Dammam,105000.0,False
+Kia,Pegas,2020,Saudi,White,Standard,1.4,Gas,Automatic,5300,Riyadh,37500.0,False
+Chevrolet,Tahoe,2008,Saudi,Blue,Full,,Gas,Automatic,256,Jeddah,,True
+Hyundai,Creta,2020,Saudi,White,Standard,1.6,Gas,Automatic,65357,Riyadh,55000.0,False
+Mazda,6,2016,Other,Silver,Full,2.5,Gas,Automatic,199000,Tabouk,42000.0,False
+Chrysler,C300,2013,Saudi,Red,Full,,Gas,Automatic,216000,Riyadh,,True
+Toyota,Prado,2016,Saudi,White,Semi Full,4.0,Gas,Automatic,191,Jazan,,True
+Hyundai,Sonata,2018,Saudi,Another Color,Standard,2.4,Gas,Automatic,100000,Riyadh,52000.0,False
+Toyota,Land Cruiser,2019,Saudi,White,Full,4.6,Gas,Automatic,177900,Riyadh,220000.0,False
+Kia,Sportage,2021,Saudi,Grey,Standard,1.6,Gas,Automatic,4000,Dammam,75000.0,False
+Mercedes,S,2006,Saudi,Another Color,Full,,Gas,Automatic,245000,Jeddah,,True
+Mitsubishi,Pajero,2016,Gulf Arabic,Grey,Full,3.8,Gas,Automatic,205000,Riyadh,60000.0,False
+Geely,Coolray,2020,Saudi,Red,Semi Full,1.5,Gas,Automatic,280,Dammam,62000.0,False
+Toyota,Land Cruiser,2006,Saudi,White,Semi Full,4.5,Gas,Automatic,69000,Abha,,True
+Nissan,VTC,2016,Gulf Arabic,White,Full,4.8,Gas,Automatic,73500,Al-Jouf,,True
+Ford,Victoria,2015,Saudi,Black,Semi Full,,Gas,Automatic,130000,Dammam,70000.0,False
+Hyundai,Elantra,2013,Saudi,Brown,Full,,Gas,Automatic,189000,Aseer,23000.0,False
+Maserati,Gamble,2015,Saudi,Silver,Full,3.0,Gas,Automatic,99000,Jeddah,,True
+Audi,Q5,2018,Saudi,Grey,Full,2.0,Gas,Automatic,71000,Riyadh,164000.0,False
+Hyundai,Kona,2020,Saudi,Silver,,,Gas,Automatic,6400,Al-Medina,1156.0,False
+Honda,Accord,2005,Gulf Arabic,White,Full,1.4,Gas,Automatic,250000,Jeddah,17000.0,False
+Chevrolet,Cruze,2011,Saudi,Black,Semi Full,,Gas,Automatic,10000,Jeddah,,True
+Toyota,Furniture,2017,Saudi,White,Standard,,Gas,Automatic,106000,Riyadh,,True
+Ford,Fusion,2012,Saudi,Silver,Semi Full,,Gas,Automatic,240000,Jeddah,19500.0,False
+Nissan,Sunny,2018,Saudi,Grey,Standard,1.5,Gas,Automatic,69000,Riyadh,28000.0,False
+Lexus,ES,2021,Saudi,White,Standard,2.5,Gas,Automatic,700,Jeddah,183000.0,False
+Cadillac,Escalade,2007,Other,Black,Semi Full,,Gas,Automatic,476000,Qassim,18000.0,False
+GMC,Yukon,2017,Saudi,Black,Standard,,Gas,Automatic,20000,Riyadh,,True
+Mercedes,E,2018,Gulf Arabic,Black,Standard,,Gas,Automatic,167,Riyadh,115000.0,False
+Mazda,CX5,2021,Saudi,Grey,Full,2.5,Gas,Automatic,845,Khobar,129000.0,False
+Toyota,Camry,2017,Saudi,Another Color,Standard,,Gas,Automatic,312000,Riyadh,,True
+Toyota,Camry,2016,Saudi,Another Color,Full,2.5,Gas,Automatic,162000,Al-Medina,,True
+Mitsubishi,Pajero,2017,Gulf Arabic,White,Standard,3.5,Gas,Automatic,152000,Qassim,,True
+Hyundai,Elantra,2021,Saudi,Silver,Full,1.7,Gas,Automatic,2600,Makkah,95000.0,False
+Hyundai,Sonata,2006,Other,White,Standard,,Gas,Manual,250,Riyadh,,True
+MINI,Copper,2018,Saudi,Oily,Full,,Gas,Automatic,27000,Riyadh,,True
+Honda,Accord,2009,Saudi,Another Color,Semi Full,2.4,Gas,Automatic,235000,Riyadh,25000.0,False
+Chevrolet,Suburban,2001,Saudi,Black,Full,,Gas,Automatic,400000,Taef,,True
+Hyundai,Accent,2019,Saudi,White,Standard,1.4,Gas,Automatic,33613,Riyadh,40000.0,False
+Kia,Sorento,2016,Saudi,White,Standard,3.3,Gas,Automatic,111018,Dammam,50000.0,False
+Ford,Expedition,2012,Saudi,Black,Full,4.8,Gas,Manual,304,Al-Ahsa,38000.0,False
+GMC,Sierra,2017,Saudi,Silver,Full,,Gas,Automatic,166,Aseer,105000.0,False
+Hyundai,Sonata,2018,Saudi,Grey,Standard,2.4,Gas,Automatic,125000,Jeddah,57000.0,False
+Toyota,Hilux,2009,Saudi,White,Standard,2.7,Gas,Manual,357172,Dammam,,True
+Nissan,Datsun,2014,Other,White,Standard,2.4,Gas,Manual,247,Riyadh,,True
+Ford,Taurus,2010,Other,Silver,Full,3.5,Gas,Automatic,258000,Riyadh,35000.0,False
+Hyundai,Azera,2016,Other,Black,Full,2.4,Gas,Automatic,84000,Al-Ahsa,,True
+Toyota,Hilux,2016,Other,White,Full,2.7,Gas,Manual,110000,Jeddah,55000.0,False
+Toyota,Avalon,2013,Saudi,Red,Full,3.5,Gas,Automatic,101000,Jeddah,70000.0,False
+MINI,Copper,2015,Saudi,Grey,Semi Full,,Gas,Manual,235000,Dammam,,True
+Chevrolet,Aveo,2017,Other,Silver,Semi Full,1.6,Gas,Automatic,118000,Riyadh,20000.0,False
+Toyota,Prado,2018,Gulf Arabic,White,Standard,4.0,Gas,Automatic,90000,Jeddah,138000.0,False
+Toyota,Corolla,2013,Saudi,White,Standard,1.6,Gas,Automatic,290000,Dammam,30000.0,False
+Hyundai,Sonata,2018,Saudi,White,Semi Full,2.4,Gas,Automatic,108000,Riyadh,55000.0,False
+Honda,Accord,2017,Gulf Arabic,Another Color,Semi Full,2.4,Gas,Automatic,43925,Riyadh,93000.0,False
+Chevrolet,Impala,2018,Saudi,Silver,Standard,3.6,Gas,Automatic,75000,Riyadh,64000.0,False
+Hyundai,Sonata,2019,Saudi,Grey,Semi Full,2.4,Gas,Automatic,24000,Jeddah,,True
+Toyota,Land Cruiser,2002,Saudi,White,Semi Full,4.5,Gas,Manual,400,Jazan,40000.0,False
+Chevrolet,Tahoe,2011,Saudi,Brown,Semi Full,5.3,Gas,Automatic,266000,Dammam,56000.0,False
+Lexus,IS,2005,Saudi,Silver,Full,,Gas,Automatic,400000,Jeddah,50000.0,False
+Toyota,Hilux,2014,Gulf Arabic,White,Semi Full,2.7,Gas,Automatic,249000,Qassim,,True
+Nissan,VTC,2009,Saudi,Silver,Semi Full,4.8,Gas,Automatic,660000,Dammam,,True
+Toyota,Hilux,2016,Gulf Arabic,White,Semi Full,1.4,Gas,Manual,261000,Dammam,,True
+Nissan,Patrol,2020,Saudi,Grey,Full,1.4,Gas,Automatic,89000,Riyadh,210000.0,False
+Cadillac,Escalade,2018,Saudi,Grey,Full,6.2,Gas,Automatic,22200,Riyadh,230000.0,False
+Isuzu,Dyna,2021,Saudi,White,Standard,3.0,Diesel,Manual,100000,Riyadh,,True
+Toyota,FJ,2019,Gulf Arabic,White,Full,,Gas,Automatic,44300,Riyadh,,True
+Toyota,Hilux,2014,Saudi,White,Full,1.7,Gas,Manual,220,Tabouk,,True
+Volkswagen,Passat,2012,Saudi,Another Color,Semi Full,2.5,Gas,Automatic,216000,Jeddah,22000.0,False
+GMC,Sierra,2015,Other,Grey,Full,,Gas,Automatic,212000,Abha,,True
+Hyundai,Accent,2019,Saudi,White,Standard,,Gas,Automatic,62500,Dammam,37000.0,False
+Toyota,FJ,2014,Saudi,Silver,Full,9.0,Gas,Automatic,308000,Hail,75000.0,False
+Nissan,Datsun,1993,Gulf Arabic,White,Semi Full,2.4,Gas,Manual,533000,Hail,,True
+Chevrolet,Impala,2017,Gulf Arabic,White,Full,,Gas,Automatic,87000,Dammam,,True
+Toyota,FJ,2015,Saudi,White,Full,1.0,Gas,Automatic,190000,Riyadh,98000.0,False
+Renault,Fluence,2016,Saudi,White,Standard,1.6,Gas,Automatic,66000,Dammam,,True
+Nissan,Datsun,2003,Saudi,White,Standard,,Gas,Manual,400000,Jeddah,,True
+GMC,Yukon,2018,Saudi,Brown,Standard,5.3,Gas,Automatic,101960,Riyadh,146500.0,False
+Ford,Taurus,2012,Saudi,White,Semi Full,3.5,Gas,Automatic,327000,Dammam,35000.0,False
+GMC,Yukon,2007,Saudi,Grey,Semi Full,4.5,Gas,Automatic,418000,Riyadh,,True
+Toyota,Land Cruiser,2008,Saudi,White,Full,,Gas,Manual,200000,Hail,,True
+Chrysler,C300,2015,Gulf Arabic,Black,Full,,Gas,Automatic,103,Jeddah,,True
+Toyota,Land Cruiser,2013,Saudi,White,Full,,Gas,Automatic,280,Najran,100000.0,False
+FAW,X40,2020,Saudi,White,Full,1.1,Gas,Automatic,53000,Jeddah,35000.0,False
+Nissan,X-Trail,2018,Saudi,Blue,Standard,2.5,Gas,Automatic,23936,Riyadh,72000.0,False
+Hyundai,Accent,2018,Saudi,White,Standard,1.4,Gas,Automatic,74000,Riyadh,27000.0,False
+Nissan,Sunny,2018,Saudi,Another Color,Standard,1.5,Gas,Automatic,106000,Jeddah,24500.0,False
+Nissan,Navara,2016,Saudi,White,Standard,2.4,Gas,Manual,204000,Dammam,42000.0,False
+Toyota,Camry,2016,Saudi,White,Full,4.0,Gas,Automatic,260000,Riyadh,53000.0,False
+Mercedes,S,2016,Other,White,Full,4.7,Gas,Automatic,95061,Riyadh,236500.0,False
+GMC,Yukon,2013,Saudi,Golden,Standard,4.0,Gas,Automatic,141000,Jeddah,80000.0,False
+Toyota,Hilux,2017,Saudi,White,Semi Full,,Gas,Manual,106737,Jazan,75000.0,False
+Dodge,Charger,2018,Saudi,Grey,Full,5.7,Gas,Automatic,160000,Aseer,2700.0,False
+Hyundai,Tucson,2020,Saudi,Bronze,Semi Full,2.0,Gas,Automatic,22000,Jeddah,80000.0,False
+Toyota,Hilux,2016,Gulf Arabic,White,Full,2.7,Gas,Manual,161000,Arar,68000.0,False
+Toyota,Prado,2016,Saudi,White,Semi Full,,Gas,Automatic,201000,Riyadh,107000.0,False
+Toyota,Hiace,2016,Saudi,White,Standard,2.4,Gas,Manual,205812,Dammam,65000.0,False
+Toyota,Hilux,2014,Saudi,White,Standard,1.0,Gas,Manual,160,Jazan,50000.0,False
+Kia,Optima,2018,Saudi,White,Standard,2.0,Gas,Automatic,148000,Dammam,,True
+Hyundai,Elantra,2019,Saudi,Silver,Semi Full,2.0,Gas,Automatic,41912,Riyadh,59500.0,False
+Toyota,Hilux,2016,Other,White,Standard,2.4,Gas,Manual,146000,Riyadh,,True
+Renault,Duster,2018,Saudi,Oily,Standard,2.0,Gas,Automatic,53811,Riyadh,29500.0,False
+Ford,Expedition,2013,Saudi,Grey,Standard,,Gas,Automatic,147000,Dammam,50000.0,False
+GMC,Sierra,2013,Saudi,Silver,Full,,Gas,Automatic,334,Riyadh,45000.0,False
+Kia,Cerato,2012,,Black,,,Gas,,265000,Jeddah,,True
+Ford,Ranger,2015,Saudi,Black,Full,3.2,Diesel,Manual,145000,Aseer,65000.0,False
+Dodge,Durango,2013,Saudi,White,Semi Full,5.7,Gas,Automatic,340000,Riyadh,,True
+Lexus,LS,2008,Saudi,Another Color,Full,4.6,Gas,Automatic,130000,Riyadh,75000.0,False
+Chevrolet,Tahoe,2012,Saudi,Silver,Semi Full,,Gas,Automatic,250385,Dammam,47500.0,False
+Hyundai,Elantra,2012,Saudi,Another Color,Standard,2.0,Gas,Automatic,289000,Aseer,21000.0,False
+Mitsubishi,Fuso Canter,2004,,White,,,Gas,,116000,Arar,,True
+Ford,Explorer,2005,Saudi,Black,Standard,4.0,Gas,Automatic,300000,Khobar,7000.0,False
+Hyundai,Senta fe,2016,Gulf Arabic,Red,Semi Full,3.3,Gas,Automatic,138675,Qassim,60000.0,False
+Toyota,Hilux,2020,Saudi,White,Full,4.0,Gas,Automatic,700,Riyadh,,True
+Renault,Fluence,2016,Saudi,Silver,Semi Full,1.8,Gas,Automatic,67000,Riyadh,22000.0,False
+Chevrolet,Corvette,2010,Saudi,Black,Full,,Gas,Automatic,87000,Jeddah,95000.0,False
+Toyota,Land Cruiser,2014,Saudi,White,Full,,Gas,Automatic,495000,Qassim,,True
+Ford,Marquis,1999,Saudi,Black,Full,,Gas,Automatic,10000,Al-Baha,,True
+Toyota,Avalon,2021,Saudi,White,Semi Full,3.5,Gas,Automatic,6500,Riyadh,140000.0,False
+Ford,Ranger,2015,Saudi,Black,Full,2.5,Gas,Manual,180000,Aseer,,True
+Dodge,Charger,2016,Saudi,Grey,Semi Full,3.6,Gas,Automatic,157136,Riyadh,84500.0,False
+BMW,X,2011,Other,Brown,Full,,Gas,Automatic,290,Riyadh,48000.0,False
+Toyota,Land Cruiser,2013,Saudi,Bronze,Standard,,Gas,Manual,350000,Dammam,86000.0,False
+Renault,Dokker,2017,Saudi,White,Standard,,Gas,Manual,101000,Aseer,,True
+Dodge,Charger,2016,Other,Red,Full,3.6,Gas,Automatic,100000,Dammam,99000.0,False
+Toyota,Camry,2007,Other,Silver,Full,1.1,Gas,Manual,450000,Riyadh,11000.0,False
+Hyundai,Accent,2019,Saudi,White,Standard,1.4,Gas,Automatic,39750,Riyadh,40000.0,False
+Mercedes,C,2019,Other,White,Semi Full,2.0,Gas,Automatic,35000,Dammam,145000.0,False
+Hyundai,Accent,2005,Saudi,White,Standard,1.5,Gas,Manual,294602,Dammam,5000.0,False
+Mazda,6,2019,Saudi,Black,Standard,2.5,Gas,Automatic,66000,Dammam,72000.0,False
+Kia,Sportage,2020,Saudi,Orange,Semi Full,1.6,Gas,Automatic,7600,Jeddah,2656.0,False
+Hyundai,Senta fe,2014,Saudi,Another Color,Semi Full,3.3,Gas,Automatic,215000,Jeddah,41000.0,False
+Chevrolet,Van Express,2004,Other,White,Semi Full,,Gas,Automatic,500000,Jeddah,,True
+Dodge,Ram,2017,Saudi,Brown,Full,,Gas,Automatic,810000,Aseer,2479.0,False
+Nissan,Maxima,2010,Gulf Arabic,Black,Full,3.0,Gas,Automatic,280000,Riyadh,22000.0,False
+MG,RX5,2020,Saudi,Red,Full,2.0,Gas,Automatic,4500,Abha,65000.0,False
+Toyota,Ciocca,2014,Saudi,White,Semi Full,1.6,Gas,Automatic,28000,Qassim,75000.0,False
+Mercedes,Sprinter,2016,Saudi,Black,Full,,Gas,Automatic,2000,Makkah,,True
+Toyota,Hiace,2013,Saudi,White,Standard,,Gas,Manual,300000,Jeddah,42000.0,False
+Honda,Odyssey,2014,Saudi,Silver,Full,,Gas,Automatic,252000,Riyadh,,True
+Toyota,Tundra,2015,Gulf Arabic,White,Full,,Gas,Automatic,330000,Qassim,107000.0,False
+BMW,The 7,2014,Saudi,Another Color,Full,3.6,Gas,Automatic,110000,Riyadh,,True
+Toyota,Camry,2019,Saudi,Brown,Full,2.5,Gas,Automatic,49000,Riyadh,82000.0,False
+Chevrolet,Blazer,2006,Saudi,Blue,Full,2.3,Gas,Automatic,3500,Riyadh,,True
+Ford,F150,2014,Other,Red,Full,6.2,Gas,Automatic,126000,Dammam,,True
+Lexus,GX,2015,Saudi,White,Full,4.6,Gas,Automatic,146000,Riyadh,126000.0,False
+Mercury,Montero2,2007,Saudi,Silver,Full,,Gas,Automatic,100000,Jeddah,,True
+Toyota,Furniture,2020,Saudi,White,Semi Full,4.0,Gas,Automatic,55000,Dammam,123000.0,False
+Toyota,Dyna,1987,Saudi,White,Standard,,Gas,Manual,1100000,Aseer,6000.0,False
+Toyota,Corolla,2015,Saudi,White,Semi Full,1.6,Gas,Automatic,84000,Dammam,42000.0,False
+Toyota,Yaris,2018,Saudi,Silver,Standard,1.5,Gas,Automatic,134946,Jeddah,37500.0,False
+Toyota,Camry,2017,Saudi,Silver,Standard,,Gas,Automatic,300000,Riyadh,45000.0,False
+Chevrolet,Impala,2018,Saudi,Silver,Standard,3.6,Gas,Automatic,110519,Riyadh,58500.0,False
+Toyota,Camry,2017,Saudi,White,Standard,2.5,Gas,Automatic,240000,Jeddah,41000.0,False
+Toyota,Land Cruiser,2003,Saudi,Golden,Full,,Gas,Automatic,629000,Riyadh,40000.0,False
+Nissan,Patrol,2009,Saudi,White,Semi Full,,Gas,Automatic,400000,Al-Namas,50000.0,False
+Chevrolet,Silverado,2016,Saudi,White,Full,5.3,Gas,Automatic,96000,Aseer,95000.0,False
+INFINITI,QX,2016,Saudi,Black,Full,5.0,Gas,Automatic,275000,Al-Ahsa,,True
+Toyota,Hilux,2020,Gulf Arabic,White,Semi Full,2.7,Gas,Manual,15000,Riyadh,105000.0,False
+Toyota,Land Cruiser,2007,Saudi,White,Full,4.7,Gas,Automatic,340000,Riyadh,,True
+Ford,Mustang,2018,Other,Black,Full,5.0,Gas,Automatic,46000,Jeddah,,True
+Nissan,Datsun,2013,Saudi,White,Full,,Gas,Manual,202702,Besha,,True
+Hyundai,H1,2012,Gulf Arabic,Grey,Semi Full,1.6,Gas,Automatic,252,Riyadh,,True
+Peugeot,301,2014,Saudi,Grey,Semi Full,1.6,Gas,Automatic,100000,Makkah,16000.0,False
+Kia,Sorento,2016,Saudi,White,Full,3.5,Gas,Automatic,93914,Riyadh,68500.0,False
+Hyundai,Elantra,2020,Saudi,Grey,Standard,1.6,Gas,Automatic,20939,Riyadh,57500.0,False
+Kia,Cadenza,2017,Saudi,White,Standard,3.0,Gas,Automatic,175000,Riyadh,50000.0,False
+Ford,Taurus,2015,Other,Grey,Full,3.5,Gas,Automatic,100000,Dammam,79000.0,False
+Kia,Sportage,2018,Saudi,Red,Standard,2.4,Gas,Automatic,57073,Riyadh,63500.0,False
+Hyundai,Elantra,2017,Gulf Arabic,White,Semi Full,,Gas,Automatic,43000,Hafar Al-Batin,49000.0,False
+GMC,Yukon,2015,Other,Grey,Full,,Gas,Automatic,130000,Makkah,128000.0,False
+Toyota,Hilux,2017,Saudi,White,Full,,Gas,Manual,100000,Riyadh,90000.0,False
+GMC,Sierra,2015,Saudi,Silver,Full,4.4,Gas,Automatic,76000,Dammam,100000.0,False
+Chevrolet,Tahoe,2017,Saudi,Black,Standard,,Gas,Automatic,136000,Qassim,,True
+Toyota,Camry,2018,Gulf Arabic,Black,Full,3.5,Gas,Automatic,55000,Qassim,,True
+Hyundai,Elantra,2020,Gulf Arabic,White,Semi Full,2.0,Gas,Automatic,10000,Dammam,63000.0,False
+Suzuki,D'max,2013,Saudi,White,Standard,1.1,Gas,Manual,339000,Jeddah,,True
+Land Rover,Defender,2021,Saudi,Black,Full,3.0,Gas,Automatic,100,Jeddah,450000.0,False
+Hyundai,Elantra,2019,Saudi,White,Standard,1.6,Gas,Automatic,78781,Riyadh,47500.0,False
+Dodge,Challenger,2012,Saudi,Black,Full,3.6,Gas,Automatic,360000,Jubail,35000.0,False
+Renault,Fluence,2015,Saudi,White,Semi Full,1.6,Gas,Automatic,132000,Riyadh,23000.0,False
+Toyota,Yaris,2016,Saudi,Blue,Semi Full,,Gas,Automatic,130000,Al-Jouf,30000.0,False
+Hyundai,Elantra,2019,Saudi,Navy,Semi Full,2.0,Gas,Automatic,55000,Jeddah,60000.0,False
+Chrysler,C300,2014,Saudi,Grey,Full,7.5,Gas,Automatic,170,Qassim,,True
+Mercedes,S,2007,Other,Black,Semi Full,4.0,Gas,Automatic,195657,Dammam,,True
+Ford,Marquis,2010,Other,White,Full,3.0,Gas,Automatic,250,Tabouk,30000.0,False
+Chevrolet,Tahoe,2014,Saudi,Brown,Semi Full,5.3,Gas,Automatic,500000,Qassim,,True
+Mercedes,S,1993,Other,Navy,Full,,Gas,Automatic,138,Al-Jouf,22000.0,False
+Chevrolet,Silverado,2016,Saudi,Brown,Semi Full,5.3,Gas,Automatic,270000,Dammam,75000.0,False
+Land Rover,Range Rover,2016,Other,Black,Full,4.3,Gas,Automatic,87000,Al-Ahsa,167000.0,False
+Mitsubishi,Pajero,2017,Gulf Arabic,White,Full,3.8,Gas,Automatic,48000,Jeddah,85000.0,False
+Toyota,Land Cruiser Pickup,2013,Saudi,Brown,Full,,Gas,Manual,172,Riyadh,,True
+Honda,Accord,2015,Saudi,White,Standard,2.4,Gas,Automatic,85000,Dammam,69000.0,False
+Ford,Taurus,2019,Saudi,White,Standard,3.0,Gas,Automatic,77000,Riyadh,77000.0,False
+Toyota,Corolla,2016,Saudi,Silver,Standard,1.6,Gas,Automatic,300000,Dammam,,True
+Hyundai,Azera,2019,Saudi,Grey,Standard,3.0,Gas,Automatic,74000,Riyadh,80000.0,False
+Land Rover,Range Rover,2006,Saudi,Blue,Full,4.4,Gas,Automatic,289000,Riyadh,20000.0,False
+Nissan,Sunny,2019,Saudi,Grey,Standard,1.5,Gas,Automatic,86754,Riyadh,26000.0,False
+GMC,Yukon,2015,Saudi,Golden,Semi Full,5.3,Gas,Automatic,101060,Riyadh,125000.0,False
+Toyota,Innova,2013,Saudi,Navy,Standard,,Gas,Manual,3640000,Riyadh,30000.0,False
+Jeep,Grand Cherokee,2015,Saudi,Silver,Standard,3.6,Gas,Automatic,148,Jeddah,69500.0,False
+Toyota,Hiace,2013,Saudi,White,Standard,2.7,Gas,Manual,270000,Jeddah,,True
+Toyota,Land Cruiser,2015,Saudi,White,Semi Full,,Gas,Manual,199,Al-Medina,,True
+Land Rover,Range Rover,2015,Saudi,White,Standard,2.0,Gas,Automatic,94000,Dammam,96000.0,False
+Kia,Cerato,2013,Saudi,Black,Standard,,Gas,Automatic,147,Dammam,18000.0,False
+Kia,Carnival,2020,Saudi,Grey,Standard,3.3,Gas,Automatic,200,Jeddah,106000.0,False
+Toyota,Innova,2017,Saudi,White,Full,,Gas,Automatic,37000,Dammam,,True
+Nissan,Sunny,2018,Saudi,Brown,Semi Full,1.5,Gas,Automatic,114000,Tabouk,27000.0,False
+GMC,Yukon,2016,Saudi,Another Color,Standard,4.0,Gas,Automatic,75000,Al-Medina,,True
+Nissan,X-Trail,2018,Saudi,Black,Full,2.5,Gas,Automatic,86500,Qassim,74000.0,False
+Hyundai,Senta fe,2019,Other,White,Full,3.5,Gas,Automatic,10000,Hafar Al-Batin,2357.0,False
+Ford,Taurus,2015,Other,Grey,Full,3.5,Gas,Automatic,112000,Dammam,81000.0,False
+Hyundai,Accent,2019,Saudi,White,Standard,1.4,Gas,Automatic,72000,Jeddah,36500.0,False
+Nissan,X-Trail,2020,Saudi,Black,Full,2.5,Gas,Automatic,3171,Riyadh,,True
+Chevrolet,Impala,2019,Saudi,Silver,Semi Full,,Gas,Automatic,107000,Riyadh,73000.0,False
+Hyundai,Sonata,2018,Saudi,Grey,Full,2.4,Gas,Automatic,129000,Jubail,,True
+Toyota,Land Cruiser,2013,Gulf Arabic,White,Full,,Gas,Automatic,260,Najran,,True
+Nissan,Sunny,2011,Saudi,Silver,Semi Full,1.6,Gas,Automatic,212000,Riyadh,15000.0,False
+Kia,Optima,2016,Saudi,Grey,Semi Full,2.4,Gas,Automatic,233124,Riyadh,51500.0,False
+Hyundai,Sonata,2017,Saudi,White,Full,2.4,Gas,Automatic,88718,Riyadh,58000.0,False
+Toyota,FJ,2017,Saudi,White,Semi Full,4.6,Gas,Automatic,90000,Hail,,True
+Nissan,Altima,2019,Gulf Arabic,White,Full,2.5,Gas,Automatic,1000,Riyadh,115000.0,False
+Nissan,Maxima,2006,Other,Another Color,Standard,3.0,Gas,Manual,400000,Jeddah,10000.0,False
+GMC,Yukon,2021,Saudi,Black,Full,,Gas,Automatic,3700,Aseer,310000.0,False
+Toyota,Furniture,2020,Saudi,White,Semi Full,2.7,Gas,Automatic,25000,Dammam,110000.0,False
+Nissan,Sunny,2011,Saudi,Silver,Full,,Gas,Automatic,112,Jeddah,,True
+Toyota,Camry,2016,Gulf Arabic,White,Standard,2.5,Gas,Automatic,117000,Qassim,60000.0,False
+Toyota,Hilux,2020,Saudi,White,Full,2.7,Gas,Automatic,7833,Al-Baha,,True
+Hyundai,H1,2016,Saudi,White,Standard,2.4,Gas,Automatic,154000,Al-Ahsa,54000.0,False
+Chevrolet,Caprice,2015,Saudi,Silver,Standard,,Gas,Automatic,105000,Riyadh,80000.0,False
+Ford,Taurus,2016,Saudi,Grey,Semi Full,3.5,Gas,Automatic,66000,Riyadh,77000.0,False
+Toyota,Hiace,2016,Saudi,White,Standard,2.7,Gas,Manual,218000,Riyadh,69500.0,False
+Renault,Fluence,2015,Gulf Arabic,White,Full,,Gas,Automatic,8600,Qassim,,True
+GMC,Yukon,2011,Saudi,Golden,Semi Full,,Gas,Automatic,366,Al-Medina,,True
+Mazda,3,2017,Saudi,White,Standard,1.5,Gas,Automatic,107921,Qassim,39000.0,False
+Mercury,Grand Marquis,2001,Other,Blue,Semi Full,,Gas,Automatic,33000,Riyadh,6000.0,False
+GMC,Yukon,2002,Other,Black,Semi Full,5.3,Gas,Automatic,300000,Jeddah,10000.0,False
+Kia,Cerato,2015,Gulf Arabic,Silver,Standard,1.6,Gas,Automatic,141000,Dammam,25000.0,False
+Toyota,Prado,2016,Saudi,White,Semi Full,2.7,Gas,Automatic,60000,Jeddah,120000.0,False
+Jeep,Grand Cherokee,2015,Saudi,Another Color,Full,5.7,Gas,Automatic,196,Makkah,83000.0,False
+Hyundai,Sonata,2016,Saudi,White,Full,,Gas,Automatic,88089,Riyadh,,True
+Kia,Carnival,2016,Saudi,Grey,Full,,Gas,Automatic,21000,Jazan,65000.0,False
+Toyota,Land Cruiser,2018,Saudi,White,Full,5.7,Gas,Automatic,142000,Jeddah,245000.0,False
+Toyota,Innova,2017,Saudi,White,Standard,2.7,Gas,Automatic,106377,Riyadh,69500.0,False
+Mazda,CX9,2019,Saudi,Red,Full,2.5,Gas,Automatic,48000,Makkah,120000.0,False
+Chevrolet,Impala,2016,Saudi,White,Standard,3.5,Gas,Automatic,91000,Dammam,55000.0,False
+INFINITI,QX,2014,Saudi,Brown,Full,3.7,Gas,Automatic,32000,Jeddah,65000.0,False
+Ford,Explorer,2010,Saudi,Oily,Semi Full,6.0,Gas,Automatic,165000,Khobar,25000.0,False
+Mazda,CX5,2021,Saudi,Grey,Standard,2.5,Gas,Automatic,5500,Khobar,1262.0,False
+Toyota,Avalon,2017,Saudi,White,Full,3.5,Gas,Automatic,180000,Taef,95000.0,False
+Mercedes,CLA,2020,Gulf Arabic,Navy,Full,,Gas,Automatic,2000,Riyadh,,True
+GMC,Yukon,2020,Saudi,Silver,Full,5.3,Gas,Automatic,19400,Aseer,,True
+Fiat,Fiorino,2017,Saudi,White,Standard,,Gas,Manual,40000,Makkah,,True
+Hyundai,Sonata,2013,Saudi,White,Full,2.4,Gas,Automatic,205000,Riyadh,40000.0,False
+GMC,Yukon,2018,Saudi,Another Color,Standard,5.5,Gas,Automatic,88000,Riyadh,145000.0,False
+Hyundai,Accent,2019,Saudi,Silver,Standard,1.4,Gas,Automatic,93239,Riyadh,40500.0,False
+Hyundai,Elantra,2016,Other,White,Standard,1.6,Diesel,Automatic,55000,Riyadh,48000.0,False
+Ford,Mustang,2020,Other,Black,Full,2.3,Gas,Automatic,19000,Riyadh,160000.0,False
+Toyota,Camry,2017,Saudi,White,Standard,,Gas,Automatic,125000,Dammam,66000.0,False
+BMW,The 7,2014,Saudi,Golden,Full,,Gas,Automatic,53716,Jeddah,,True
+Lexus,LX,1999,Other,Grey,Standard,1.0,Gas,Automatic,300,Riyadh,,True
+Chevrolet,Tahoe,2011,Saudi,Silver,Semi Full,5.3,Gas,Automatic,275000,Aseer,40000.0,False
+Hyundai,Azera,2018,Saudi,White,Standard,3.0,Gas,Automatic,86000,Dammam,,True
+Hyundai,Accent,2018,Saudi,White,Standard,1.4,Gas,Automatic,68000,Riyadh,27000.0,False
+Hyundai,Elantra,2020,Saudi,White,Standard,2.0,Gas,Automatic,120000,Dammam,53000.0,False
+Ford,Fusion,2018,Other,Blue,Semi Full,1.5,Gas,Automatic,125000,Al-Ahsa,57000.0,False
+Other,Other,1980,Other,Yellow,Standard,,Diesel,Manual,2500,Qassim,220000.0,False
+Hyundai,Elantra,2019,Saudi,White,Standard,1.6,Gas,Automatic,107133,Riyadh,48500.0,False
+Kia,Carnival,2016,Saudi,Black,Full,3.3,Gas,Automatic,120000,Riyadh,70000.0,False
+Toyota,Corolla,2013,Saudi,Grey,Standard,1.4,Gas,Manual,421000,Abha,,True
+Mercedes,GLC,2017,Other,White,Full,,Gas,Automatic,67000,Jubail,,True
+Hyundai,Avante,2017,Other,White,Full,1.6,Diesel,Automatic,110750,Al-Ahsa,60000.0,False
+Toyota,Corolla,2009,Saudi,White,Semi Full,2.5,Gas,Manual,360,Jeddah,15000.0,False
+Nissan,Patrol,2016,Saudi,White,Full,4.8,Gas,Automatic,5448,Riyadh,90000.0,False
+Hyundai,Accent,2017,Saudi,White,Standard,1.4,Gas,Automatic,112000,Dammam,28500.0,False
+Kia,Rio,2011,Other,Bronze,Standard,1.6,Gas,Automatic,167000,Hail,,True
+Toyota,Camry,2014,Saudi,Red,Semi Full,2.5,Gas,Automatic,117000,Jeddah,43000.0,False
+Toyota,Land Cruiser,2013,Saudi,White,Full,,Gas,Automatic,101000,Aseer,150000.0,False
+Lexus,LS,2019,Saudi,Brown,Full,4.6,Gas,Automatic,600,Jeddah,329000.0,False
+Renault,Symbol,2020,Saudi,White,Standard,1.6,Gas,Automatic,46505,Riyadh,26000.0,False
+Toyota,Hiace,2017,Saudi,White,Standard,2.7,Gas,Manual,134007,Riyadh,70000.0,False
+Toyota,Corolla,2018,Saudi,White,Standard,1.6,Gas,Automatic,67000,Dammam,52000.0,False
+Nissan,Armada,2012,Saudi,Blue,Full,,Gas,Automatic,138000,Jeddah,60000.0,False
+GMC,Yukon,2018,Saudi,Silver,Standard,5.3,Gas,Automatic,82011,Riyadh,146500.0,False
+Hyundai,Sonata,2019,Saudi,Silver,Full,2.4,Gas,Automatic,5400,Riyadh,78000.0,False
+Renault,Symbol,2017,Other,White,Standard,,Gas,Automatic,48000,Riyadh,,True
+Ford,Marquis,2010,Saudi,Golden,Full,,Gas,Automatic,200009,Riyadh,,True
+Lexus,NX,2020,Gulf Arabic,Grey,Full,2.0,Gas,Automatic,25785,Riyadh,146000.0,False
+Geely,Other,2017,Saudi,Blue,Full,1.4,Gas,Automatic,45000,Riyadh,36000.0,False
+Toyota,Hilux,2017,Gulf Arabic,White,Semi Full,2.7,Gas,Manual,189000,Dammam,,True
+Ford,Explorer,2015,Saudi,Navy,Full,2.0,Gas,Automatic,40000,Qassim,90000.0,False
+GMC,Yukon,2018,Saudi,Grey,Standard,5.3,Gas,Automatic,92736,Riyadh,146500.0,False
+Toyota,Land Cruiser,2016,Saudi,White,Full,4.8,Gas,Automatic,70000,Tabouk,,True
+Nissan,Armada,2010,Saudi,Black,Full,8.0,Gas,Automatic,141000,Dammam,,True
+GMC,Yukon,2017,Saudi,Black,Standard,,Gas,Automatic,139000,Riyadh,,True
+Volkswagen,Jetta,2017,Saudi,White,Full,2.5,Gas,Automatic,82000,Riyadh,54000.0,False
+Ford,Mustang,2015,Other,Black,Standard,5.0,Gas,Manual,119000,Dammam,85000.0,False
+Toyota,Hilux,2016,Saudi,White,Full,2.7,Gas,Manual,271000,Qassim,,True
+Toyota,FJ,2017,Saudi,White,Full,,Gas,Automatic,95000,Riyadh,,True
+Toyota,Yaris,2019,Saudi,White,Standard,1.5,Gas,Automatic,50000,Jeddah,35000.0,False
+Toyota,Hilux,2009,Saudi,White,Standard,2.7,Gas,Manual,625538,Riyadh,,True
+Toyota,Rav4,2011,Saudi,White,Semi Full,2.4,Gas,Automatic,400000,Jeddah,35000.0,False
+Toyota,Hilux,2016,Gulf Arabic,White,Full,2.7,Gas,Manual,86000,Jubail,60000.0,False
+Fiat,Other,2013,Other,White,Standard,,Gas,Automatic,180000,Jeddah,8500.0,False
+Ford,Expedition,2015,Saudi,White,Standard,3.5,Gas,Automatic,110790,Riyadh,77000.0,False
+Ford,Taurus,2018,Saudi,Another Color,Standard,3.5,Gas,Automatic,63000,Jeddah,80000.0,False
+Toyota,Avalon,2021,Saudi,Navy,Semi Full,3.5,Gas,Automatic,18000,Riyadh,,True
+GMC,Yukon,2016,Saudi,Another Color,Full,5.3,Gas,Automatic,122000,Riyadh,,True
+Ford,Explorer,2010,Saudi,Black,Standard,6.0,Gas,Automatic,35000,Riyadh,160000.0,False
+Ford,Van,2013,Saudi,White,Standard,,Gas,Automatic,33000,Riyadh,,True
+INFINITI,QX,2015,Saudi,Grey,Full,5.0,Gas,Automatic,123000,Riyadh,70000.0,False
+Hyundai,Sonata,2011,Saudi,Black,Semi Full,,Gas,Automatic,29000,Riyadh,23000.0,False
+GMC,Suburban,1995,Saudi,Another Color,Standard,,Gas,Automatic,223000,Jubail,,True
+Ford,Ranger,2015,Other,Black,Full,1.5,Gas,Manual,7000,Riyadh,,True
+Toyota,Coaster,2017,Saudi,White,Semi Full,,Gas,Manual,181,Dammam,,True
+Toyota,Camry,2019,Saudi,White,Standard,,Hybrid,Automatic,62000,Jeddah,1595.0,False
+Dodge,Durango,2007,Saudi,Red,Full,5.7,Gas,Automatic,300060,Riyadh,,True
+Mercury,Marquis,1998,,Silver,,,Gas,,600000,Aseer,,True
+Toyota,Hilux,2016,Gulf Arabic,White,Semi Full,2.7,Gas,Manual,70000,Dammam,77000.0,False
+Ford,Taurus,2015,Other,Brown,Semi Full,3.5,Gas,Automatic,104000,Dammam,74000.0,False
+Toyota,Furniture,2019,Saudi,White,Standard,2.7,Gas,Automatic,60000,Jeddah,97000.0,False
+Ford,Taurus,2010,Saudi,Black,Semi Full,3.0,Gas,Automatic,360000,Riyadh,23000.0,False
+Jeep,Cherokee,2020,Saudi,White,Full,3.6,Gas,Automatic,8000,Qassim,,True
+Toyota,Hilux,1995,Saudi,White,Full,2.4,Gas,Manual,200000,Taef,,True
