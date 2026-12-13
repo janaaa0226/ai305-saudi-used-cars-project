@@ -1,0 +1,13 @@
+pandas==3.0.3
+numpy==2.4.6
+scikit-learn==1.9.0
+joblib==1.5.3
+imbalanced-learn==0.14.2
+pyarrow==26.0.1
+matplotlib
+seaborn
+scipy
+ipykernel
+fastapi==0.168.0
+uvicorn==0.56.0
+requests==2.34.2
